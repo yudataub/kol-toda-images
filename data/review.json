@@ -27576,19 +27576,19 @@
 "hq/bereshit-a-06/a6/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בחלק העליון חלקים של שני אנשים (איש עם זקן ונער בכחול) חתוכים",
 "by": "agent-vision"
 },
 "hq/bereshit-a-06/a6/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בחלק העליון חלקי דמויות גבריות חתוכות",
 "by": "agent-vision"
 },
 "hq/bereshit-a-06/a6/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בחלק העליון חלק מדמות גברית חתוכה",
 "by": "agent-vision"
 },
 "hq/bereshit-a-06/a7/p0": {
@@ -27816,7 +27816,7 @@
 "hq/bereshit-a-08/a3/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "רק שתי ידיים בלי פנים, בלי גוף",
 "by": "agent-vision"
 },
 "hq/bereshit-a-08/a3/p2": {
@@ -29482,7 +29482,7 @@
 "hq/bereshit-a-19/a7/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בתמונה יש ארבעה זוגות, לא שלוש קבוצות כמו בכיתוב",
 "by": "agent-vision"
 },
 "hq/bereshit-a-19/a7/p2": {
@@ -29494,7 +29494,7 @@
 "hq/bereshit-a-19/a8/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בתמונה יש שלושה אנשים, לא בלי אנשים כמו בכיתוב",
 "by": "agent-vision"
 },
 "hq/bereshit-a-19/a8/p1": {
@@ -30048,7 +30048,7 @@
 "hq/bereshit-a-23/a6/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "שני ראשים מהצד, שיער קצר חום; נראה זכר, לא סומן",
 "by": "agent-vision"
 },
 "hq/bereshit-a-23/a7/p0": {
@@ -30096,7 +30096,7 @@
 "hq/bereshit-a-24/a1/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ילד קטן בחולצה כחולה, נראה עד גיל 9",
 "by": "agent-vision"
 },
 "hq/bereshit-a-24/a1/p2": {
@@ -30120,7 +30120,7 @@
 "hq/bereshit-a-24/a2/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "שני ילדים קטנים בלבוש מלא, נראים עד גיל 9",
 "by": "agent-vision"
 },
 "hq/bereshit-a-24/a3/p0": {
@@ -30198,7 +30198,7 @@
 "hq/bereshit-a-24/a7/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ארבעה אנשים מתחת לתיבה, שניים מבוגרים ושניים צעירים",
 "by": "agent-vision"
 },
 "hq/bereshit-a-24/a7/p1": {
@@ -30222,7 +30222,7 @@
 "hq/bereshit-a-24/a8/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "איש עם זקן וילד צעיר על המדרון",
 "by": "agent-vision"
 },
 "hq/bereshit-a-24/a8/p2": {
@@ -34204,7 +34204,7 @@
 "hq/bereshit-b-14/a8/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ילד קטן בצד שמאל עם שיער ארוך, לבוש מלא - נראה קטן, לא מסומן",
 "by": "agent-vision"
 },
 "hq/bereshit-b-14/a8/p2": {
@@ -37884,7 +37884,7 @@
 "hq/bereshit-b-40/a2/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "דמות קטנה ברקע ליד הדוכן לא ברורה, נראית כגבר בגלימה",
 "by": "agent-vision"
 },
 "hq/bereshit-b-40/a2/p1": {
@@ -38204,7 +38204,7 @@
 "hq/bereshit-b-42/a3/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "זאב זקוף בבגד כחול, כמו אדם (קריקטורה)",
 "by": "agent-vision"
 },
 "hq/bereshit-b-42/a4/p0": {
@@ -42256,7 +42256,7 @@
 "hq/hodaya-10/a2/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "לוחות האבן ריקים, בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-10/a2/p1": {
@@ -42346,19 +42346,19 @@
 "hq/hodaya-10/a8/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "המחברת ריקה, בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-10/a8/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "המחברת ריקה, בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-10/a8/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "הדפים ריקים, בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-10/a9/p0": {
@@ -42406,7 +42406,7 @@
 "hq/hodaya-11/a2/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "יש קצה של יד של אדם נוסף בקצה השמאלי, לא ברור אם זה אישה",
 "by": "agent-vision"
 },
 "hq/hodaya-11/a2/p2": {
@@ -42436,7 +42436,7 @@
 "hq/hodaya-11/a4/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "התווים בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-11/a4/p1": {
@@ -42448,7 +42448,7 @@
 "hq/hodaya-11/a4/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "הספרים ריקים, בלי כתב",
 "by": "agent-vision"
 },
 "hq/hodaya-11/a5/p0": {
@@ -44636,7 +44636,7 @@
 "hq/melachim1-08/a7/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "על הגבעה מבנה עם מדרגות, לא כיפה ולא צלב",
 "by": "agent-vision"
 },
 "hq/melachim1-08/a7/p1": {
@@ -54094,7 +54094,7 @@
 "hq/shemot-04/a6/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "בתמונה רק הרגליים ושוליים של גלימה (הראש חתוך מחוץ לתמונה), נראה כגבר",
 "by": "agent-vision"
 },
 "hq/shemot-04/a7/p0": {
@@ -60824,7 +60824,7 @@
 "hq/shemot-45/a8/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ילד קטן בקצה השורה, בלבוש מלא",
 "by": "agent-vision"
 },
 "hq/shemot-45/a8/p2": {
@@ -60890,7 +60890,7 @@
 "hq/shemot-46/a3/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "גברים וילדים קטנים בלבוש מלא, אין נשים",
 "by": "agent-vision"
 },
 "hq/shemot-46/a3/p1": {
@@ -60902,7 +60902,7 @@
 "hq/shemot-46/a3/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "שלושה גברים בבגדי לבן וטורבנים לבנים",
 "by": "agent-vision"
 },
 "hq/shemot-46/a4/p0": {
@@ -60926,7 +60926,7 @@
 "hq/shemot-46/a5/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "שורת שמשות וירחים רבה מאוד, לא ספירה",
 "by": "agent-vision"
 },
 "hq/shemot-46/a5/p1": {
@@ -60938,7 +60938,7 @@
 "hq/shemot-46/a5/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "חמש שמשות בשורה בציור, ולא שבע",
 "by": "agent-vision"
 },
 "hq/shemot-46/a6/p0": {
@@ -60950,7 +60950,7 @@
 "hq/shemot-46/a6/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ילד קטן בלבוש מלא",
 "by": "agent-vision"
 },
 "hq/shemot-46/a6/p2": {
@@ -61042,13 +61042,13 @@
 "hq/shemot-47/a1/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ילד קטן בלבוש מלא ליד השולחן",
 "by": "agent-vision"
 },
 "hq/shemot-47/a1/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "איש וילד בתחתית התמונה, לא בתמונה מרכזית",
 "by": "agent-vision"
 },
 "hq/shemot-47/a2/p0": {
@@ -62362,7 +62362,7 @@
 "hq/shemot-19/b6": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "האנשים הקטנים בשביל ברקע: גברים וילדים עם צאן, ללא נשים נראות",
 "by": "agent-vision"
 },
 "hq/shemot-19/b7": {
@@ -64259,7 +64259,7 @@
 "hq/shmuel1-04/a3/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "הדמות הימנית נראית כצעיר בלי זקן, לבוש כחול; נראית כגבר, כדאי לבדוק בעין",
 "by": "agent-vision"
 },
 "hq/shmuel1-04/a4/p0": {
@@ -66431,7 +66431,7 @@
 "hq/shmuel1-17/a4/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "שיער בינוני על דמות גברית (גלימה, סנדלים) - נבדק",
 "by": "agent-vision"
 },
 "hq/shmuel1-17/a4/p1": {
@@ -73463,7 +73463,7 @@
 "hq/shmuel2-04/b8": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "אנשים קטנים בדרך, לא ברור מהתמונה מי הם; לא תויגו כאנשים",
 "by": "agent-vision"
 },
 "hq/shmuel2-05/b1": {
@@ -76533,7 +76533,7 @@
 "hq/simcha-16/a1/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "על השולחן פיסת כרטיס קטנה; לא ברור אם יש עליה כתב, לכן לא סומנה",
 "by": "agent-vision"
 },
 "hq/simcha-16/a1/p2": {
@@ -78703,7 +78703,7 @@
 "hq/simcha-28/a9/p0": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "התוף מצויר עם פרצוף מצחיק, אבל לא מעוות",
 "by": "agent-vision"
 },
 "hq/simcha-28/a9/p1": {
@@ -78751,7 +78751,7 @@
 "hq/simcha-29/a2/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "ספר התפילה כחול סגור ללא כיתוב",
 "by": "agent-vision"
 },
 "hq/simcha-29/a3/p0": {
@@ -78781,7 +78781,7 @@
 "hq/simcha-29/a4/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "הקוביות ללא ספרות",
 "by": "agent-vision"
 },
 "hq/simcha-29/a4/p2": {
@@ -81369,7 +81369,7 @@
 "hq/vayikra-05/a6/p2": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "הדמות הימנית: פנים צעיר בלי זקן, כיסוי ראש ובגד פסים ארוך. נתייגה כאיש",
 "by": "agent-vision"
 },
 "hq/vayikra-05/a7/p0": {
@@ -87323,7 +87323,7 @@
 "hq/vayikra-44/a3/p1": {
 "status": "ok",
 "flags": [],
-"note": "",
+"note": "נראות 5 נרות, לא 7 כמו ב-en",
 "by": "agent-vision"
 },
 "hq/vayikra-44/a3/p2": {
@@ -138100,10 +138100,9 @@
 "kolcards/x1d759627ddcb": {
 "status": "bad",
 "flags": [
-"dome",
 "other"
 ],
-"note": "ציור תלוי על הקיר ברקע (נוף ירושלים עם כיפה זהובה, כנראה כיפת הסלע). לבדוק ידנית",
+"note": "דמויות מטושטשות ברקע משני צדי התמונה; לא ברור אם הן גברים או נשים",
 "by": "agent-vision"
 },
 "kolcards/x1d8ae444fbcb": {
@@ -166285,6 +166284,847 @@
 "dome"
 ],
 "note": "מגדל גבוה וצר ברקע משמאל, בראש העיר החומה – לבדיקה אם צריח מסגד",
+"by": "agent-vision"
+},
+"tehmeuyar/013": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/014": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/015": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/016": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/017": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/018": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/019": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/020": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/021": {
+"status": "ok",
+"flags": [
+"women"
+],
+"note": "בקצה הקהל למטה, ליד הקיר, דמות עם כיסוי ראש שנראית כאישה",
+"by": "agent-vision"
+},
+"tehmeuyar/022": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/023": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/024": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/025": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/026": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/027": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/028": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/029": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/030": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/031": {
+"status": "ok",
+"flags": [
+"women"
+],
+"note": "בשער ברקע כמה דמויות קטנות בשמלות ארוכות עם כיסוי ראש, ייתכן נשים",
+"by": "agent-vision"
+},
+"tehmeuyar/032": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/033": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/034": {
+"status": "ok",
+"flags": [
+"women"
+],
+"note": "בקבוצת הילדים משמאל כמה דמויות עם כיסוי ראש לבן, ייתכן נערות",
+"by": "agent-vision"
+},
+"tehmeuyar/035": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/036": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/037": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/038": {
+"status": "ok",
+"flags": [
+"women"
+],
+"note": "הדמות הכפופה על הסלע בחזית, ייתכן אישה מבוגרת",
+"by": "agent-vision"
+},
+"tehmeuyar/039": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/040": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/041": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/042": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/043": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/044": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/045": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/046": {
+"status": "bad",
+"flags": [
+"church",
+"other"
+],
+"note": "טירה מימי הביניים על צוק ליד הים, ומגדל דמוי כנסייה בעיירה למטה",
+"by": "agent-vision"
+},
+"tehmeuyar/047": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/048": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפת זהב דמוית כיפת הסלע ברקע, מעבר לחומה",
+"by": "agent-vision"
+},
+"tehmeuyar/049": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/050": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/051": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/052": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/053": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/054": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/055": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/056": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/057": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/058": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/059": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/060": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/061": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/062": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/063": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/064": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/065": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/066": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/067": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/068": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/069": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/070": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/071": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/072": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/073": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/074": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/075": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/076": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/077": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/078": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/079": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/080": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/081": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/082": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/083": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/084": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/085": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/086": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/087": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/088": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/089": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/090": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/091": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/092": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/093": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/094": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/095": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/096": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/097": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/098": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/099": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/100": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/101": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/102": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/103": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/104": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/105": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/106": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/107": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/108": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/109": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/110": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/111": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/112": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/113": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/114": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/115": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/116": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/117": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/118": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/119": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/120": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/121": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/122": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/123": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/124": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/125": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/126": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/127": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/128": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/129": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/130": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/131": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/132": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/133": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/134": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/135": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/136": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/137": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/138": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/139": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/140": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/141": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/142": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/143": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/144": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/145": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/146": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/147": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/148": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/149": {
+"status": "ok",
+"flags": [],
+"note": "",
+"by": "agent-vision"
+},
+"tehmeuyar/150": {
+"status": "ok",
+"flags": [],
+"note": "",
 "by": "agent-vision"
 }
 }

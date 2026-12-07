@@ -70,10 +70,13 @@ def main():
                "p": " › ".join(it.get("topic", [])[1:]), "en": it.get("en", "")[:220],
                "u": fbase + "f/" + fn if need_full else it["files"]["web_url"], "th": "t/" + fn,
                "q": it.get("quiz_page", ""),
+               # 7.12.2026: תיאור מפורט וסימונים (לבוט ולחלון התמונה) – women: יש נשים; has: text/statue/other
+               "d": t.get("he_desc") or "", "w": 1 if t.get("women") else 0, "h": t.get("has") or [],
                # מילים מנורמלות לחיפוש (כולל גרסאות בלי תחיליות/רבים), לפי משקל
                "x": [" ".join(sorted(tokens(" ".join(t.get("he_tags") or [])))), " ".join(sorted(tokens(t.get("he_title", "")))),
                      " ".join(sorted(tokens(c.get("caption", "") + " " + " ".join(c.get("captions", []))))),
-                     " ".join(sorted(tokens(" ".join(it.get("topic", []))))), " ".join(sorted(tokens(ctx)))]}
+                     " ".join(sorted(tokens(" ".join(it.get("topic", []))))), " ".join(sorted(tokens(ctx))),
+                     " ".join(sorted(tokens(t.get("he_desc") or "")))]}
         out.append(rec)
     json.dump({"items": out, "lex": lex}, open(os.path.join(DOCS, "lib.json"), "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))

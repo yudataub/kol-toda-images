@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>בוט ספריית התמונות</title>
+<meta name="description" content="בוט שמכיר כ-55 אלף איורים בדוקים של הקול החמישי – כתבו מה צריך בתמונה, והוא ימצא את המתאימות">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- 7.12.2026: kol-bot /images gets only the conversation; the tools (search_images, image_info) run HERE over lib.json
+     (titles, tags, detailed descriptions d, marks w = women, h = text/statue/other). Same search as index.html, plus the description. -->
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#1f2a3a;--soft:#6b7a90;--line:#dde5ef;--acc:#2f6fb3;--acc2:#e7f0fa;--me:#eef6e9;--navy:#17325a;--warn:#a33}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Heebo,"Segoe UI",Arial,sans-serif}
+header{background:radial-gradient(ellipse at 70% -20%,#2f6fb3 0%,var(--navy) 60%,#0c1a30 100%);color:#fff;padding:22px 16px 18px;text-align:center}
+header .em{font-size:42px;line-height:1}
+header h1{font-family:"Frank Ruhl Libre",serif;margin:6px 0 4px;font-size:28px}
+header p{margin:0;color:#d6e4f5;font-size:15px}
+header a{color:#ffd27a;text-decoration:none;font-size:14px;display:inline-block;margin-top:8px}
+main{max-width:980px;margin:0 auto;padding:16px}
+#chat{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
+.msg{padding:12px 16px;border-radius:14px;max-width:100%;overflow-wrap:anywhere}
+.me{background:var(--me);align-self:flex-start;max-width:85%}
+.bot{background:var(--card);border:1px solid var(--line)}
+.bot.err{border-color:#d9a3a3;background:#fff6f6}
+.bot h3,.bot h4{margin:.6em 0 .3em;font-size:1.05em;color:var(--navy)}
+.bot ul{margin:.3em 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.bot ul li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:15px;line-height:1.45}
+.bot ul li:not(:has(.pic)){grid-column:1/-1;border:0;padding:0;background:none}
+.pic{display:block;cursor:zoom-in;border:0;padding:0;background:none;width:100%;text-align:inherit;font:inherit;color:inherit}
+.pic img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;background:#eee}
+.pic b{display:block;margin-top:5px;color:var(--navy)}
+.pic .mk{font-size:12px;color:var(--warn)}
+.inl{display:inline-block;width:200px;vertical-align:top;margin:4px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.step{font-size:13px;color:var(--soft);background:var(--acc2);border-radius:999px;padding:1px 10px}
+.dots::after{content:"…";animation:d 1s steps(3) infinite}
+@keyframes d{0%{content:"."}50%{content:".."}100%{content:"..."}}
+#intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips button{border:1px solid var(--line);background:var(--acc2);border-radius:999px;padding:6px 12px;font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+#load{font-size:14px;color:var(--soft);margin-top:8px}
+form#f{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0 14px}
+form#f div{display:flex;gap:8px}
+#q{flex:1;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px;min-width:0}
+button.main{font:inherit;padding:10px 18px;border:0;border-radius:12px;background:var(--acc);color:#fff;cursor:pointer;font-weight:700}
+button.main:disabled{opacity:.5}
+.copy{font-size:13px;margin-top:6px;background:none;border:1px solid var(--line);border-radius:8px;padding:2px 8px;cursor:pointer;color:var(--soft)}
+#m{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:9;align-items:center;justify-content:center;padding:16px}
+#m.on{display:flex}
+#m .in{background:var(--card);border-radius:12px;max-width:1000px;width:100%;max-height:95vh;overflow:auto}
+#m img{width:100%;display:block}
+#m .t{padding:12px 16px;font-size:15px;line-height:1.6}
+#m code{background:var(--bg);padding:2px 6px;border-radius:5px;direction:ltr;display:inline-block}
+#m .t button,#m .t a{font:inherit;font-size:14px;padding:4px 10px;border-radius:7px;border:1px solid var(--acc);background:none;color:var(--acc);cursor:pointer;margin:4px 0 0 6px;text-decoration:none;display:inline-block}
+.sig{max-width:980px;margin:10px auto 30px;padding:14px 16px;background:#fff8e6;border:1px solid #f0d58a;border-radius:14px;font-size:15px;text-align:center}
+.sig a{color:#8a5a00;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="em">🤖</div>
+  <h1>בוט ספריית התמונות</h1>
+  <p>מכיר כ-55 אלף איורים בדוקים של הקול החמישי – כתבו מה צריך בתמונה, והוא ימצא את המתאימות</p>
+  <a href="./">← לגלריה המלאה</a>
+</header>
+<main>
+  <div id="chat">
+    <div id="intro">
+      <p>תארו במילים חופשיות מה צריך: שאלה מחידון, רעיון לשקופית, משפט מספר או נושא לשיעור. הבוט מחפש בכותרות, בתגיות ובתיאורים של כל התמונות ובוחר את המתאימות.
+      לחיצה על תמונה מגדילה אותה ונותנת מזהה להעתקה. כשיש בתמונה נשים או כתב – הבוט אומר זאת. למשל:</p>
+      <div class="chips">
+        <button>ילד מברך על תפוח בדבש בראש השנה</button>
+        <button>תמונה לשאלה: מה עושים כשמוצאים ארנק ברחוב?</button>
+        <button>דוד המלך מנגן בכינור, בלי נשים ובלי כתב</button>
+        <button>שקיעה מעל ירושלים לשקופית סיום</button>
+        <button>כהן גדול בבגדי כהונה</button>
+      </div>
+      <div id="load">טוען את הספרייה…</div>
+    </div>
+  </div>
+  <form id="f"><div><input id="q" placeholder="איזו תמונה צריך?" autocomplete="off"><button class="main" id="send">שליחה</button></div></form>
+</main>
+<div class="sig">📚 עוד חומרי לימוד – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/search/" target="_blank" rel="noopener">חיפוש במאגר</a><br>
+המאגר המלא: <a href="https://www.kol-toda.co.il/" target="_blank" rel="noopener">https://www.kol-toda.co.il/</a></div>
+<div id="m"><div class="in"><img id="mi" alt=""><div class="t" id="mt"></div></div></div>
+<script>
+const API = "https://kol-bot.kol-bot.workers.dev/images";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const ERR = {daily_limit: "הגענו למכסת השאלות היומית. נסו שוב מחר.", busy: "השרת עמוס כרגע. נסו שוב בעוד רגע.",
+             no_key: "הבוט עוד לא מוכן.", bad_request: "השיחה ארוכה מדי – רעננו את הדף ושאלו שוב.", server: "אין חיבור לשרת הבוט."};
+let history = [], busy = false, D = null, BY = {};
+
+// ---- the library search (same normalization and weights as index.html, + the detailed description)
+const FIN = {"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"}, P2 = ["וה","וב","ול","ומ","וש","שה","שב","של","מה","כש","לה","בה","וכ"], P1 = "והבלמשכ";
+function norm(s) { s = String(s || "").replace(/[֑-ׇ]/g, "").replace(/[״"׳'־–-]/g, " ").replace(/[ךםןףץ]/g, c => FIN[c]).toLowerCase();
+  return s.replace(/[^\wא-ת\s]/g, " ").replace(/\s+/g, " ").trim(); }
+function variants(t) { const o = {[t]: 1}; if (!/^[א-ת]+$/.test(t)) return Object.keys(o); const b = [t];
+  if (t.length >= 5 && P2.includes(t.slice(0, 2))) b.push(t.slice(2)); if (t.length >= 4 && P1.includes(t[0])) b.push(t.slice(1));
+  b.forEach(x => { o[x] = 1; if (x.length >= 5 && /(ימ|ות)$/.test(x)) o[x.slice(0, -2)] = 1; if (x.length >= 4 && /ה$/.test(x)) o[x.slice(0, -1)] = 1; });
+  return Object.keys(o); }
+function toks(s) { const o = {}; norm(s).split(" ").forEach(t => { if (t.length >= 2) variants(t).forEach(v => o[v] = 1); }); return o; }
+const W = [3, 2.5, 2, 1.5, 0.7, 1.2];
+function expand(q) { const qt = toks(q), qn = " " + norm(q) + " ", extra = {}, en = {};
+  (q.toLowerCase().match(/[a-z]+/g) || []).forEach(w => en[w] = 1);
+  Object.keys(D.lex).forEach(k => { const keys = [k].concat(D.lex[k].he);
+    if (keys.some(s => { const n = norm(s); return qn.includes(" " + n + " ") || (n.length >= 3 && qt[n]); })) {
+      keys.forEach(s => Object.keys(toks(s)).forEach(t => { if (!qt[t]) extra[t] = 1; })); D.lex[k].en.forEach(w => en[w.toLowerCase()] = 1); } });
+  return [qt, extra, en]; }
+function search({query = "", kind = "scene", no_women = false, no_text = false, n = 16}) {
+  n = Math.max(1, Math.min(24, n | 0 || 16)); const K = kind === "panel" ? "p" : kind === "any" ? "" : "s";
+  const [qt, ex, en] = expand(query), qn = norm(query), res = [], per = {};
+  for (const it of D.items) {
+    if (K && it.k !== K) continue; if (no_women && it.w) continue; if (no_text && (it.h || []).includes("text")) continue;
+    if (!it._x) it._x = it.x.map(f => { const o = {}; f.split(" ").forEach(t => o[t] = 1); return o; });
+    let s = 0;
+    it._x.forEach((f, i) => { for (const t in qt) if (f[t]) s += W[i]; for (const t in ex) if (f[t]) s += W[i] * .5; });
+    (it.en.toLowerCase().match(/[a-z]+/g) || []).forEach(w => { if (en[w]) s += 1.5; });
+    if (qn.length >= 3 && (norm(it.t).includes(qn) || norm(it.g.join(" ")).includes(qn))) s += 4;
+    if (s > 0) res.push([s, it]);
+  }
+  res.sort((a, b) => b[0] - a[0]); const out = [];
+  for (const [s, it] of res) { const g = it.p || it.id; if ((per[g] = (per[g] || 0) + 1) > 3) continue; out.push(it); if (out.length >= n) break; }
+  return {found: res.length, images: out.map(rec)};
+}
+const rec = it => ({id: it.id, title: it.t || it.en.slice(0, 80), tags: it.g, desc: it.d || undefined, topic: it.p || undefined,
+                    women: it.w ? true : undefined, has: (it.h && it.h.length) ? it.h : undefined, kind: {s: "scene", p: "panel", t: "triptych"}[it.k]});
+const TOOLS = {search_images: i => search(i || {}), image_info: i => BY[(i || {}).id] ? {...rec(BY[i.id]), english: BY[i.id].en, quiz: BY[i.id].q || undefined} : {error: "אין תמונה כזו"}};
+const READY = fetch("lib.json").then(r => r.json()).then(j => { D = j; j.items.forEach(it => BY[it.id] = it); $("load").textContent = j.items.length.toLocaleString("he") + " תמונות נטענו ✓"; });
+
+// ---- answers: a little markdown; [title](img:id) becomes a picture card
+function marks(it) { const m = [it.w ? "יש נשים" : "", (it.h || []).includes("text") ? "יש כתב" : "", (it.h || []).includes("statue") ? "פסל" : ""].filter(Boolean);
+  return m.length ? `<span class="mk">⚠️ ${m.join(" · ")}</span>` : ""; }
+function pic(id, title, inline) {
+  const it = BY[id]; if (!it) return esc(title);
+  return `<button type="button" class="pic${inline ? " inl" : ""}" data-id="${esc(id)}"><img loading="lazy" src="${esc(it.th)}" alt=""><b>${title}</b>${marks(it)}</button>`;
+}
+function md(t) {
+  const lines = esc(t).split("\n"); let out = "", list = false;
+  for (const l of lines) {
+    const li = /^\s*(?:[-*•]|\d+\.)\s+(.*)/.exec(l);
+    let body = li ? li[1] : l;
+    body = body.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\[([^\]]+)\]\(img:([^)\s]+)\)/g, (_, a, id) => pic(id, a, !li))
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    const h = /^#{1,4}\s+(.*)/.exec(l);
+    if (li) { if (!list) { out += "<ul>"; list = true; } out += `<li>${body}</li>`; continue; }
+    if (list) { out += "</ul>"; list = false; }
+    out += h ? `<h4>${h[1]}</h4>` : l.trim() ? `<p>${body}</p>` : "";
+  }
+  return out + (list ? "</ul>" : "");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".pic"); if (!b) return;
+  const it = BY[b.dataset.id]; if (!it) return;
+  $("mi").src = it.u; $("m").classList.add("on");
+  $("mt").innerHTML = `<div style="font-size:18px;font-weight:700">${esc(it.t || "")}</div>` + (it.d ? `<p>${esc(it.d)}</p>` : "") +
+    `<div>${it.g.map(esc).join(" · ")}</div>` + marks(it) + (it.p ? `<div>📂 ${esc(it.p)}</div>` : "") +
+    `<div style="margin-top:6px"><code>${esc(it.id)}</code></div><button data-c="${esc(it.id)}">📋 העתקת המזהה</button>` +
+    `<a href="${esc(it.u)}" target="_blank" rel="noopener">⬇️ תמונה מלאה</a>` + (it.q ? `<a href="${esc(it.q)}" target="_blank" rel="noopener">🎯 החידון</a>` : "");
+});
+$("m").addEventListener("click", e => {
+  const c = e.target.closest("button[data-c]");
+  if (c) { navigator.clipboard.writeText(c.dataset.c); c.textContent = "✓ הועתק"; return; }
+  if (e.target === $("m") || e.target === $("mi")) $("m").classList.remove("on");
+});
+addEventListener("keydown", e => { if (e.key === "Escape") $("m").classList.remove("on"); });
+
+function add(cls, html) { const d = document.createElement("div"); d.className = "msg " + cls; d.innerHTML = html; $("chat").appendChild(d); d.scrollIntoView({block: "end", behavior: "smooth"}); return d; }
+function trimmed() { const s = history.map((m, i) => m.role === "user" && typeof m.content === "string" ? i : -1).filter(i => i >= 0); return s.length > 3 ? history.slice(s[s.length - 3]) : history; }
+async function callServer(onText) {
+  let r;
+  try { r = await fetch(API, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({messages: trimmed()})}); }
+  catch (e) { return {error: "server"}; }
+  if (!r.ok || !(r.headers.get("Content-Type") || "").includes("event-stream")) { let e = {}; try { e = await r.json(); } catch (_) {} return {error: e.error || "server"}; }
+  const blocks = [], json = {}; let stop = null, buf = "";
+  const reader = r.body.pipeThrough(new TextDecoderStream()).getReader();
+  for (;;) {
+    const {value, done} = await reader.read(); if (done) break;
+    buf += value; let cut;
+    while ((cut = buf.indexOf("\n\n")) >= 0) {
+      const line = buf.slice(0, cut); buf = buf.slice(cut + 2);
+      if (!line.startsWith("data: ")) continue;
+      const ev = JSON.parse(line.slice(6));
+      if (ev.type === "kt_error") return {error: ev.error};
+      if (ev.type === "content_block_start") { blocks[ev.index] = structuredClone(ev.content_block); if (blocks[ev.index].type === "tool_use") json[ev.index] = ""; }
+      else if (ev.type === "content_block_delta") {
+        const b = blocks[ev.index], d = ev.delta;
+        if (d.type === "text_delta") { b.text += d.text; onText(blocks.filter(x => x && x.type === "text").map(x => x.text).join("\n")); }
+        else if (d.type === "input_json_delta") json[ev.index] += d.partial_json;
+        else if (d.type === "thinking_delta") b.thinking += d.thinking;
+        else if (d.type === "signature_delta") b.signature = d.signature;
+      } else if (ev.type === "content_block_stop" && ev.index in json) {
+        try { const v = JSON.parse(json[ev.index] || "{}"); blocks[ev.index].input = v && typeof v === "object" && !Array.isArray(v) ? v : {}; } catch (_) { blocks[ev.index].input = {}; }
+      } else if (ev.type === "message_delta") stop = ev.delta.stop_reason;
+    }
+  }
+  return {content: blocks.filter(Boolean), stop_reason: stop};
+}
+const STEP = {search_images: i => "🔎 " + [i.query, i.no_women && "בלי נשים", i.no_text && "בלי כתב", i.kind && i.kind !== "scene" && i.kind].filter(Boolean).join(" · "),
+              image_info: i => "🖼️ " + (i.id || "")};
+async function ask(text) {
+  if (busy || !text.trim()) return;
+  busy = true; $("send").disabled = true;
+  try { await READY; } catch (e) { add("bot err", "הספרייה לא נטענה – רעננו את הדף."); busy = false; $("send").disabled = false; return; }
+  $("intro")?.remove();
+  add("me", esc(text)); history.push({role: "user", content: text});
+  const box = add("bot", `<div class="steps"><span class="step dots">חושב</span></div>`);
+  const steps = [];
+  const stepsHtml = wait => `<div class="steps">${steps.map(s => `<span class="step">${s}</span>`).join("")}${wait ? `<span class="step dots">${wait}</span>` : ""}</div>`;
+  try {
+    let done = false;
+    for (let round = 0; round < 10 && !done; round++) {
+      const r = await callServer(t => { box.innerHTML = stepsHtml("") + md(t); });
+      if (r.error) throw new Error(r.error);
+      if (r.stop_reason === "max_tokens") r.content = r.content.filter(b => b.type !== "tool_use");
+      history.push({role: "assistant", content: r.content});
+      const uses = r.content.filter(b => b.type === "tool_use");
+      if (r.stop_reason !== "tool_use" || !uses.length) {
+        const t = r.content.filter(b => b.type === "text").map(b => b.text).join("\n").trim();
+        box.innerHTML = stepsHtml("") + md(t || "לא התקבלה תשובה. נסו לנסח אחרת.");
+        const c = document.createElement("button"); c.className = "copy"; c.textContent = "📋 העתקת התשובה";
+        c.onclick = () => navigator.clipboard.writeText(t); box.appendChild(c);
+        done = true; break;
+      }
+      const results = uses.map(u => {
+        const i = u.input || {};
+        if (!TOOLS[u.name]) return {type: "tool_result", tool_use_id: u.id, is_error: true, content: "unknown tool"};
+        steps.push(esc(STEP[u.name](i)));
+        return {type: "tool_result", tool_use_id: u.id, content: JSON.stringify(TOOLS[u.name](i))};
+      });
+      box.innerHTML = stepsHtml("בוחר תמונות");
+      history.push({role: "user", content: results});
+    }
+    if (!done) box.innerHTML = stepsHtml("") + md("לא הצלחתי להגיע לתשובה. נסו לנסח את הבקשה אחרת.");
+  } catch (e) {
+    box.classList.add("err"); box.innerHTML = esc(ERR[e.message] || "משהו השתבש. נסו שוב בעוד רגע.");
+    const last = history.map(m => m.role === "user" && typeof m.content === "string").lastIndexOf(true); history = history.slice(0, last);
+  }
+  busy = false; $("send").disabled = false; $("q").focus();
+}
+const P = new URLSearchParams(location.search);
+if (P.get("q")) ask(P.get("q"));
+$("f").onsubmit = e => { e.preventDefault(); const t = $("q").value; $("q").value = ""; ask(t); };
+document.querySelectorAll(".chips button").forEach(b => b.onclick = () => ask(b.textContent));
+</script>
+</body>
+</html>

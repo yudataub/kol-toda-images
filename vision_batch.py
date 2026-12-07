@@ -19,7 +19,7 @@ OUT = {"church", "dome"}   # 7.12.2026 (המשתמש): רק צלב וכיפת ה
 EMO = re.compile(r"[^\w\s׳״'\"\-–›,.()]+", re.U)
 DESC_LIST = os.path.join(VJ, "batch-2026-12-07.txt")   # גיליונות שחייבים he_desc (תיאור מפורט לבוט, בקשת המשתמש 7.12)
 NEED_DESC = set(open(DESC_LIST, encoding="utf-8").read().split()) if os.path.exists(DESC_LIST) else set()
-NEED_HAS = set()   # גיליונות חדשים (אחרי 7.12) נבדקים עם הכלל החדש: סימון text/statue/other/women חייב גם תיוג
+NEED_HAS = set(open(os.path.join(VJ, "batch-has.txt"), encoding="utf-8").read().split()) if os.path.exists(os.path.join(VJ, "batch-has.txt")) else set()   # גיליונות חדשים (אחרי 7.12) נבדקים עם הכלל החדש: סימון text/statue/other/women חייב גם תיוג
 
 
 def jl(p, default=None):

@@ -45,7 +45,7 @@ footer a{color:var(--c1)}
 </style>
 </head>
 <body>
-<header><h1>🖼️ ספריית התמונות</h1><p>איורים בדוקים מחידוני ההלכה ומספרי ההלכה – חפשו, בחרו, והכניסו לספר</p></header>
+<header><h1>🖼️ ספריית התמונות</h1><p>כ-55 אלף איורים בדוקים – חפשו, בחרו, והכניסו לספר · <a href="bot.html" style="color:#ffd27a;font-weight:700">🤖 שאלו את הבוט – הוא מכיר כל תמונה</a></p></header>
 <div class="bar"><div class="wrap">
   <input id="q" type="search" placeholder="חיפוש – למשל: נטילת ידיים, שופר, ילד מתפלל, סוכה, חלה…" autocomplete="off">
   <div class="chips" id="kinds">
@@ -66,7 +66,7 @@ function variants(t){var o={};o[t]=1;if(!/^[א-ת]+$/.test(t))return Object.keys
   if(t.length>=5&&P2.indexOf(t.slice(0,2))>=0)b.push(t.slice(2)); if(t.length>=4&&P1.indexOf(t[0])>=0)b.push(t.slice(1));
   b.forEach(function(x){o[x]=1;if(x.length>=5&&/(ימ|ות)$/.test(x))o[x.slice(0,-2)]=1;if(x.length>=4&&/ה$/.test(x))o[x.slice(0,-1)]=1;});return Object.keys(o);}
 function toks(s){var o={};norm(s).split(" ").forEach(function(t){if(t.length>=2)variants(t).forEach(function(v){o[v]=1})});return o;}
-var D=null,KIND="s",SEL=[],SHOWN=[],W=[3,2.5,2,1.5,0.7];
+var D=null,KIND="s",SEL=[],SHOWN=[],W=[3,2.5,2,1.5,0.7,1.2];
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function expand(q){var qt=toks(q),qn=" "+norm(q)+" ",extra={},en={};(q.toLowerCase().match(/[a-z]+/g)||[]).forEach(function(w){en[w]=1});
@@ -94,7 +94,9 @@ function basket(){$("basket").classList.toggle("on",SEL.length>0);$("bn").textCo
 function toast(t){$("toast").textContent=t;$("toast").style.display="block";setTimeout(function(){$("toast").style.display="none"},1800)}
 function copy(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast("הועתק ✔")},function(){prompt("העתיקו:",t)})}
 function open_(it){$("lbbox").innerHTML='<img src="'+it.u+'" alt=""><h3>'+esc(it.t||"")+'</h3><div class="tags">'+it.g.map(function(g){return"<span>"+esc(g)+"</span>"}).join("")+
-  '</div><div class="meta">📂 '+esc(it.p)+'<br>🔤 '+esc(it.en)+'<br>🆔 '+esc(it.id)+'</div>'+
+  '</div>'+(it.d?'<p style="margin:6px 0;line-height:1.6">'+esc(it.d)+'</p>':'')+
+  ((it.w||(it.h&&it.h.length))?'<div class="meta" style="color:#a33">⚠️ '+[it.w?"יש בתמונה נשים (לא לאתר ולספרים הפתוחים)":"",(it.h||[]).indexOf("text")>=0?"יש בה כתב":"",(it.h||[]).indexOf("statue")>=0?"יש בה פסל":""].filter(Boolean).join(" · ")+'</div>':'')+
+  '<div class="meta">📂 '+esc(it.p)+'<br>🔤 '+esc(it.en)+'<br>🆔 '+esc(it.id)+'</div>'+
   '<button class="btn" id="lbadd">'+(SEL.indexOf(it.id)>=0?"✔ בסל":"➕ לסל")+'</button><button class="btn g" id="lbcopy">📋 העתקת מזהה</button>'+
   '<a class="btn g" href="'+it.u+'" target="_blank" rel="noopener">⬇️ תמונה מלאה</a>'+(it.q?'<a class="btn g" href="'+it.q+'" target="_blank" rel="noopener">🎯 החידון</a>':"")+
   '<button class="btn g" id="lbx">✖ סגירה</button>';$("lb").classList.add("on");
