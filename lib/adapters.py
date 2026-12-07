@@ -265,6 +265,8 @@ def sp():
     import importlib.util
     spec = importlib.util.spec_from_file_location("seder_prompts", os.path.join(SEDER, "prompts.py"))
     pm = importlib.util.module_from_spec(spec)
+    if SEDER not in sys.path:   # 1.12.2026: prompts.py imports neviim_data from its own folder
+        sys.path.insert(0, SEDER)
     spec.loader.exec_module(pm)
     scenes = json.load(open(os.path.join(SEDER, "scenes.json"), encoding="utf-8"))
     items = []
@@ -340,4 +342,69 @@ def tiyul():
                           he_ctx={"page_title": nm, "page_desc": "מקום טיול ליד קרית אתא"},
                           topic=["טיולים", "ארץ ישראל", nm], topic_key="tiyul", reviewed=True, has_text=False,
                           files={"master": f, "web_url": "https://yudataub.github.io/kol-toda-img-4/ata-tiyulim/img/%s.webp" % stem}))
+    return items
+
+
+def kolcards():
+    """Card pictures for kol-toda.co.il topic pages (Gemini, 27-28.11.2026): kol/card_art/<key>.webp on the site.
+    C:/YUDA/generated-images/kol-cards/<key>.jpg + _meta.json (card title, scene). Reviewed by eye (no women, no text, no domes)."""
+    d = r"C:\YUDA\generated-images\kol-cards"
+    mf = os.path.join(d, "_meta.json")
+    if not os.path.exists(mf):
+        return []
+    meta = json.load(open(mf, encoding="utf-8"))
+    items = []
+    for k, m in sorted(meta.items()):
+        f = os.path.join(d, k + ".jpg")
+        if not os.path.exists(f):
+            continue
+        t = plain(m.get("title", ""))
+        items.append(dict(id="kolcards/" + k, source="kolcards", engine="gemini", style="painterly", kind="scene",
+                          en=m.get("scene", ""), he_ctx={"page_title": t, "page_desc": "תמונת כרטיס באתר קול תודה"},
+                          topic=["כרטיסי האתר", t], topic_key="kolcards", reviewed=True, has_text=False,
+                          files={"master": f, "web_url": ""}))
+    return items
+
+
+def mekormiun():
+    """Pictures made for the Mekor Chaim sorting game /mekor-haim-quiz/miun/ (AGY + Gemini, 6.12.2026), one per case that had no
+    fitting quiz scene. Map: torah-game/mekor-miun/tools/img_extra.json (k -> file), prompts img_prompts.json, case text img_candidates.json.
+    Reviewed by eye (no women, no text)."""
+    t = r"C:\Users\User\torah-game\mekor-miun\tools"
+    ef = os.path.join(t, "img_extra.json")
+    if not os.path.exists(ef):
+        return []
+    ex = json.load(open(ef, encoding="utf-8"))
+    pr = json.load(open(os.path.join(t, "img_prompts.json"), encoding="utf-8"))
+    ca = json.load(open(os.path.join(t, "img_candidates.json"), encoding="utf-8"))
+    items = []
+    for k, f in sorted(ex.items(), key=lambda x: int(x[0])):
+        if "generated-images" not in f.replace("\\", "/") or not os.path.exists(f):
+            continue
+        txt = plain(ca[int(k)]["t"])
+        items.append(dict(id="mekormiun/k" + k, source="mekormiun", engine="gemini", style="painterly", kind="scene",
+                          en=pr.get(k, ""), he_ctx={"page_title": txt, "page_desc": "משחק המיון של מקור חיים – לא יצא, מצווה או הידור"},
+                          topic=["הלכה", "מקור חיים", txt], topic_key="mekormiun", reviewed=True, has_text=False,
+                          files={"master": f, "web_url": ""}))
+    return items
+
+
+def tehmeuyar():
+    """Chapter pictures for "תהילים המאויר" (AGY + Gemini, 7.12.2026), one per chapter 13-150 at the top of the chapter.
+    Masters C:/YUDA/generated-images/2026-12-07-tehillim-NNN.jpg; prompt + chapter theme in torah-game/tehillim-meuyar/out/NNN.json.
+    Reviewed by eye (no women, no text, no domes; Jesus-like figures redrawn)."""
+    od = r"C:\Users\User\torah-game\tehillim-meuyar\out"
+    if not os.path.isdir(od):
+        return []
+    items = []
+    for p in sorted(glob.glob(os.path.join(od, "*.json"))):
+        k = int(os.path.basename(p)[:3])
+        f = r"C:\YUDA\generated-images\2026-12-07-tehillim-%03d.jpg" % k
+        if not os.path.exists(f):
+            continue
+        o = json.load(open(p, encoding="utf-8"))
+        items.append(dict(id="tehmeuyar/%03d" % k, source="tehmeuyar", engine="gemini", style="painterly", kind="scene",
+                          en=o.get("image_prompt", ""), he_ctx={"page_title": "תהילים פרק %d" % k, "page_desc": plain(o.get("theme_he", ""))},
+                          topic=["תנ״ך", "תהילים", "תהילים פרק %d" % k], topic_key="tehmeuyar", reviewed=True, has_text=False,
+                          files={"master": f, "web_url": ""}))
     return items

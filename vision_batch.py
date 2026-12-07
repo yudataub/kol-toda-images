@@ -16,6 +16,8 @@ NIK = re.compile(r"[֑-ׇ]")
 BAD = re.compile(r"(?:^|\s)(?:אישה|אשה|נשים|ילדה|ילדות|בחורה|אמא|סבתא|בת)(?=\s|$)")
 FLAGS = {"women", "text", "church", "statue", "dome", "other"}
 EMO = re.compile(r"[^\w\s׳״'\"\-–›,.()]+", re.U)
+DESC_LIST = os.path.join(VJ, "batch-2026-12-07.txt")   # גיליונות שחייבים he_desc (תיאור מפורט לבוט, בקשת המשתמש 7.12)
+NEED_DESC = set(open(DESC_LIST, encoding="utf-8").read().split()) if os.path.exists(DESC_LIST) else set()
 
 
 def jl(p, default=None):
@@ -48,6 +50,9 @@ def make():
     for n in jl(os.path.join(D, "tagjobs", "new.json")):
         i = n["id"]
         if i in tags or i in skip or rev.get(i, {}).get("status") == "bad" or i not in items:
+            continue
+        f = items[i]["files"]                                    # בלי קובץ תמונה (מחכה לריצת הלילה) – לא מתייגים
+        if not ((f.get("clean") and os.path.exists(f["clean"])) or (f.get("master") and os.path.exists(f["master"]))):
             continue
         groups[(series(i), "p" if items[i]["kind"] == "panel" else "s")].append(n)
     font = ImageFont.truetype("arialbd.ttf", 20)
@@ -106,7 +111,10 @@ def check(k):
             err.append("כותרת: %s | %s" % (i, ti))
         if not isinstance(tg, list) or not (6 <= len(tg) <= 12) or any(NIK.search(x) or len(x.split()) > 3 for x in tg):
             err.append("תגיות (6-12, קצרות, בלי ניקוד): %s | %s" % (i, tg))
-        if BAD.search(ti + " " + " ".join(tg if isinstance(tg, list) else [])):
+        de = t.get("he_desc", "")
+        if k in NEED_DESC and (not isinstance(de, str) or NIK.search(de) or not (20 <= len(de.split()) <= 90)):
+            err.append("he_desc (תיאור מפורט, 20-90 מילים, בלי ניקוד): %s | %s" % (i, str(de)[:60]))
+        if BAD.search(ti + " " + " ".join(tg if isinstance(tg, list) else []) + " " + (de if isinstance(de, str) else "")):
             err.append("אישה/ילדה בתיוג (אם באמת יש – לסמן flags women): %s | %s" % (i, ti))
     if set(part) - set(job):
         err.append("מזהים מיותרים: %d" % len(set(part) - set(job)))
@@ -142,6 +150,8 @@ def merge():
                 tags.pop(i, None)
             else:
                 tags[i] = {"he_title": t["he_title"], "he_tags": t["he_tags"]}
+                if t.get("he_desc"):
+                    tags[i]["he_desc"] = t["he_desc"]
                 rev[i] = {"status": "ok", "flags": [], "note": "", "by": "agent-vision"}
                 flagged.pop(i, None)
                 ok += 1
