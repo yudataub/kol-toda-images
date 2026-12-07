@@ -1,98 +1,10 @@
 [
 {
-"id": "hq/avot-01/a4/p1",
-"en": "a boy wearing a kippah sitting inside a large tent with an open book, only one boy, no text (in the tent)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "באהל",
-"question": "איפה היה יהושע מנעוריו?",
-"section": ""
-},
-{
-"id": "hq/avot-01/a8/p0",
-"en": "a boy wearing a kippah smiling and handing a small thank-you card to a bearded teacher, only a boy and a teacher, no text (thank you)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "תודה",
-"question": "מה אומרים למורה שלמד אותי?",
-"section": ""
-},
-{
-"id": "hq/avot-01/b3",
-"en": "a few older bearded men in robes sitting together with one scroll, only men, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "מי היו הזקנים שקבלו מיהושע?",
-"section": ""
-},
-{
-"id": "hq/avot-01/b4",
-"en": "a group of bearded men in robes standing in an ancient hall with open prayer books, only men, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "למה נקראו ״אנשי כנסת הגדולה״?",
-"section": ""
-},
-{
-"id": "hq/avot-01/b5",
-"en": "a boy wearing a kippah thanking a friend wearing a kippah at a desk, then both smiling over an open notebook, only two boys, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "חבר הסביר לך את השעור והצלחת במבחן. מה עושים כמו חוליה בשרשרת?",
-"section": ""
-},
-{
-"id": "hq/avot-01/b6",
-"en": "a boy wearing a kippah teaching a blessing to a younger boy wearing a kippah at a table, only two boys, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "למדת ברכה חדשה מהמורה. מה השלב הבא בשרשרת?",
-"section": ""
-},
-{
-"id": "hq/avot-02/a2/p1",
-"en": "a large open book on a wooden stand in a study hall, no people, no text (Torah)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "תורה",
-"question": "על מה העולם עומד?",
-"section": ""
-},
-{
 "id": "hq/avot-02/a6/p0",
 "en": "a group of cats resting on a roof, no people, no text (cats)",
 "topic": "📜 פרקי אבות – חכמה לחיים",
 "caption": "החתולים",
 "question": "התורה עוזרת לי להיות טוב ל…",
-"section": ""
-},
-{
-"id": "hq/avot-02/a6/p1",
-"en": "a boy wearing a kippah studying happily at a desk with an open book, only one boy, no text (myself)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "עצמי",
-"question": "התורה עוזרת לי להיות טוב ל…",
-"section": ""
-},
-{
-"id": "hq/avot-03/b5",
-"en": "two boys wearing kippot studying together over an open notebook, one helping the other, only two boys, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "חבר בקש ממך לעזר לו בשעור. איך עוזרים מאהבה?",
-"section": ""
-},
-{
-"id": "hq/avot-04/a1/p0",
-"en": "a bearded sage in a robe standing beside a table with books in a home, only one man, no text (Yosei ben Yoezer)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "יוסי בן יועזר",
-"question": "מי אמר ״יהי ביתך בית ועד לחכמים״?",
-"section": ""
-},
-{
-"id": "hq/avot-04/a2/p0",
-"en": "a boy wearing a kippah staring at a round wall clock, only one boy, no text (the clock)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "את השעון",
-"question": "את מה שותים בצמא?",
 "section": ""
 },
 {
@@ -112,62 +24,6 @@
 "section": ""
 },
 {
-"id": "hq/avot-05/b6",
-"en": "a boy wearing a kippah holding a test paper with a happy thankful look, looking upward, only one boy, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "הצלחת במבחן. מה אומרים בלב לפי המשנה?",
-"section": ""
-},
-{
-"id": "hq/avot-05/b7",
-"en": "a young man in a robe opening a big book with a determined smile in a study hall, only one man, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "מה לומדים מרבי אליעזר שהתחיל ללמד מאחר?",
-"section": ""
-},
-{
-"id": "hq/avot-06/b4",
-"en": "a boy wearing a kippah smiling warmly at a teacher with a beard who explains something at a table with an open book, only a boy and a teacher, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "המורה הסביר לך משהו קשה, ועכשיו הבנת. מה מתאים לחכם?",
-"section": ""
-},
-{
-"id": "hq/avot-07/a1/p1",
-"en": "a round wall clock on a plain wall, no people, no text (what time)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "מה השעה",
-"question": "מה שואל רבי במשנה?",
-"section": ""
-},
-{
-"id": "hq/avot-08/a9/p0",
-"en": "a boy wearing a kippah frowning over a list of problems in a notebook, only one boy, no text (problems)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "בעיות",
-"question": "מה כותבים ברשימה ״גלידה מה׳״?",
-"section": ""
-},
-{
-"id": "hq/avot-09/a9/p2",
-"en": "a boy wearing a kippah walking past a classmate wearing a kippah in silence with a blank face, only two boys, no text (says nothing)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "לא אומרים כלום",
-"question": "מה אומרים השבוע לאדם אחד?",
-"section": ""
-},
-{
-"id": "hq/avot-10/a4/p1",
-"en": "a bearded teacher writing a hard problem on a blackboard while boys wearing kippot look puzzled, only a man and boys, no text (a very hard quiz)",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "חידון קשה מאד",
-"question": "מה אמר רבה לפני השעור?",
-"section": ""
-},
-{
 "id": "hq/avot-10/b1",
 "en": "a bright sunrise over a green valley with a boy wearing a kippah standing on a hill with open arms, only one boy, no text",
 "topic": "📜 פרקי אבות – חכמה לחיים",
@@ -176,395 +32,11 @@
 "section": ""
 },
 {
-"id": "hq/avot-10/b2",
-"en": "a wise bearded man in a royal Persian-style robe handing a scroll to a seated king in an ornate hall, only two men, no text",
-"topic": "📜 פרקי אבות – חכמה לחיים",
-"caption": "",
-"question": "למה אסתר ראויה להיות גואלת, לפי המהר״ל?",
-"section": ""
-},
-{
 "id": "hq/avot-10/b7",
 "en": "a boy wearing a kippah writing in a notebook at a table with a small lamp, a calm smile, only one boy, no text",
 "topic": "📜 פרקי אבות – חכמה לחיים",
 "caption": "",
 "question": "מה המעשה לשבוע בשעור האחרון?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-01/a3/p1",
-"en": "a scribe sitting and writing on a scroll while a long line of men waits in front of him, desert camp, only men, no women, no text (counting the people)",
-"topic": "🏕️ חמש במדבר",
-"caption": "סופרים את העם",
-"question": "מה צוה ה׳ את משה לעשות?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-01/a6/p0",
-"en": "a scribe writing names on a long scroll while men come one by one to him, only men, no women, no text on the scroll (counting by names)",
-"topic": "🏕️ חמש במדבר",
-"caption": "כותבים שמות",
-"question": "איך ספרו את בני ישראל?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-01/b2",
-"en": "ancient scribes' scrolls and a leader's wooden staff lying on a flat rock in front of a desert camp, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה הנושא המרכזי של פסוקים א׳–ד׳ בפרק א׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-01/b8",
-"en": "a pile of ancient silver coins in a wooden bowl on a table in a tent, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה אומר רש״י על המלה ׳לגלגלתם׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-04/a6/p1",
-"en": "an open ancient parchment scroll lying on a stone table in warm light, no people, no text (Torah scroll)",
-"topic": "🏕️ חמש במדבר",
-"caption": "תורה",
-"question": "מה למד משה את בני אהרן?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-05/a4/p0",
-"en": "an ancient Egyptian king with a tall crown sitting on a stone throne, only a man, no idols, no text (pharaoh)",
-"topic": "🏕️ חמש במדבר",
-"caption": "לפרעה",
-"question": "למי נתן משה את הכסף?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-07/b2",
-"en": "an open ancient parchment scroll on a stone table with a clear blank gap between two columns of unreadable marks, soft morning light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "באיזה פסוק מתחיל נושא חדש, ובמה אפשר לזהות זאת?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-08/b2",
-"en": "two columns of an ancient parchment scroll with a clear blank gap between them, soft morning light, no readable letters, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "באיזה פסוק מתחיל נושא חדש אחרי סוף היחידה, ומה הסימן?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-08/b3",
-"en": "a warm quiet scene of an open ancient scroll glowing softly in lamplight next to a clay lamp, no readable letters, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה למדו חז״ל מכך ששם ה׳ הגדול נמחק בשביל השלום?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-09/b2",
-"en": "an open ancient parchment scroll with a single repeated unreadable pattern in neat rows, soft light, no readable letters, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איזו מלה, בצורות שונות, חוזרת בפסוקים א׳–ו׳ ומנחה את היחידה?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-10/a7/p1",
-"en": "the golden ark chest with a plain gold cover standing in a tent, no figures, no people, no text (the ark)",
-"topic": "🏕️ חמש במדבר",
-"caption": "על ארון הברית",
-"question": "על מי הכהנים שמים את שם ה׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-12/b4",
-"en": "an open ancient scroll and a clay oil lamp on a wooden table in a desert tent, warm golden light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "למה זכו בני יששכר להקריב ביום השני, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-16/b2",
-"en": "an ancient parchment scroll opened on a stone table with a clear blank gap between two columns of unreadable marks, a soft light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איך אפשר לדעת שפסוק י״א פותח יחידה חדשה?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-16/b8",
-"en": "a shofar horn lying on a wooden table beside an open prayer book with unreadable marks, warm light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה למדו חכמים מסוף הפסוק ׳והיו לכם לזכרון לפני אלהיכם אני ה׳ אלהיכם׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-17/b2",
-"en": "an ancient parchment scroll opened on a stone table, the first and last lines marked by two small ribbons, unreadable marks, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איזה זוג פסוקים פותח ומסים את היחידה?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-17/b7",
-"en": "an open ancient scroll with a short passage set apart between two blank gaps and small marks at its edges, unreadable marks, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "למה פסוקים ל״ה–ל״ו מסמנים בסימנים מלפניו ומלאחריו, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-18/b4",
-"en": "a scholar's tent with open scrolls inside at the east side of a desert camp and neighbor tents close beside it, only men, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מי חנו סמוך למשה ומה זכו, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-19/b7",
-"en": "an open ancient scroll lying on a rock in the desert, beside a clay jar and a wooden staff, warm afternoon light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איזו כותרת מתאימה לפסוקים א׳–ט״ו?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-20/b4",
-"en": "an ancient scroll partly unrolled on a wooden table, with a clay lamp and a reed pen beside it, soft candlelight, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "אנקלוס תרגם ׳ולא יספו׳ – ׳ולא פסקין׳. מה פרוש התרגום לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-21/a5/p2",
-"en": "an ancient scroll with a puzzling pattern of crossing lines and symbols drawn on it, no people, no text (a riddle)",
-"topic": "🏕️ חמש במדבר",
-"caption": "חידה",
-"question": "איך מדבר ה׳ עם משה?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-21/b4",
-"en": "a pillar of cloud slowly rising from over a large tent in the desert, the sun breaking through a soft sky, peaceful camp below, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "במשל של רש״י על ׳והענן סר׳, מה הנמשל?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-23/a4/p2",
-"en": "the pyramids and the sphinx in sandy Egypt, no people, no text (Egypt)",
-"topic": "🏕️ חמש במדבר",
-"caption": "מצרים",
-"question": "איזו עיר עתיקה בהר הגיעו אליה המרגלים?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-23/a7/p1",
-"en": "high rocky mountain peaks under clouds, no people, no text (mountain peaks)",
-"topic": "🏕️ חמש במדבר",
-"caption": "בהרים",
-"question": "איפה יושב הכנעני, לפי המרגלים?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-32/b7",
-"en": "a blossoming staff resting in front of a golden chest in a lamp-lit desert sanctuary tent, peaceful, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "למה שומרים את מטה אהרן לפני העדות, לפי רש״י, ומה זה מראה על ה׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-34/b3",
-"en": "an ancient scroll resting on a stone table in a desert tent with soft light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מדוע כתוב ׳חקה׳ בפרשה הזאת, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-35/a4/p0",
-"en": "the Nile river with palm trees and ancient pyramids in the distance, no people, no text (Egypt)",
-"topic": "🏕️ חמש במדבר",
-"caption": "Egypt",
-"question": "את מה שלח משה לתור?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-35/a4/p1",
-"en": "green hills of Canaan with vineyards, fig trees and a walled town on a hill, no people, no text (Canaan)",
-"topic": "🏕️ חמש במדבר",
-"caption": "Canaan",
-"question": "את מה שלח משה לתור?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-35/a4/p2",
-"en": "a wide dry rocky desert with a bare mountain, no people, no text (Sinai desert)",
-"topic": "🏕️ חמש במדבר",
-"caption": "Sinai desert",
-"question": "את מה שלח משה לתור?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-38/b2",
-"en": "a round small mountain sitting on the shoulder of a larger mountain like a small apple on a big apple, no people, only men, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה מלמד רש״י על השם ׳הר ההר׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-39/b1",
-"en": "a tall wooden pole with a copper serpent figure on top standing in the middle of a desert camp at sunrise, men looking up, only men, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה הנושא של היחידה בפרק כ״א, פסוקים ד׳–ט׳?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-39/b7",
-"en": "ancient men gathered peacefully around a tall pole with a copper snake on top, sunrise, hopeful atmosphere, only men, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה מלמד הנס על אהבת ה׳ אלינו?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-46/b1",
-"en": "an open ancient scroll lying on a rock in the desert next to an olive branch, warm afternoon light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איזו כותרת מתאימה לפסוקים י׳–י״ח?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-46/b3",
-"en": "a family tree drawn as three stone tablets in a row with a priest's turban carved on each, resting on desert sand, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "למה התורה אומרת ׳בן אלעזר בן אהרן הכהן׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-47/a4/p0",
-"en": "a copper-colored statue of a snake wrapped around a tall wooden pole standing against a blue sky, no people, no text (copper snake)",
-"topic": "🏕️ חמש במדבר",
-"caption": "נחש נחושת",
-"question": "מה שם משה על הנס?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-48/b1",
-"en": "an open ancient scroll with columns of dots, lying on a rock beside a small clay jar, warm desert light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "איזו כותרת מתאימה לפרק כ״ו, פסוקים א׳–נ״א?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-48/b4",
-"en": "a long scroll showing a branching family tree drawn with simple lines, lying on a flat stone, warm light, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה פרוש ׳לבית אבתם׳ לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-50/b3",
-"en": "a feather quill and an inkpot beside an unrolled parchment on a stone table, no people, only men, no women, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "מה מחדש רש״י (דבר אחר) על כך שפרשה זו נכתבה על ידי הבנות?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-60/a6/p2",
-"en": "an ancient Egyptian king with a tall double crown sitting on a golden throne, only the one man in this panel, no text (the king of Egypt)",
-"topic": "🏕️ חמש במדבר",
-"caption": "מלך מצרים",
-"question": "מי נתן לעם ישראל את הארץ?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-60/b7",
-"en": "a circular path drawn around a green land seen from above, with four small flags at the south, west, north and east, no people, no text",
-"topic": "🏕️ חמש במדבר",
-"caption": "",
-"question": "באיזה סדר מתארות הרוחות בפרק ל״ד?",
-"section": ""
-},
-{
-"id": "hq/bamidbar-62/a9/p2",
-"en": "two plain stone tablets resting on a table next to a rolled parchment scroll, no text, no people, no women, no text (the commandments)",
-"topic": "🏕️ חמש במדבר",
-"caption": "המצוות",
-"question": "מה כתוב בפסוק האחרון בספר?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-01/a2/p0",
-"en": "H: an elderly man with a long grey beard in plain ancient desert robes, holding a wooden shepherd's staff (Moses) writing on a scroll while a young man of ancient Israel in a simple robe tells him his name, a tribal banner behind them, no text (By name)",
-"topic": "📖 במדבר",
-"caption": "בשמו ובשבטו",
-"question": "איך נמנה כל אחד במפקד?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-01/a2/p2",
-"en": "H: a long row of men of ancient Israel in simple robes, each with a large number painted on a wooden board, faces turned away, no text (Number)",
-"topic": "📖 במדבר",
-"caption": "במספר, בלי שם",
-"question": "איך נמנה כל אחד במפקד?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-01/a8/p2",
-"en": "H: an elderly man with a long grey beard in plain ancient desert robes, holding a wooden shepherd's staff (Moses) teaching four young men in white linen robes from a scroll inside a tent, no text (Taught them)",
-"topic": "📖 במדבר",
-"caption": "כי משה לימד אותם",
-"question": "למה בני אהרן נקראים גם בני משה?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-01/b7",
-"en": "H: an elderly teacher with a grey beard in ancient robes reading from a scroll with two young men leaning close, both eager, oil lamp light, no text",
-"topic": "📖 במדבר",
-"caption": "",
-"question": "בני אהרן נקראים ׳תולדת משה׳. מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-04/b6",
-"en": "H: an open ancient parchment scroll with neat black ink letters lying on a stone ledge under a starry sky, no text",
-"topic": "📖 במדבר",
-"caption": "",
-"question": "ה׳ ׳ארך אפים׳ גם לרשעים. מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-05/b5",
-"en": "a Jewish teacher with a kippah standing in a classroom looking kindly at one student while the rest of the class with kippot works quietly, no text",
-"topic": "📖 במדבר",
-"caption": "",
-"question": "מה פרוש ׳אל אלהי הרוחת׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bamidbars-08/b5",
-"en": "H: an open ancient scroll on a wooden table inside a tent, light falling on it from the opening, no text",
-"topic": "📖 במדבר",
-"caption": "",
-"question": "מה מלמד ׳כן בנות צלפחד דברת׳, לפי רש״י?",
 "section": ""
 },
 {
@@ -600,83 +72,11 @@
 "section": ""
 },
 {
-"id": "hq/beitknesset-02/a7/p2",
-"en": "a happy party with balloons and a table with cakes, no people, no text (celebration)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "חגיגה",
-"question": "מי שממהר לצאת מראה שהתפלה כמו...",
-"section": ""
-},
-{
-"id": "hq/beitknesset-04/a5/p2",
-"en": "an old man with a white beard smiling and sitting peacefully with grandchildren who wear kippot, only an old man and boys, no text (long life)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "כדי שיאריכו ימים",
-"question": "למה אמר להם כך?",
-"section": ""
-},
-{
-"id": "hq/beitknesset-05/a4/p1",
-"en": "a man reading a newspaper while others listen, only men, no text (the news)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "חדשות",
-"question": "מה אומרים בבית הכנסת, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/beitknesset-05/a8/p1",
-"en": "an elderly man wearing a kippah and tallit sitting in a synagogue courtyard at a stand with a prayer book singing gently, only one man, no text (sang gently)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "שר בנעימות",
-"question": "מה עשה ראש הישיבה בחצר?",
-"section": ""
-},
-{
-"id": "hq/beitknesset-06/a6/p0",
-"en": "a wooden toy ball and a toy top on a table, no people, no text (a game)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "על משחק בכדור",
-"question": "על מה חושבים כשעונים?",
-"section": ""
-},
-{
-"id": "hq/beitknesset-06/a8/p1",
-"en": "a wooden board game with pieces on a table, no people, no text (game)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "על המשחק",
-"question": "על מי כדאי לחשב כשעונים?",
-"section": ""
-},
-{
 "id": "hq/beitknesset-07/a1/p1",
 "en": "an ancient stone city with flat roofs seen from far away, no people, no text (the city)",
 "topic": "🕍 בית הכנסת שלי",
 "caption": "אל העיר הגדולה",
 "question": "לאן חזר אברהם בבקר?",
-"section": ""
-},
-{
-"id": "hq/beitknesset-08/a9/p0",
-"en": "a boy wearing a kippah with closed grateful eyes and a smile in a synagogue, a Torah scroll in a red velvet cover nearby, no letters, only one boy, no text (thanks for the Torah)",
-"topic": "🕍 בית הכנסת שלי",
-"caption": "תודה על התורה",
-"question": "מה אני חושב כשאומרים ״ברכו״?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-01/b1",
-"en": "an open scroll lying on a wooden table with golden light from a window, no people, no text",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "",
-"question": "איך קוראים לפרשה הראשונה בתורה?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-13/a8/p1",
-"en": "a hammer and wooden planks on a workbench, a finished ark behind, no people, no text (עשה)",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "עשה",
-"question": "׳ויעש נח ככל אשר צוה אתו אלהים כן...׳",
 "section": ""
 },
 {
@@ -688,123 +88,11 @@
 "section": ""
 },
 {
-"id": "hq/bereshit-a-14/b1",
-"en": "a wooden ark with an open door and golden light, no people, no text",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "",
-"question": "מה ה׳ אמר לנח?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-14/b2",
-"en": "a bright sun shining over a wooden ark, no people, no text",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "",
-"question": "למה ה׳ שמר על נח?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-18/a2/p1",
-"en": "an old bearded man in a long robe next to a wooden ark, no text (נח)",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "נח",
-"question": "מי היה אביהם של שם, חם ויפת?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-20/b7",
-"en": "an old scroll lying open on a wooden table next to a small oil lamp, no people, no text",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "",
-"question": "מה פרוש ׳תולדת׳?",
-"section": ""
-},
-{
-"id": "hq/bereshit-a-22/a4/p0",
-"en": "an ancient Egyptian king, a man with a golden headdress, standing in a palace hall, no text (פרעה)",
-"topic": "🌍 בראשית – כתה א׳",
-"caption": "פרעה",
-"question": "מי היה המלך במצרים?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-02/b8",
-"en": "an open prayer book resting on a stone beneath a starry night sky, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "מה לומדים מתפלת אברהם על אהבת הבריות?",
-"section": ""
-},
-{
 "id": "hq/bereshit-b-06/a4/p2",
 "en": "a big city with tall walls and towers, no text (עיר גדולה)",
 "topic": "⛺ בראשית – כתה ב׳",
 "caption": "עיר גדולה",
 "question": "מה אברהם ראה מרחוק ביום השלישי?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-08/a6/p2",
-"en": "a leather sandal, no people, no text (בנעל)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "בנעל",
-"question": "במה רבקה שאבה מים?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-10/b8",
-"en": "an open book of the Torah on a wooden stand with a candle, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזו פרשה לומדים על לדת יעקב ועשו?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-11/a6/p1",
-"en": "a man drawing on a big stone, no text (צייר על האבן)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "צייר על האבן",
-"question": "מה יצחק עשה אחרי שסתמו את הבארות?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-12/a1/p2",
-"en": "a man painting on a stone, no text (לצייר)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "לצייר",
-"question": "מה יצחק בקש מעשו לעשות?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-14/b6",
-"en": "two open hands shape formed by golden light rays over a hill, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "איזה בן נקרא יהודה, ולמה?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-15/a6/p1",
-"en": "a thick rope tied into a loop, no people, no text (לוי)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "לוי",
-"question": "לאה אמרה: ׳זבד טוב׳. מה שם הבן?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-15/b1",
-"en": "an open scroll lying on a stone, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזה פרק כתוב: ׳ויזכר אלהים את רחל׳?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-15/b7",
-"en": "an open scroll on a stone with soft morning light, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "מהו הפסוק כפי שהוא כתוב בתורה?",
 "section": ""
 },
 {
@@ -816,99 +104,11 @@
 "section": ""
 },
 {
-"id": "hq/bereshit-b-16/a1/p2",
-"en": "a pile of silver coins on a cloth, no people, no text (עוד כסף)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "עוד כסף",
-"question": "מה בקש יעקב מלבן?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-17/b7",
-"en": "an open scroll lying on a stone table beside a small oil lamp, warm light, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזו פרשה ובאיזה פרק נמצא ספור הבריחה?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-19/b6",
-"en": "an open scroll resting on a stone with a staff beside it, warm light, no people, no text, no letters",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזו פרשה כתוב שיעקב שלח מנחה לעשו?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-20/a3/p0",
-"en": "a man wrestling with a tall silhouette made of soft light and shadow, no wings, no face, dust on the ground, dark night, no text (נאבק)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "נאבק",
-"question": "מה עשה האיש עם יעקב?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-28/b7",
-"en": "a winding path going down a hill into a valley with tents far away, no people, no text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "מה פרוש ׳וירד יהודה מאת אחיו׳?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-35/a7/p1",
-"en": "men seated by letters written on stones, no text (לפי השמות)",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "לפי השמות",
-"question": "לפי מה ישבו האחים?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-37/b7",
-"en": "an open scroll resting on a wooden table next to a clay lamp, warm light, no people, no readable text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזו פרשה נמצא נאום יהודה, ולמה?",
-"section": ""
-},
-{
-"id": "hq/bereshit-b-38/b7",
-"en": "an open scroll resting on a wooden table next to a clay lamp, warm light, no people, no readable text",
-"topic": "⛺ בראשית – כתה ב׳",
-"caption": "",
-"question": "באיזה פרק יוסף מתודע לאחיו?",
-"section": ""
-},
-{
-"id": "hq/bereshits-01/b1",
-"en": "H: an open Torah scroll on a wooden stand, behind it a window showing the hills of the land of Israel at sunrise, no people, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "למה התורה מתחילה בבריאת העולם?",
-"section": ""
-},
-{
 "id": "hq/bereshits-05/a3/p0",
 "en": "H: an ancient stone building over a cave in the hills of Hebron, no people, no text (Hebron)",
 "topic": "📖 בראשית",
 "caption": "בחברון",
 "question": "באיזו עיר נמצאת מערת המכפלה?",
-"section": ""
-},
-{
-"id": "hq/bereshits-06/b2",
-"en": "H: a young man with a short brown beard in a simple shepherd's robe and a head cloth (young Jacob) sitting in a simple tent studying from a scroll by the light of an oil lamp, honest calm face, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "מה פרוש ׳איש תם׳?",
-"section": ""
-},
-{
-"id": "hq/bereshits-07/b3",
-"en": "H: a bearded middle-aged man in simple ancient shepherd robes and a cloth head wrap (Jacob) reading a parchment scroll by a small oil lamp inside a simple study tent at night, more scrolls on a shelf, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "מה עשה יעקב בלילות בבית עבר?",
 "section": ""
 },
 {
@@ -920,187 +120,11 @@
 "section": ""
 },
 {
-"id": "hq/bereshits-08/b1",
-"en": "H: a bearded middle-aged man in simple ancient shepherd robes and a cloth head wrap (Jacob) reading from a small scroll by an oil lamp inside a tent at night, a stern-looking farmhouse visible through the tent opening, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "מה רומז ׳גרתי׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/bereshits-08/b7",
-"en": "H: an open handwritten parchment scroll with neat black ink letters, small dots visible above one word, resting on a wooden stand, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "מה אומר רבי שמעון בר יוחאי על הנשיקה?",
-"section": ""
-},
-{
-"id": "hq/bereshits-09/a6/p1",
-"en": "H: an Egyptian officer in a white kilt and a striped head cloth (Potiphar), no text (Egyptian officer)",
-"topic": "📖 בראשית",
-"caption": "שר מצרי",
-"question": "מי רצה להציל את יוסף?",
-"section": ""
-},
-{
-"id": "hq/bereshits-09/b2",
-"en": "H: an old man with a long white beard leaning on a staff (old Jacob) teaching a young man with short dark hair in a plain servant's tunic (Joseph) from an open scroll inside a tent by an oil lamp, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "איך מתרגם אונקלוס ׳בן זקנים׳?",
-"section": ""
-},
-{
-"id": "hq/bereshits-09/b8",
-"en": "H: an Egyptian king in a striped head cloth (Pharaoh) frowning at a golden wine cup with a small fly in it, palace hall, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "למה השרים חטאו דוקא עכשו?",
-"section": ""
-},
-{
-"id": "hq/bereshits-11/a4/p2",
-"en": "H: a young man in white linen Egyptian-style robes and a gold collar (Joseph as ruler) reading an Egyptian scroll, no text (Learn)",
-"topic": "📖 בראשית",
-"caption": "כדי ללמוד מצרית",
-"question": "למה ה׳ שלח את יוסף למצרים?",
-"section": ""
-},
-{
-"id": "hq/bereshits-11/b3",
-"en": "H: an empty Egyptian hall with the great doors closing, Egyptian servants walking away down a corridor, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "למה הוציא יוסף את המצרים?",
-"section": ""
-},
-{
-"id": "hq/bereshits-12/a12/p1",
-"en": "men with kippot in a synagogue standing around an open Torah scroll on the reading table, raising their fists with joy, no text (Chazak)",
-"topic": "📖 בראשית",
-"caption": "חזק חזק ונתחזק",
-"question": "מה אומרים כשמסימים ספר בראשית?",
-"section": ""
-},
-{
-"id": "hq/bereshits-12/b9",
-"en": "H: a messenger delivering a message to a young man in white linen Egyptian-style robes and a gold collar (Joseph as ruler) at the palace, a young man in white linen Egyptian-style robes and a gold collar (Joseph as ruler) listening with tears, no text",
-"topic": "📖 בראשית",
-"caption": "",
-"question": "למה שנו האחים בדבר?",
-"section": ""
-},
-{
-"id": "hq/chaim-03/a4/p1",
-"en": "a Passover seder plate with matzah, no people, no text (Pesach)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "פסח",
-"question": "מה צריך להיות לפני הברית?",
-"section": ""
-},
-{
-"id": "hq/chaim-05/a2/p1",
-"en": "an open book lying on a wooden table, no people, no text (book)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "ספר",
-"question": "מה פרוש המלה ״זבד״?",
-"section": ""
-},
-{
-"id": "hq/chaim-05/a4/p2",
-"en": "three babies sleeping side by side in three small cribs, no text (three)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "שלושה",
-"question": "כמה תינוקות נולדו יחד, לפי אבן עזרא?",
-"section": ""
-},
-{
-"id": "hq/chaim-05/b1",
-"en": "a festive table with cake and fruit and a father holding a baby wrapped in a blanket among men guests, only men and a baby, no text",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "",
-"question": "מה המנהג אצל הספרדים כשנולדה בת?",
-"section": ""
-},
-{
 "id": "hq/chaim-05/b8",
 "en": "men and boys wearing kippot sitting around a festive table with cake and fruit, a father in the middle holding a baby wrapped in a blanket, only men, boys and a baby, no text",
 "topic": "👶 מעגל החיים – מברית עד חתנה",
 "caption": "",
 "question": "בסעודת זבד הבת אתה רוצה להודות. מה אומרים?",
-"section": ""
-},
-{
-"id": "hq/chaim-06/a9/p0",
-"en": "a teenage boy wearing a kippah standing tall and proud, only one boy, no text (bachur)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "בחור",
-"question": "מלה שמזכירה שה׳ בחר בנער היום:",
-"section": ""
-},
-{
-"id": "hq/chaim-06/b1",
-"en": "a boy wearing a kippah looking at a calendar page with a golden heart drawn beside it in a sunny room, only one boy, no text",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "",
-"question": "למה שלש עשרה הוא ״גיל האהבה״?",
-"section": ""
-},
-{
-"id": "hq/chaim-07/a2/p1",
-"en": "a family car packed for a long road trip, no people, no text (trip)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "מסע",
-"question": "לפי הזהר, יום הבר מצוה הוא כמו יום…",
-"section": ""
-},
-{
-"id": "hq/chaim-07/a4/p2",
-"en": "a boy wearing a kippah resting his head on his hand looking bored, only one boy, no text (boredom)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "שעמום",
-"question": "בסעודה הנער מראה…",
-"section": ""
-},
-{
-"id": "hq/chaim-07/a8/p1",
-"en": "a boy wearing a kippah yawning at a desk, only one boy, no text (boredom)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "שעמום",
-"question": "מי שחותם מיד סומך על אבא מתוך…",
-"section": ""
-},
-{
-"id": "hq/chaim-08/b1",
-"en": "a boy wearing a kippah looking at an open old book beside a pair of tefillin boxes with straps on a table, only one boy, no text",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "",
-"question": "אם התפלין רק זכר ליציאת מצרים, למה לא הסתפקו בספור?",
-"section": ""
-},
-{
-"id": "hq/chaim-09/a3/p1",
-"en": "a closed Torah scroll with a decorated mantle on a reading table, no people, no text (Torah)",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "על התורה",
-"question": "על מה החתן מודה בעליה?",
-"section": ""
-},
-{
-"id": "hq/chaim-09/b1",
-"en": "a young groom wearing a kippah and a tallit standing beside an open Torah scroll in a synagogue, only men around, no text",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "",
-"question": "למה החתן עולה לתורה בשבת שלפני החתנה?",
-"section": ""
-},
-{
-"id": "hq/chaim-10/b4",
-"en": "a Hanukkah menorah with lit candles on a window sill, no people, no text",
-"topic": "👶 מעגל החיים – מברית עד חתנה",
-"caption": "",
-"question": "מה אומר השפת אמת על המלה ״חנכה״?",
 "section": ""
 },
 {
@@ -1112,198 +136,6 @@
 "section": ""
 },
 {
-"id": "hq/chanukashana-01/a2/p2",
-"en": "a merchant with a round hat and a basket of fruit, only one man, no letters, no text (merchants)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "סוחרים",
-"question": "מי נמסרו ביד חלשים, לפי ׳על הנסים׳?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-01/a8/p1",
-"en": "a boy wearing a kippah looking at a big wall clock with a worried face, only one boy, no letters, no text (time)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "כמה זמן נשאר להפסק",
-"question": "בברכת המזון, מה כדאי לזכר?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-03/a8/p0",
-"en": "a boy wearing a kippah holding a school paper with a number and looking at it, only one boy, no letters, no text (only the grade)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "רק את הציון",
-"question": "היום בבית הספר קרה לי חסד. מה אספר בערב?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-04/a1/p0",
-"en": "a boy wearing a kippah scratching his head over a page of numbers, only one boy, no letters, no text (a mistake)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "טעות בחשבון",
-"question": "לפי הסבא מקלם, גם היום הראשון, שבו השמן דלק כדרך הטבע, הוא...",
-"section": ""
-},
-{
-"id": "hq/chanukashana-05/a4/p1",
-"en": "a boy wearing a kippah doing arithmetic on a chalkboard, only one boy, no letters, no text (math lesson)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "שיעור חשבון",
-"question": "מה שרים בשבת סביב השלחן?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-05/a5/p0",
-"en": "a boy wearing a kippah rushing through a prayer book with a hurried face, only one boy, no letters, no text (quickly)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "במהירות",
-"question": "איך אומרים הלל?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-05/a5/p2",
-"en": "a boy wearing a kippah with his fingers in his ears looking away from a prayer book, only one boy, no letters, no text (without listening)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "בלי להקשיב",
-"question": "איך אומרים הלל?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-07/a4/p1",
-"en": "a boy wearing a kippah sitting at a desk with a returned test paper, a small smile and a thoughtful thankful face, only one boy, no letters, no text (find a good point)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "מוצאים נקדה טובה",
-"question": "המבחן לא הלך טוב. מה עושים?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-07/a4/p2",
-"en": "a boy wearing a kippah pushing away his schoolbooks with a tired face, only one boy, no text (give up studying)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "מותרים על כל הלמוד",
-"question": "המבחן לא הלך טוב. מה עושים?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-07/a6/p1",
-"en": "a totally black plain background with nothing on it, no people, no text (the black)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "רק את השחור כלו",
-"question": "במסך השחור, מה תופסים?",
-"section": ""
-},
-{
-"id": "hq/chanukashana-11/a3/p0",
-"en": "a boy wearing a kippah singing happily beside a lit menorah with an open prayer book, only one boy, no text (to thank and praise)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "להודות ולהלל",
-"question": "ימי החנכה נקבעו כדי...",
-"section": ""
-},
-{
-"id": "hq/chanukashana-11/a3/p2",
-"en": "a wooden spinning top on a table, no people, no letters, no text (to play with a top)",
-"topic": "🌱 מדות טובות – מחנכה לכל השנה",
-"caption": "לשחק בסביבון",
-"question": "ימי החנכה נקבעו כדי...",
-"section": ""
-},
-{
-"id": "hq/devarims-02/b4",
-"en": "modern: a boy with a kippah reviewing his study book at a desk at night with a small lamp, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "מתי נחשב ׳עם חכם ונבון׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-03/a8/p1",
-"en": "a synagogue decorated with green branches and flowers, men and boys with kippot learning together, no text (Shavuot)",
-"topic": "📖 דברים",
-"caption": "בחג השבועות",
-"question": "באיזה יום ירד משה עם הלוחות השניים?",
-"section": ""
-},
-{
-"id": "hq/devarims-03/a12/p2",
-"en": "a modern Jewish boy with a kippa learning from an open book of the Torah at a desk, no text (Learning)",
-"topic": "📖 דברים",
-"caption": "לימוד תורה",
-"question": "מהי ׳עבודה שבלב׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-04/b5",
-"en": "H: an old grandfather in ancient robes placing his hand on the head of his grandson, a scroll on the table, warm lamp light, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "׳כי עם קדוש אתה׳ – מאין הקדשה שלנו, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-05/a2/p0",
-"en": "H: an elderly judge with a grey beard in ancient robes holding a Torah scroll with respect, no text (Torah scroll)",
-"topic": "📖 דברים",
-"caption": "ספר תורה",
-"question": "מה אסור לדין לקחת?",
-"section": ""
-},
-{
-"id": "hq/devarims-05/a5/p1",
-"en": "H: an ancient king with a crown sitting among many shelves of good scrolls, no text (Good books)",
-"topic": "📖 דברים",
-"caption": "ספרים טובים",
-"question": "מה אסור למלך להרבות לו?",
-"section": ""
-},
-{
-"id": "hq/devarims-05/a6/p0",
-"en": "H: an ancient king sealing a rolled letter, a messenger waiting to ride toward pyramids, no text (Letter to Egypt)",
-"topic": "📖 דברים",
-"caption": "מכתב למצרים",
-"question": "מה כותב המלך כשהוא יושב על כסא ממלכתו?",
-"section": ""
-},
-{
-"id": "hq/devarims-05/a6/p2",
-"en": "H: an ancient king sitting on his throne carefully writing a Torah scroll with a quill, no text (Torah scroll)",
-"topic": "📖 דברים",
-"caption": "ספר תורה",
-"question": "מה כותב המלך כשהוא יושב על כסא ממלכתו?",
-"section": ""
-},
-{
-"id": "hq/devarims-06/a10/p1",
-"en": "H: a farmer of ancient Israel in a simple robe sitting by a calendar of many months, a worker waiting sadly, no text (Next year)",
-"topic": "📖 דברים",
-"caption": "בסוף השנה הבאה",
-"question": "מתי משלמים לפועל את שכרו?",
-"section": ""
-},
-{
-"id": "hq/devarims-06/a12/p1",
-"en": "a megillah scroll, a noisemaker and a plate of triangle pastries on a table, ready for Purim, no text (Before Purim)",
-"topic": "📖 דברים",
-"caption": "לפני פורים",
-"question": "מתי קוראים את פסוקי ׳זכור את אשר עשה לך עמלק׳?",
-"section": ""
-},
-{
-"id": "hq/devarims-07/a3/p0",
-"en": "H: an ancient Egyptian king on a throne, no text (Pharaoh)",
-"topic": "📖 דברים",
-"caption": "פרעה מלך מצרים",
-"question": "מי הוא ׳ארמי אבד אבי׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-07/b6",
-"en": "a Jewish boy of about twelve with a kippah opening a prayer book by a window at sunrise with a fresh happy face, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "׳בכל יום יהיו בעיניך חדשים׳. מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
 "id": "hq/devarims-07/b9",
 "en": "a Jewish family table on Shabbat with men and boys with kippot singing happily, challah and candles on the table, no text",
 "topic": "📖 דברים",
@@ -1312,131 +144,11 @@
 "section": ""
 },
 {
-"id": "hq/devarims-08/a9/p1",
-"en": "a boy with a kippah learning happily from an open book at his own table at home, no text (Not in heaven)",
-"topic": "📖 דברים",
-"caption": "לא בשמים היא",
-"question": "מה אומר הפסוק על המצוה הזאת?",
-"section": ""
-},
-{
-"id": "hq/devarims-08/a10/p2",
-"en": "a father with a kippah reading from an open book while his son with a kippah repeats the words aloud, no text (Written and oral)",
-"topic": "📖 דברים",
-"caption": "בכתב ובעל פה",
-"question": "איך נתנה התורה, לפי רש״י על ׳בפיך׳?",
-"section": ""
-},
-{
-"id": "hq/devarims-08/b3",
-"en": "a Jewish grandfather, father and young son with kippot standing together holding a Torah scroll at the synagogue, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "עם מי נכרתה הברית, לפי הרמב״ן והאבן עזרא?",
-"section": ""
-},
-{
-"id": "hq/devarims-09/a9/p2",
-"en": "H: an old rolled letter lying forgotten and covered with dust in a corner, no text (Forgot)",
-"topic": "📖 דברים",
-"caption": "שוכח אותם",
-"question": "מה פרוש ׳והסתרתי פני מהם׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-09/b1",
-"en": "H: a clear spring of water flowing from rocks in the desert into a small pool, an open scroll resting on a stone beside it, no people, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "מה נסתם ממשה ביום האחרון, לפי פרוש נוסף של רש״י?",
-"section": ""
-},
-{
 "id": "hq/devarims-09/b6",
 "en": "a Jewish boy with a kippah raising his hand eagerly to ask a question in a classroom, a rabbi smiling at him, no text",
 "topic": "📖 דברים",
 "caption": "",
 "question": "מה קורה אחרי השמיעה בהקהל, לפי האבן עזרא?",
-"section": ""
-},
-{
-"id": "hq/devarims-09/b8",
-"en": "a small Jewish boy with a kippah sitting on his grandfather's lap, both pointing at the same word in an open Chumash, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "מה ה׳ מבטיח במלים ׳כי לא תשכח מפי זרעו׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-09/b9",
-"en": "a Jewish boy with a kippah reciting a verse from memory with closed eyes, an open book beside him on a desk, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "למה כתוב ׳כתבו לכם׳ בלשון רבים, לפי האבן עזרא?",
-"section": ""
-},
-{
-"id": "hq/devarims-09/b10",
-"en": "a Jewish scribe with a kippah writing letters on parchment with a quill at a wooden desk, a boy with a kippah watching closely beside him, no text",
-"topic": "📖 דברים",
-"caption": "",
-"question": "יש לאדם ספר תורה מאבותיו, ובכל זאת מצוה לכתב משלו. מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/devarims-10/a10/p1",
-"en": "H: a well-fed man of ancient Israel at a huge feast table turning his back on a small scroll, no text (Forgets)",
-"topic": "📖 דברים",
-"caption": "שבשפע שוכחים את ה׳",
-"question": "מה הסכנה ב׳וישמן ישרון ויבעט׳?",
-"section": ""
-},
-{
-"id": "hq/devarims-10/a11/p0",
-"en": "H: a young man of ancient Israel joyfully studying a scroll in sunlight, flowers growing around him, no text (Your life)",
-"topic": "📖 דברים",
-"caption": "כי הוא חייכם",
-"question": "מה אומר משה על התורה בסוף השירה?",
-"section": ""
-},
-{
-"id": "hq/devarims-10/a11/p1",
-"en": "H: a boy of ancient Israel frowning and holding his head over a heavy scroll, no text (Too hard)",
-"topic": "📖 דברים",
-"caption": "כי הוא קשה מאוד",
-"question": "מה אומר משה על התורה בסוף השירה?",
-"section": ""
-},
-{
-"id": "hq/devarims-11/a3/p2",
-"en": "H: a scroll inside a gold-covered wooden chest, no text (In the chest)",
-"topic": "📖 דברים",
-"caption": "ספר ששומרים בארון",
-"question": "מה פרוש ׳מורשה קהלת יעקב׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/devarims-11/a7/p1",
-"en": "H: a merchant of ancient Israel beside a ship on the seashore handing a basket of food to a scholar studying a scroll in a tent, no text (Partnership)",
-"topic": "📖 דברים",
-"caption": "שותפות של תורה",
-"question": "מה עשו זבולן ויששכר?",
-"section": ""
-},
-{
-"id": "hq/devarims-11/a12/p2",
-"en": "H: men and boys of ancient Israel dancing joyfully in a circle around a man holding a Torah scroll, no text (Start again)",
-"topic": "📖 דברים",
-"caption": "מתחילים מחדש",
-"question": "מה עושים מיד אחרי שמסימים את התורה בשמחת תורה?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-01/a1/p0",
-"en": "an open old book with a ribbon bookmark on a wooden table, no people, no text (remembered with blessing)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "זכרונו לברכה",
-"question": "מה אומרים על אליהו הנביא?",
 "section": ""
 },
 {
@@ -1456,38 +168,6 @@
 "section": ""
 },
 {
-"id": "hq/dmuyot-02/a3/p1",
-"en": "wooden toys and a spinning top on a rug, no people, no text (games)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "משחקים",
-"question": "מה אהבו פינחס ואליהו?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-02/a9/p0",
-"en": "a boy wearing a kippah helping a friend open a prayer book in a synagogue, only two boys, no text (helps)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "עוזר",
-"question": "מה עושה מי שאכפת לו ממצוה?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-03/a6/p0",
-"en": "an elderly sage in a long robe and a plain head covering writing at a desk with a feather pen, only one man, no text (the Rambam)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "הרמבם",
-"question": "מי הלך לכרמל עם תלמידו?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-04/a4/p0",
-"en": "an elderly man with a long white beard and a rough brown mantle sitting under a large leafy tree writing on a blank scroll, only one man, no text (writes merits)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "כותב זכויות",
-"question": "מה עושה אליהו תחת עץ החיים?",
-"section": ""
-},
-{
 "id": "hq/dmuyot-05/a7/p0",
 "en": "a path leading into green hills toward a land with fields and a city, no people, no text (and I will bring)",
 "topic": "🧔 אליהו הנביא ודמיות שמאירות",
@@ -1496,59 +176,11 @@
 "section": ""
 },
 {
-"id": "hq/dmuyot-06/b7",
-"en": "two bearded men wearing hats facing each other with a respectful bow of the head in a modest study room, only two men, no text",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "",
-"question": "מה משתף לשני הצדיקים בשיחה על הברכה?",
-"section": ""
-},
-{
 "id": "hq/dmuyot-07/b7",
 "en": "a boy wearing a kippah looking at a calm sunny sky with a thankful smile and arms open, only one boy, no text",
 "topic": "🧔 אליהו הנביא ודמיות שמאירות",
 "caption": "",
 "question": "מה העצה של רבי שלמה קלוגר?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-07/b8",
-"en": "a group of boys wearing kippot laughing and clapping together around a table in a small room, only boys, no text",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "",
-"question": "מה גורם מי שמודה על חלקו למי שסביבו?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-08/a2/p2",
-"en": "a smiling boy wearing a kippah standing among many good things: a loaf of bread, books and flowers, only one boy, no text (kindnesses)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "בחסדים",
-"question": "במה היה הרב מקף?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-08/a5/p0",
-"en": "a quiet synagogue hall with benches and a Star of David on the wall, no people, no text (synagogue)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "בבית כנסת",
-"question": "איפה שמע הרב את השיר ״יגדל״?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-08/b7",
-"en": "a boy wearing a kippah singing happily from an open prayer book with a bright smile, only one boy, no text",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "",
-"question": "מה לומדים מהמשפט ״מי שמהלל נעשה מהלל״?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-09/a3/p0",
-"en": "a red pagoda on a green misty hill, no people, no text (China)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "סין הרחוקה",
-"question": "באיזו ארץ קרא ליסד ישיבה?",
 "section": ""
 },
 {
@@ -1568,14 +200,6 @@
 "section": ""
 },
 {
-"id": "hq/dmuyot-09/b2",
-"en": "a stone harbor with a wooden ship and a desk with an open book on the dock, no people, no text",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "",
-"question": "מה עשה האור החיים באיטליה?",
-"section": ""
-},
-{
 "id": "hq/dmuyot-09/b6",
 "en": "a clear spring bubbling from rocks beside an old open book on a flat stone, no people, no text",
 "topic": "🧔 אליהו הנביא ודמיות שמאירות",
@@ -1592,35 +216,11 @@
 "section": ""
 },
 {
-"id": "hq/dmuyot-10/a8/p1",
-"en": "boys wearing kippot learning from a book together and helping each other, only boys, no text (learning and doing good)",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "לומדים ועושים טוב",
-"question": "מה עושים ביום ההלולא?",
-"section": ""
-},
-{
 "id": "hq/dmuyot-10/b1",
 "en": "a small distant campfire at dusk with boys wearing kippot dancing on a grassy hill nearby, only boys, no text",
 "topic": "🧔 אליהו הנביא ודמיות שמאירות",
 "caption": "",
 "question": "למה מרבים בשמחה בל״ג בעמר?",
-"section": ""
-},
-{
-"id": "hq/dmuyot-10/b8",
-"en": "young men wearing kippot learning together around an open book beside a candle on a wooden table, only men, no text",
-"topic": "🧔 אליהו הנביא ודמיות שמאירות",
-"caption": "",
-"question": "מה עושים ביום ההלולא של צדיק?",
-"section": ""
-},
-{
-"id": "hq/hodaya-07/a2/p0",
-"en": "a man wearing a kippah sitting at a wooden desk with a scroll, as a judge, only the one man in this panel, no text (a judge)",
-"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
-"caption": "לשופט",
-"question": "למי נותנים את הסל?",
 "section": ""
 },
 {
@@ -1632,131 +232,11 @@
 "section": ""
 },
 {
-"id": "hq/hodaya-12/a8/p0",
-"en": "a boy wearing a kippah hurrying with a sandwich in his hand and a clock behind him, only the one boy in this panel, no text (rushing)",
-"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
-"caption": "רצים לסים",
-"question": "מה עושים לפני ברכה?",
-"section": ""
-},
-{
-"id": "hq/lev-07/b1",
-"en": "a stone with a thin stream of water dripping on it beside an open blank prayer book on a wooden table, soft daylight, no people, no letters, no text",
-"topic": "🌱 מדות טובות – תפלה מן הלב",
-"caption": "",
-"question": "מה השנים שצריך לזכר כשמתפללים?",
-"section": ""
-},
-{
-"id": "hq/lev-08/b1",
-"en": "a boy wearing a kippah reading from an open prayer book with a blank distracted look and eyes drifting to the window, bright afternoon light, only the one boy in this scene, no letters, no text",
-"topic": "🌱 מדות טובות – תפלה מן הלב",
-"caption": "",
-"question": "למה מלים מכרות הן לפעמים בעיה בתפלה?",
-"section": ""
-},
-{
-"id": "hq/melachim1-02/a2/p1",
-"en": "an open scroll of the Torah on a stone table beside an oil lamp, no people, no text (God's commandments)",
-"topic": "🏛️ מלכים א׳",
-"caption": "מצוות ה'",
-"question": "מה צוה דוד את שלמה לשמר?",
-"section": ""
-},
-{
-"id": "hq/melachim1-02/b5",
-"en": "a lit oil lamp resting on an open scroll beside a golden crown, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "דוד אמר: ׳למען יקים ה׳ את דברו׳. מה אנחנו לומדים על אהבתו?",
-"section": ""
-},
-{
-"id": "hq/melachim1-03/a5/p2",
-"en": "an old balance scale next to a lit lamp and an open scroll, no people, no text (A listening heart)",
-"topic": "🏛️ מלכים א׳",
-"caption": "לב שומע",
-"question": "מה בקש שלמה מה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-03/b1",
-"en": "a scale of justice and an open scroll under a night sky with a hill in the distance, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה הנושא של היחידה בפרק ג׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-04/b3",
-"en": "a wise old scroll-keeper's desk with several open scrolls and a lit oil lamp, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "רש״י על ׳ויחכם מכל האדם׳: מה הפרוש?",
-"section": ""
-},
-{
-"id": "hq/melachim1-04/b6",
-"en": "a small clay oil lamp glowing warmly beside an open scroll on a wooden table, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה אנחנו לומדים מ׳ויתן אלהים חכמה לשלמה׳?",
-"section": ""
-},
-{
 "id": "hq/melachim1-05/a1/p2",
 "en": "a harbor city on a rocky island with ships and a tall wall, no people, no text (Hiram of Tyre)",
 "topic": "🏛️ מלכים א׳",
 "caption": "חירם",
 "question": "מי שלח את עבדיו אל שלמה?",
-"section": ""
-},
-{
-"id": "hq/melachim1-06/b7",
-"en": "an open scroll resting on a stone altar in front of the house of worship at dawn, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה בא ה׳ ללמד את שלמה בדבור ׳אם תלך בחקתי׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-07/a4/p2",
-"en": "two tall carved stone columns, no people, no text (Hewn stone)",
-"topic": "🏛️ מלכים א׳",
-"caption": "אבן חוצב",
-"question": "מאיזה חמר היו שני העמודים?",
-"section": ""
-},
-{
-"id": "hq/melachim1-07/b3",
-"en": "a craftsman’s wooden workbench with bronze tools, a compass and a scroll of plans, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "רש״י על ׳החכמה והתבונה והדעת׳ שמלא ה׳ את חירם: מה הן?",
-"section": ""
-},
-{
-"id": "hq/melachim1-08/b8",
-"en": "an unfinished stone foundation of a house with a plan scroll lying on it, soft golden light, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה למדנו מ׳הטיבת כי היה עםלבבך׳ על אהבת ה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-11/b4",
-"en": "a deserted rocky hilltop with a pile of stones and wind-blown dust, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "למה כתוב ׳אז יבנה שלמה במה׳ אם נשיו עשו זאת, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/melachim1-12/a7/p1",
-"en": "a quill and an open scroll on a stone, no people, no text (Nathan)",
-"topic": "🏛️ מלכים א׳",
-"caption": "נתן הנביא",
-"question": "מי אמר לרחבעם: ׳לא תעלו׳?",
 "section": ""
 },
 {
@@ -1768,195 +248,11 @@
 "section": ""
 },
 {
-"id": "hq/melachim1-13/a4/p1",
-"en": "a man's outstretched arm, stiff and pale like dry wood, only the arm, no text (Dried)",
-"topic": "🏛️ מלכים א׳",
-"caption": "היא יבשה",
-"question": "מה קרה ליד ירבעם כששלח אותה?",
-"section": ""
-},
-{
-"id": "hq/melachim1-13/a5/p1",
-"en": "a man sitting with an open scroll and a lamp, no text (Teach him)",
-"topic": "🏛️ מלכים א׳",
-"caption": "שילמד אותו",
-"question": "מה בקש המלך מהנביא?",
-"section": ""
-},
-{
-"id": "hq/melachim1-13/a8/p1",
-"en": "an open scroll with a small crown on a stone stool, no text (Josiah)",
-"topic": "🏛️ מלכים א׳",
-"caption": "יאשיהו",
-"question": "מי נולד לבית דוד לפי הנבואה?",
-"section": ""
-},
-{
-"id": "hq/melachim1-13/b3",
-"en": "a king's empty throne beside a stone altar with an open scroll, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה למד רש״י מן המלה ׳אלהיך׳ בדברי ירבעם?",
-"section": ""
-},
-{
-"id": "hq/melachim1-14/a6/p1",
-"en": "a tall Egyptian stone temple with columns, no text (Shishak)",
-"topic": "🏛️ מלכים א׳",
-"caption": "שישק",
-"question": "מי שמר את מצות ה׳ בכל לבבו?",
-"section": ""
-},
-{
-"id": "hq/melachim1-14/b5",
-"en": "two stone thrones side by side, one with an open scroll on it and one empty, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה ההבדל בין דוד לירבעם, לפי דברי ה׳ לנביא?",
-"section": ""
-},
-{
-"id": "hq/melachim1-14/b6",
-"en": "an empty carved ivory throne seen from the front in a stone hall, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה לקח שישק לפי רש״י, מלבד אוצרות הבית?",
-"section": ""
-},
-{
-"id": "hq/melachim1-16/b1",
-"en": "a stone throne room with an open scroll on a table and changing banners on the wall, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה הנושא של היחידה בפרק ט״ז?",
-"section": ""
-},
-{
-"id": "hq/melachim1-16/b5",
-"en": "an old rolled scroll and a freshly built wall with a gate on a plain full of palm trees, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מה מלמד הכתוב ׳כדבר ה׳ אשר דבר ביד יהושע׳ על ה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-20/a7/p2",
-"en": "tall rocky mountains under a blue sky with sun and light clouds, no people, no text (God of mountains)",
-"topic": "🏛️ מלכים א׳",
-"caption": "אלהי המדבר",
-"question": "מה אמרו עבדי ארם על ה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim1-22/b5",
-"en": "an open scroll with plain lines and a small oil lamp on a stone table, no people, no text",
-"topic": "🏛️ מלכים א׳",
-"caption": "",
-"question": "מיכיהו אמר לאחאב: ׳עלה והצלח׳. מה גרם לחשד, לפי רש״י?",
-"section": ""
-},
-{
 "id": "hq/melachim2-06/a5/p1",
 "en": "a big walled city with a tower on a ridge, no people, no text (Jerusalem)",
 "topic": "🔥 מלכים ב׳",
 "caption": "בירושלים",
 "question": "באיזו עיר היה אלישע כשארם הקיפו אותה?",
-"section": ""
-},
-{
-"id": "hq/melachim2-06/b3",
-"en": "a crowded simple study hall with many empty wooden benches and scrolls, no people, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה אמרו חז״ל, לפי רש״י, על כך ש׳המקום צר׳?",
-"section": ""
-},
-{
-"id": "hq/melachim2-07/b1",
-"en": "a stone city gate at dawn with sacks of flour and barley neatly stacked at its stalls, no people, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה הנושא של היחידה בפרק ז׳?",
-"section": ""
-},
-{
-"id": "hq/melachim2-09/b6",
-"en": "an open scroll and a gold crown on a stone table in warm light, no people, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה למדנו מהמלים ׳אל עם ה׳ אל ישראל׳?",
-"section": ""
-},
-{
-"id": "hq/melachim2-13/b8",
-"en": "an old scroll lying open on a wooden table between two clay oil lamps, no people, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה כותב רש״י על הפסוקים ׳ויתר דברי יואש׳ ו׳וישכב יואש׳ שלפני ׳ואלישע חלה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim2-14/b2",
-"en": "an open Torah scroll on a stone table beside two clay oil lamps, no people, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה למד אמציה מספר תורת משה לגבי בני המכים?",
-"section": ""
-},
-{
-"id": "hq/melachim2-21/a4/p0",
-"en": "spears and shields leaning on a stone wall, no people, no text (Soldiers)",
-"topic": "🔥 מלכים ב׳",
-"caption": "חיילים",
-"question": "ביד מי דבר ה׳ אל העם?",
-"section": ""
-},
-{
-"id": "hq/melachim2-21/a5/p1",
-"en": "an open Torah scroll on a wooden stand with light on it, no people, no text (Keep the Torah)",
-"topic": "🔥 מלכים ב׳",
-"caption": "שישמרו את התורה",
-"question": "מה בקש ה׳ מישראל?",
-"section": ""
-},
-{
-"id": "hq/melachim2-22/a3/p1",
-"en": "an old rolled Torah scroll found in a dusty niche of a stone wall, no people, no text (The Torah scroll)",
-"topic": "🔥 מלכים ב׳",
-"caption": "ספר התורה",
-"question": "מה מצא חלקיהו בבית ה׳?",
-"section": ""
-},
-{
-"id": "hq/melachim2-22/a7/p1",
-"en": "a scribe in a plain tunic sitting and reading from an open scroll, only one man, no text (Shaphan the scribe)",
-"topic": "🔥 מלכים ב׳",
-"caption": "שפן הסופר",
-"question": "מי קרא את הספר לפני המלך?",
-"section": ""
-},
-{
-"id": "hq/melachim2-23/a2/p0",
-"en": "an open parchment scroll on a stone stand in a temple courtyard, no text (Book of the covenant)",
-"topic": "🔥 מלכים ב׳",
-"caption": "ספר הברית",
-"question": "מה קרא המלך באזני העם?",
-"section": ""
-},
-{
-"id": "hq/melachim2-24/b2",
-"en": "several scholars gathered around a table with open books and an oil lamp, only men, flat illustration, no text",
-"topic": "🔥 מלכים ב׳",
-"caption": "",
-"question": "מה פרוש ׳החרש והמסגר׳ לפי רבותינו שרש״י מזכיר?",
-"section": ""
-},
-{
-"id": "hq/melachot-02/a7/p1",
-"en": "a single round loaf of bread on a wooden board, no people, no text (the bread)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "את הלחם",
-"question": "את מי מברכים אחרי ששבענו?",
 "section": ""
 },
 {
@@ -1968,35 +264,11 @@
 "section": ""
 },
 {
-"id": "hq/melachot-03/a9/p1",
-"en": "a boy wearing a kippah with a notebook counting marks with a serious face, only one boy, no text (counts mistakes)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "סופרים את הטעיות",
-"question": "מה עושים ב״משקפי הטוב״?",
-"section": ""
-},
-{
 "id": "hq/melachot-03/b6",
 "en": "two boys wearing kippot sitting together at a table and one of them smiling and saying thanks, only two boys, no text",
 "topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
 "caption": "",
 "question": "חבר שלך מפריע לך לפעמים, אבל גם עוזר לך. מה אומרת עין טובה?",
-"section": ""
-},
-{
-"id": "hq/melachot-04/a7/p1",
-"en": "a boy wearing a kippah studying a thick book with a tired face, only one boy, no text (studying for a test)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "לומדים למבחן",
-"question": "מה עושים במסבת השבת?",
-"section": ""
-},
-{
-"id": "hq/melachot-04/a7/p2",
-"en": "men and boys with kippot sitting around a Shabbat table and singing happily, only men and boys, no text (singing and thanking)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "שרים ומודים",
-"question": "מה עושים במסבת השבת?",
 "section": ""
 },
 {
@@ -2008,14 +280,6 @@
 "section": ""
 },
 {
-"id": "hq/melachot-05/a4/p0",
-"en": "a medieval-looking scholar with a long gray beard reading a thick book, only one man, no text (Rashi)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "רבי עקיבא",
-"question": "מי אמר ״כמה יגיעות יגע אדם הראשון״?",
-"section": ""
-},
-{
 "id": "hq/melachot-07/a2/p1",
 "en": "a tall stone tower on a hill under a clear sky, no people, no text (tower)",
 "topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
@@ -2024,35 +288,11 @@
 "section": ""
 },
 {
-"id": "hq/melachot-07/a5/p1",
-"en": "an outdoor fruit and vegetable market stall with baskets of produce, no people, no text (Thursday)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "ביום חמישי",
-"question": "מתי מדליקים את נרות השבת?",
-"section": ""
-},
-{
-"id": "hq/melachot-07/a8/p1",
-"en": "a boy wearing a kippah sitting relaxed at a table with a book and a plate of fruit, smiling, only one boy, no text (all done)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "הכל גמור",
-"question": "מה אומר רש״י שמרגישים כששבת מגיעה?",
-"section": ""
-},
-{
 "id": "hq/melachot-07/b4",
 "en": "a boy wearing a kippah resting calmly in a chair beside a window with a book on his lap and a bowl of fruit, only one boy, no text",
 "topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
 "caption": "",
 "question": "מה בקש רש״י שנרגיש כששבת מגיעה?",
-"section": ""
-},
-{
-"id": "hq/melachot-07/b7",
-"en": "a boy wearing a kippah sitting quietly at a Shabbat table looking at two small candle flames with a thankful smile, only one boy, no text",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "",
-"question": "אתה רואה נרות שבת דולקים על השלחן. מה מתאים לומר בלב?",
 "section": ""
 },
 {
@@ -2072,59 +312,11 @@
 "section": ""
 },
 {
-"id": "hq/melachot-10/a4/p2",
-"en": "a boy wearing a kippah with a worried face resting his chin on his hand, only one boy, no text (worries)",
-"topic": "🧺 ל״ט מלאכות – מהמשכן לשבת",
-"caption": "הדאגות",
-"question": "מה לא יתבטל לעתיד לבוא?",
-"section": ""
-},
-{
 "id": "hq/misparim-04/a4/p1",
 "en": "a joyful group of men and boys in white clothes walking together toward a city on a hill at sunrise, no women, no letters, no digits, no text (redemption)",
 "topic": "🔢 סודם של המספרים בתורה",
 "caption": "הגאלה",
 "question": "מה בא אחרי ארבע הגליות?",
-"section": ""
-},
-{
-"id": "hq/misparim-06/a5/p0",
-"en": "a seven-branched menorah with exactly seven candles lit on a table, no people, no letters, no digits, no text (seven branches)",
-"topic": "🔢 סודם של המספרים בתורה",
-"caption": "שבעה",
-"question": "כמה נרות יש בחנכיה בלילה האחרון?",
-"section": ""
-},
-{
-"id": "hq/orchim-19/b1",
-"en": "a bearded elderly man wearing a kippah teaching a few young men wearing kippot gathered quietly around a table by candlelight in a small room with closed curtains, open books with blank pages in front of them, no letters, no text",
-"topic": "🌱 מדות טובות – הכנסת אורחים",
-"caption": "",
-"question": "מה גזרה הממשלה הרוסית בימי רבי איסר זלמן?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-03/a2/p1",
-"en": "black leather tefillin boxes with straps lying on a wooden table, no people, no text (tefillin)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "תפילין",
-"question": "מה מניח בר מצוה?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-04/b7",
-"en": "an old man wearing a kippah sitting with a small boy wearing a kippah and an open book with blank pages between them, warm sunny room, only men and boys, no text",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "",
-"question": "למה רבי עקיבא איגר אמר שהסבא יברך בברית?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-06/a9/p1",
-"en": "a boy wearing a kippah with a blank face and a hand scratching his head, only the one boy in this panel, no text (will forget it)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "ישכח אותו מהר מאוד",
-"question": "מי שמודה על נס, מה יקרה לו?",
 "section": ""
 },
 {
@@ -2144,51 +336,11 @@
 "section": ""
 },
 {
-"id": "hq/pesachtoda-09/a5/p1",
-"en": "a marble horse statue standing on a stone pedestal in a sunny town square, no people, no text (stone)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "אבן",
-"question": "ממה היה הסוס שבמשל?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-09/a6/p0",
-"en": "a bearded man wearing a kippah and an apron painting a stone horse statue with a paintbrush, only the one man in this panel, no text (painted it)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "צבע את הסוס",
-"question": "מה עשה הפסל כדי שיסתכלו?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-09/a6/p1",
-"en": "a bearded man wearing a kippah building a small wooden roof over a stone horse statue, only the one man in this panel, no text (built a roof)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "בנה לו גג",
-"question": "מה עשה הפסל כדי שיסתכלו?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-09/a6/p2",
-"en": "a bearded man wearing a kippah standing beside a stone horse statue cut into two halves placed side by side, only the one man in this panel, no text (cut in two)",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "חתך לשניים",
-"question": "מה עשה הפסל כדי שיסתכלו?",
-"section": ""
-},
-{
 "id": "hq/pesachtoda-09/b2",
 "en": "a distant golden-stone city on a hill under a blue sky with white clouds, no people, no text",
 "topic": "🫓 פסח – ליל ההודאה",
 "caption": "",
 "question": "למה בית המקדש נקרא בפיוט ׳בית הודי׳?",
-"section": ""
-},
-{
-"id": "hq/pesachtoda-09/b4",
-"en": "a bearded man wearing a kippah looking with amazement at a stone horse statue cut cleanly into two halves placed side by side in a town square, only the one man in this scene, no text",
-"topic": "🫓 פסח – ליל ההודאה",
-"caption": "",
-"question": "למה הפסל חתך את הסוס לשני חצאים?",
 "section": ""
 },
 {
@@ -2216,35 +368,11 @@
 "section": ""
 },
 {
-"id": "hq/purimor-02/b1",
-"en": "a Persian man in a pointed triangular hat holding small wooden lots in his hand and thinking, a quiet room, only one man, no text",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "",
-"question": "מהי השאלה המרכזית על השם ״פורים״?",
-"section": ""
-},
-{
-"id": "hq/purimor-03/b7",
-"en": "a boy wearing a kippah at a table listening to a scroll being read, eyes wide with wonder, only one boy and his hands, no text",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "",
-"question": "אתה שומע את המגלה ויודע את הספור. איך תשמע אותה?",
-"section": ""
-},
-{
 "id": "hq/purimor-04/b1",
 "en": "a boy wearing a kippah studying a book at a table with a calendar-like page beside him in a sunny room, only one boy, no text",
 "topic": "🎭 פורים – ונהפוך הוא",
 "caption": "",
 "question": "למה קוראים ״זכור״ בשבת שלפני פורים?",
-"section": ""
-},
-{
-"id": "hq/purimor-04/b4",
-"en": "three Persian men in tall hats leaning together and whispering seriously in a quiet room, only three men, no text",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "",
-"question": "מה אמרו אוהבי המן על מרדכי כששמעו את הספור?",
 "section": ""
 },
 {
@@ -2264,315 +392,11 @@
 "section": ""
 },
 {
-"id": "hq/purimor-05/b8",
-"en": "two half round silver coins joined together to make a whole coin on a wooden table, no people, no text",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "",
-"question": "מה מלמדת המלה ״מחצית״ לילד?",
-"section": ""
-},
-{
-"id": "hq/purimor-06/a7/p1",
-"en": "a boy wearing a kippah holding a rattle and yawning while glancing at a wall clock, only one boy, no text (when will it end)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "מתי נגמר",
-"question": "מה חושבים בכל רעשן?",
-"section": ""
-},
-{
-"id": "hq/purimor-07/a1/p1",
-"en": "a wooden dreidel spinning on a table, no people, no text (a dreidel)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "סביבון",
-"question": "מה שולחים לחברים בפורים?",
-"section": ""
-},
-{
-"id": "hq/purimor-08/a2/p0",
-"en": "a boy wearing a kippah hugging a scroll with a big smile, only one boy, no text (love)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "אהבה",
-"question": "בסיני קבלו את התורה מתוך…",
-"section": ""
-},
-{
-"id": "hq/purimor-09/a1/p1",
-"en": "a boy wearing a kippah adding numbers with a pencil on a notebook page, only one boy, no text (calculations)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "חשבונות",
-"question": "מה כותבים בפנקס הודיה?",
-"section": ""
-},
-{
-"id": "hq/purimor-09/a1/p2",
-"en": "a boy wearing a kippah writing happily in a small notebook with a thankful smile and a few small flowers beside him, only one boy, no text (wonders)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "נסים",
-"question": "מה כותבים בפנקס הודיה?",
-"section": ""
-},
-{
-"id": "hq/purimor-09/a9/p2",
-"en": "a boy wearing a kippah holding a thick notebook full of pages with a big happy smile and flowers around him, only one boy, no text (more wonders)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "עוד נסים",
-"question": "מי שמתחיל לכתב נסים, מה קורה לו?",
-"section": ""
-},
-{
-"id": "hq/purimor-10/a8/p1",
-"en": "a boy wearing a kippah working hard at a desk with piles of papers, only one boy, no text (work)",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "עבודה",
-"question": "מה מרבים בחדש אדר?",
-"section": ""
-},
-{
-"id": "hq/purimor-10/b4",
-"en": "a boy wearing a kippah with a wide open smile and open arms at a festive table with bread and fruit, only one boy, no text",
-"topic": "🎭 פורים – ונהפוך הוא",
-"caption": "",
-"question": "מה המטרה של השמחה בפורים, לפי היד אפרים?",
-"section": ""
-},
-{
-"id": "hq/shemot-08/a1/p2",
-"en": "a group of ancient Hebrew foremen in simple tunics standing at the gate of a great Egyptian palace, raising their hands as if calling out, only men, no text (foremen at the palace)",
-"topic": "🔥 חמש שמות",
-"caption": "השוטרים",
-"question": "מי באו לפרעה וצעקו אליו?",
-"section": ""
-},
-{
-"id": "hq/shemot-17/b5",
-"en": "a very old wooden calendar-like wall of many notches carved in stone with a tiny rising sun above it, no letters, no numbers, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מנין לך שהיציאה היתה אחרי 430 שנה?",
-"section": ""
-},
-{
-"id": "hq/shemot-18/b5",
-"en": "a single large Torah scroll open on a wooden table, soft golden light, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה לומדים מ׳תורה אחת יהיה לאזרח ולגר׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-18/b6",
-"en": "a bright morning sun rising behind a stone house, a small open book on a windowsill with a ribbon marker, warm light, no letters, no text, no people",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה לומדים רש״י מ׳זכור את היום הזה׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-28/a1/p0",
-"en": "a boy wearing a kippah shrugging with a puzzled face beside a wall calendar, only the one boy in this panel, no text (forgetting)",
-"topic": "🔥 חמש שמות",
-"caption": "forgetting",
-"question": "מה כתוב בדבר על יום השבת?",
-"section": ""
-},
-{
-"id": "hq/shemot-28/a1/p2",
-"en": "a boy wearing a kippah leaping over a big wall calendar page, only the one boy in this panel, no text (skipping a day)",
-"topic": "🔥 חמש שמות",
-"caption": "skipping a day",
-"question": "מה כתוב בדבר על יום השבת?",
-"section": ""
-},
-{
-"id": "hq/shemot-29/a10/p2",
-"en": "the inside of a synagogue with wooden benches and a Torah ark covered by a curtain, no people, no text (synagogue)",
-"topic": "🔥 חמש שמות",
-"caption": "synagogue",
-"question": "ממה הוציא ה׳ את בני ישראל ביציאת מצרים?",
-"section": ""
-},
-{
-"id": "hq/shemot-30/a2/p1",
-"en": "a single closed hand clenched into a fist in front of a plain background, no face, no text (fist)",
-"topic": "🔥 חמש שמות",
-"caption": "fist",
-"question": "מה פרוש המלה ׳אגרף׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-30/a2/p2",
-"en": "a bare human foot standing on a stone, no face, no text (foot)",
-"topic": "🔥 חמש שמות",
-"caption": "foot",
-"question": "מה פרוש המלה ׳אגרף׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-40/a2/p2",
-"en": "a pile of shiny silver coins and silver rings on a wooden table, no people, no text (silver)",
-"topic": "🔥 חמש שמות",
-"caption": "כסף",
-"question": "הבגדים של הכהן הגדול היו ארוגים גם בחוטים מבריקים. מאיזו מתכת?",
-"section": ""
-},
-{
-"id": "hq/shemot-41/a3/p0",
-"en": "an open palm holding one half silver coin of an ancient shekel, only the hand, no text (half shekel)",
-"topic": "🔥 חמש שמות",
-"caption": "מחצית השקל",
-"question": "מה נתן כל איש מבני ישראל כשספרו אותם?",
-"section": ""
-},
-{
-"id": "hq/shemot-41/a3/p1",
-"en": "an open palm holding a whole large shiny gold coin, only the hand, no text (whole gold shekel)",
-"topic": "🔥 חמש שמות",
-"caption": "שקל זהב שלם ויקר",
-"question": "מה נתן כל איש מבני ישראל כשספרו אותם?",
-"section": ""
-},
-{
-"id": "hq/shemot-42/a1/p1",
-"en": "a gilded wooden ark chest with gold carrying poles and a golden cover, resting alone in a dim inner chamber of a tent, no people, no text (ark)",
-"topic": "🔥 חמש שמות",
-"caption": "הארון",
-"question": "איזה כלי עמד בקדש הקדשים, ובתוכו לוחות הברית?",
-"section": ""
-},
-{
-"id": "hq/shemot-42/a9/p1",
-"en": "a plain round wall clock on a white wall, no people, no text (wall clock)",
-"topic": "🔥 חמש שמות",
-"caption": "שעון קיר",
-"question": "מה בבית הכנסת מזכיר את הארון שבמשכן?",
-"section": ""
-},
-{
-"id": "hq/shemot-42/a9/p2",
-"en": "a plain white plastic chair on a floor, no people, no text (plastic chair)",
-"topic": "🔥 חמש שמות",
-"caption": "כיסא פלסטיק",
-"question": "מה בבית הכנסת מזכיר את הארון שבמשכן?",
-"section": ""
-},
-{
-"id": "hq/shemot-42/b1",
-"en": "a gilded ark chest with a gold cover resting in a dim inner chamber, soft light, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה נתן משה בתוך הארון, לפי הכתוב בפרשת תרומה?",
-"section": ""
-},
-{
-"id": "hq/shemot-42/b7",
-"en": "a golden cover on an ark with two abstract golden winged shapes, soft golden light glowing above it in a dim chamber, shapes without faces, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה לומדים מכך שה׳ מדבר ׳מעל הכפרת מבין שני הכרבים׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-43/a2/p0",
-"en": "an Egyptian king with a striped royal headcloth sitting on a stone throne in a palace, only the one man in this panel, no text, no letters (Pharaoh)",
-"topic": "🔥 חמש שמות",
-"caption": "אל פרעה",
-"question": "כשמשה אחר לרדת, אל מי נקהל העם?",
-"section": ""
-},
-{
-"id": "hq/shemot-43/a4/p2",
-"en": "a single golden calf standing alone on a rock in the desert, only the calf, no people, no altar, no text, no letters (golden calf)",
-"topic": "🔥 חמש שמות",
-"caption": "עגל זהב",
-"question": "מה עשה אהרן מן הזהב?",
-"section": ""
-},
-{
-"id": "hq/shemot-43/a10/p1",
-"en": "a golden calf figure burning and melting in a big bonfire in the desert, no people, no text, no letters (burning in fire)",
-"topic": "🔥 חמש שמות",
-"caption": "שרף באש",
-"question": "מה עשה משה לעגל?",
-"section": ""
-},
-{
-"id": "hq/shemot-43/b3",
-"en": "Mount Sinai in the distance with a thick cloud on its peak, and in the foreground one golden calf standing alone on a rock, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "את אילו דברות עבר העם כשעשו את העגל?",
-"section": ""
-},
-{
-"id": "hq/shemot-43/b7",
-"en": "two smooth stone tablets with deep carved grooves, lit by a warm ray of light on a rocky ledge, no letters, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה פרוש ׳חרות על הלחת׳?",
-"section": ""
-},
-{
-"id": "hq/shemot-44/a1/p0",
-"en": "an Egyptian king with a striped royal headcloth sitting on a stone throne, only the one man in this panel, no text, no letters (Pharaoh)",
-"topic": "🔥 חמש שמות",
-"caption": "פרעה",
-"question": "מי שאל את אהרן: ׳מה עשה לך העם הזה?׳",
-"section": ""
-},
-{
-"id": "hq/shemot-46/a8/p0",
-"en": "a bearded man in a simple robe holding two stone tablets, his face shining with bright golden rays of light, only the one man in this panel, no text (face shining)",
-"topic": "🔥 חמש שמות",
-"caption": "face shining",
-"question": "מה קרה לפניו של משה כשירד מההר?",
-"section": ""
-},
-{
 "id": "hq/shemot-48/a8/p1",
 "en": "a building topped with a big golden dome in a desert, no people, no text (golden dome)",
 "topic": "🔥 חמש שמות",
 "caption": "כיפת זהב",
 "question": "מה פרש משה על המשכן מלמעלה?",
-"section": ""
-},
-{
-"id": "hq/shemot-48/b7",
-"en": "a ceramic jar of golden olive oil next to a small golden altar inside a tent sanctuary, soft warm light, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "מה היה התפקיד של שמן המשחה?",
-"section": ""
-},
-{
-"id": "hq/shemot-49/b6",
-"en": "four small scenes in one picture from left to right: mud bricks, a split sea, two stone tablets on a mountain, and a tent sanctuary under a cloud, no people, no text",
-"topic": "🔥 חמש שמות",
-"caption": "",
-"question": "איזה סדר נכון לארבעת חלקי חמש שמות?",
-"section": ""
-},
-{
-"id": "hq/shemots-02/b1",
-"en": "H: an open ancient scroll and a set of golden scales resting on a wooden table, soft light, no people, no text",
-"topic": "📖 שמות",
-"caption": "",
-"question": "מה מלמדות המלים ׳אני ה׳׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shemots-02/b5",
-"en": "H: an Egyptian king in a striped royal headcloth and a wide gold collar, standing on a palace terrace (Pharaoh) standing with his arms crossed and turning his back on a closing heavy palace door, no text",
-"topic": "📖 שמות",
-"caption": "",
-"question": "מה היה לפני שה׳ הקשה את לב פרעה, לפי הרמב״ן?",
-"section": ""
-},
-{
-"id": "hq/shemots-03/b3",
-"en": "H: an elderly man with a long grey beard in plain ancient desert robes, holding a wooden shepherd's staff (Moses) bowing his head slightly with respect while speaking to an Egyptian king in a striped royal headcloth and a wide gold collar, standing on a palace terrace (Pharaoh) and his servants in a palace hall, no text",
-"topic": "📖 שמות",
-"caption": "",
-"question": "משה לא אמר לפרעה ׳אתה תרד אלי׳. מה אנחנו לומדים מזה?",
 "section": ""
 },
 {
@@ -2584,70 +408,6 @@
 "section": ""
 },
 {
-"id": "hq/shemots-07/a5/p2",
-"en": "H: a gold-covered chest with a gold lid and two stone tablets standing on top of the lid, no people, no text (Two tablets)",
-"topic": "📖 שמות",
-"caption": "שני לוחות אבן",
-"question": "מה היה על הכפרת?",
-"section": ""
-},
-{
-"id": "hq/shemots-07/b5",
-"en": "H: two abstract golden wings on a golden lid, gently turned toward each other in a warm glow, a woven curtain in the background, no figures, no text",
-"topic": "📖 שמות",
-"caption": "",
-"question": "מתי פנו הכרובים זה אל זה?",
-"section": ""
-},
-{
-"id": "hq/shemots-08/a4/p1",
-"en": "H: an older man with a white beard (Aaron) in high priest garments: a long blue robe, a colorful woven apron, a white turban, holding a square plate of twelve colored gems in his hand, his chest bare of it, no text (In the hand)",
-"topic": "📖 שמות",
-"caption": "ביד",
-"question": "איפה היה החשן?",
-"section": ""
-},
-{
-"id": "hq/shemots-09/a5/p2",
-"en": "H: a father and his young son in ancient robes learning together from a scroll inside a tent, no text (Learning)",
-"topic": "📖 שמות",
-"caption": "ללמוד תורה",
-"question": "מה אסור לעשות בשבת, גם בשביל המשכן?",
-"section": ""
-},
-{
-"id": "hq/shemots-10/b9",
-"en": "H: a craftsman in a simple tunic with tools, working at a wooden table (Bezalel) bending carefully over a gold-covered wooden ark, polishing it with great love and focus, no text",
-"topic": "📖 שמות",
-"caption": "",
-"question": "למה הארון נקרא על שם בצלאל, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shemots-11/a1/p1",
-"en": "H: an elderly man with a long grey beard in plain ancient desert robes, holding a wooden shepherd's staff (Moses) writing a list on a scroll beside neat piles of gold, silver and copper, no text (Counting everything)",
-"topic": "📖 שמות",
-"caption": "עשה חשבון של הכול",
-"question": "מה עשה משה כשהמשכן היה כמעט גמור?",
-"section": ""
-},
-{
-"id": "hq/shemots-11/a3/p0",
-"en": "H: an Egyptian royal treasure room full of silver chests and jars, no people, no text (Pharaoh's treasure)",
-"topic": "📖 שמות",
-"caption": "מאוצר של פרעה",
-"question": "מאין בא הכסף של המשכן?",
-"section": ""
-},
-{
-"id": "hq/shemots-11/a10/p0",
-"en": "H: an elderly man with a long grey beard in plain ancient desert robes, holding a wooden shepherd's staff (Moses) gently placing two stone tablets into an open gold-covered chest, no text (The tablets)",
-"topic": "📖 שמות",
-"caption": "את הלוחות",
-"question": "מה שם משה בארון?",
-"section": ""
-},
-{
 "id": "hq/shemots-11/b5",
 "en": "H: a simple desert tent sanctuary with a soft glowing cloud above it, and far away a huge golden stone temple building in the haze, no people near the tent, no text",
 "topic": "📖 שמות",
@@ -2656,243 +416,11 @@
 "section": ""
 },
 {
-"id": "hq/shmuel1-02/b3",
-"en": "an open ancient prayer scroll resting on a stone ledge beside a lamp, a hand-shaped carved heart symbol on the wall behind, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "איזה דין בתפלה למדו חכמים מ׳וחנה היא מדברת על לבה׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-05/b4",
-"en": "a half-open scroll beside a small oil lamp on a low wooden table, the writing blurred into soft lines, in a dim tent, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פרוש ׳טרם ידע את ה׳׳ לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-06/a10/p1",
-"en": "an open Torah scroll lit by warm golden light on a stone table beside a covered ark, no people, no text (the covenant and the Torah)",
-"topic": "👑 שמואל א׳",
-"caption": "ספר תורה וארון",
-"question": "מה למדנו מ׳ארון ברית ה׳׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-06/b4",
-"en": "an open scroll and a ram's horn lying on a stone ledge looking out over a valley at sunrise, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פרוש ׳ויהי דבר שמואל לכל ישראל׳ לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-06/b6",
-"en": "an ancient scroll with two columns of blurred lines side by side on a stone table beside a small oil lamp, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה למדנו מרש״י על דברי הפלשתים ׳מי יצילנו... אלה הם האלהים המכים את מצרים׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-08/a5/p0",
-"en": "five men in rich robes standing around a table with a map, one pointing at a battle plan, only men, no women, no text, no letters, no blood (who will fight)",
-"topic": "👑 שמואל א׳",
-"caption": "מי ילחם",
-"question": "מה שאלו סרני פלשתים?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-17/b2",
-"en": "a golden crown resting on a simple wooden table next to an open scroll, soft light, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מהי המלה המנחה של פרק י״ב, ולמה?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-17/b6",
-"en": "two hands clasped over an open scroll in warm golden light, no faces, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פרוש ׳כי הואיל ה׳ לעשות אתכם לו לעם׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-18/b4",
-"en": "an old scroll with a small gap in one line of its writing, a feather pen lying beside it, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה מבאר רש״י במלים ׳למועד אשר שמואל׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-26/b6",
-"en": "a single large eye-shaped window in a stone wall with a dark shadow inside, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פרוש ׳עוין את דוד׳ לפי התרגום שרש״י מביא?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-29/b6",
-"en": "two hands clasped together in a firm handshake over an open ancient scroll with soft golden light, no faces, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מהי המלה המנחה החוזרת בפסוקים ח׳, י״ד וט״ו?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-32/b3",
-"en": "an open scroll and two stone tablets arranged on a flat rock in a quiet hilltop, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה למדנו מרש״י על סדר השאלות ששאל דוד את ה׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-33/b1",
-"en": "two scrolls laid out side by side on a flat rock in a cave entrance, with a small piece of purple cloth between them, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה אומר רש״י על ׳ויך לב דוד׳ ועל ׳חלילה לי׳ (פסוקים ו׳–ז׳)?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-33/b3",
-"en": "a small piece of an ancient parchment with two empty gaps between words, resting on a stone, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "אילו שתי מלים חסרות בפסוק ׳ואמר להרגך ותחס עליך׳ לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-37/a2/p0",
-"en": "Mount Tabor, a round green mountain rising alone from a wide plain, no people, no text (Mount Tabor)",
-"topic": "👑 שמואל א׳",
-"caption": "הר תבור",
-"question": "איפה חנה שאול עם ישראל?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-37/a2/p1",
-"en": "a long rocky ridge with a few pine trees, Mount Gilboa, above a wide valley with simple tents of the Israelites at its foot, only men, no women, no text (Mount Gilboa)",
-"topic": "👑 שמואל א׳",
-"caption": "הר הגלבוע",
-"question": "איפה חנה שאול עם ישראל?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-37/a2/p2",
-"en": "Mount Carmel, a long green ridge running down to the blue sea, no people, no text (Mount Carmel)",
-"topic": "👑 שמואל א׳",
-"caption": "הר הכרמל",
-"question": "איפה חנה שאול עם ישראל?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-37/b5",
-"en": "an open ancient scroll lying on a stone beside a small clay lamp, soft light, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פרוש ׳ערך׳ בפסוק ׳וה׳ סר מעליך ויהי ערך׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-38/b4",
-"en": "an open ancient scroll on a stone table with a small clay lamp beside it, soft light, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "מה פסוק הפתיחה ומה פסוק הסיום של היחידה?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-39/a8/p0",
-"en": "an ancient Egyptian king with a striped blue and gold headcloth sitting on a stone throne, only one man, no women, no text (an Egyptian king)",
-"topic": "👑 שמואל א׳",
-"caption": "מלך מצרי",
-"question": "למי שלח דוד מן השלל?",
-"section": ""
-},
-{
-"id": "hq/shmuel1-41/b1",
-"en": "an open ancient scroll on a stone table with a small clay lamp beside it, soft light, no people, no text",
-"topic": "👑 שמואל א׳",
-"caption": "",
-"question": "איזו כותרת מתאימה לפרקים ח׳–י״ב?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-01/b6",
-"en": "a great old book with a worn leather cover resting on a wooden stand, three small tents drawn on a nearby clay tablet, warm lamp light, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "לפי רש״י, מהו ׳ספר הישר׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-02/b7",
-"en": "an open palm-sized clay jar with olive branches beside a hand-written scroll on a stone table, soft light, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "מה היה ענין הברכה של דוד לאנשי יביש גלעד?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-04/a7/p1",
-"en": "swords and round shields lying on the ground, no people, no blood, no text (War)",
-"topic": "🎵 שמואל ב׳",
-"caption": "מלחמה",
-"question": "מה עשה דוד לאבנר ולאנשיו?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-05/b7",
-"en": "a young king's crown resting on a simple stool next to an open scroll, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "למה אמר דוד ׳אנכי היום רך... והאנשים האלה בני צרויה קשים ממני׳?",
-"section": ""
-},
-{
 "id": "hq/shmuel2-06/a8/p1",
 "en": "a walled stone city on a hill with a tall tower, no people, no text (Jerusalem)",
 "topic": "🎵 שמואל ב׳",
 "caption": "לירושלים",
 "question": "אל איזו עיר באו רכב ובענה כדי להפגש עם דוד?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-06/b2",
-"en": "an open scroll lying on a wooden table with a clay lamp, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "מה רש״י מבאר ב׳היו בן שאול׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-08/b1",
-"en": "a very large crowd of ancient men in simple robes gathered on a hillside around a stone, wide view in the morning, only men, no women, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "לפי רש״י, למה כתוב ׳ויסף עוד דוד׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-11/a8/p2",
-"en": "a scribe sitting with a reed pen and a scroll, only one man, no text (scribe)",
-"topic": "🎵 שמואל ב׳",
-"caption": "שריה",
-"question": "מי היה שר הצבא של דוד?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-11/b5",
-"en": "an old parchment map with four small colored markers at its four sides, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "איך מתאימים את העמים לכווני העולם, מארץ ישראל?",
 "section": ""
 },
 {
@@ -2912,123 +440,11 @@
 "section": ""
 },
 {
-"id": "hq/shmuel2-15/b6",
-"en": "an open ancient scroll resting on a wooden stand next to an oil lamp, quiet mood, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "מה מבאר רש״י במלים ׳נאצת את איבי ה׳׳?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-18/b3",
-"en": "an ancient scroll and a small olive oil lamp on a carved wooden table, quiet lamplight, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "השוו: מה רצו להשיג המשל של נתן והמשל של האשה?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-18/b7",
-"en": "two ancient scrolls lying side by side on a stone table with a small clay oil lamp between them, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "השוו: מה הדמיון בין המשל של נתן למשל של האשה התקועית?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-19/a7/p0",
-"en": "a hilltop town with a stone altar on the hill, Gibeon, early light, only men, no women, no text (Gibeon)",
-"topic": "🎵 שמואל ב׳",
-"caption": "גבעון",
-"question": "לאן בקש אבשלום ללכת?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-19/a7/p1",
-"en": "a small hill village with sheep fields, Bethlehem, evening light, only men, no women, no text (Bethlehem)",
-"topic": "🎵 שמואל ב׳",
-"caption": "בית לחם",
-"question": "לאן בקש אבשלום ללכת?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-19/a7/p2",
-"en": "an old stone town on high hills in Judea, Hebron, with olive trees and a stone altar, only men, no women, no text (Hebron)",
-"topic": "🎵 שמואל ב׳",
-"caption": "חברון",
-"question": "לאן בקש אבשלום ללכת?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-20/a1/p1",
-"en": "a king in a plain robe leading a group of men quickly out through an old stone city gate at dawn, only men, no women, no text (flee the city)",
-"topic": "🎵 שמואל ב׳",
-"caption": "נברח מהעיר",
-"question": "מה אמר דוד לעבדיו כששמע שלב ישראל אחרי אבשלום?",
-"section": ""
-},
-{
 "id": "hq/shmuel2-20/a4/p1",
 "en": "a dry rocky stream bed in a deep valley below an old walled city on a hill, with many people crossing, only men, no women, no text (Kidron)",
 "topic": "🎵 שמואל ב׳",
 "caption": "נחל קדרון",
 "question": "איזה נחל עבר המלך?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-20/a7/p1",
-"en": "an old counselor walking back toward an old stone city gate with a scroll, only men, no women, no text (that he returns)",
-"topic": "🎵 שמואל ב׳",
-"caption": "שיחזור",
-"question": "מה התפלל דוד על אחיתפל?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-20/a7/p2",
-"en": "an old counselor with a long gray beard studying a scroll in a quiet study room, only men, no women, no text (that he gets wisdom)",
-"topic": "🎵 שמואל ב׳",
-"caption": "שיקבל חכמה",
-"question": "מה התפלל דוד על אחיתפל?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-21/a2/p1",
-"en": "a leather wineskin and a cup of dark red grape wine on a stone, no people, no text (wine)",
-"topic": "🎵 שמואל ב׳",
-"caption": "יין",
-"question": "מה היה בנבל שציבא הביא?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-22/b1",
-"en": "an unrolled scroll with a short line of ancient writing and a quill beside it on a wooden table, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "אחיתפל אומר ׳האיש אשר אתה מבקש׳. מה אומר רש״י על המשפט הזה?",
-"section": ""
-},
-{
-"id": "hq/shmuel2-23/b3",
-"en": "an open old book with a quill pen resting on its pages beside a small clay water jug, no people, no text",
-"topic": "🎵 שמואל ב׳",
-"caption": "",
-"question": "מה אומר רש״י על המלה ׳מיכל׳ במשפט ׳עברו מיכל המים׳?",
-"section": ""
-},
-{
-"id": "hq/shvat-01/a7/p2",
-"en": "a snowy white field with a snowman, no people, no text (a snow day)",
-"topic": "🌳 ט״ו בשבט – פרות של אהבה",
-"caption": "יום של שלג",
-"question": "מה אמר רבי דוד בידרמן על ט״ו בשבט?",
-"section": ""
-},
-{
-"id": "hq/shvat-02/a2/p2",
-"en": "a boy wearing a kippah digging hole after hole in a garden with a pile of seed bags, only the one boy in this panel, no text (every month)",
-"topic": "🌳 ט״ו בשבט – פרות של אהבה",
-"caption": "בכל חודש וחודש",
-"question": "כמה פעמים צריך לטע עץ כדי שיתן פרי שנים רבות?",
 "section": ""
 },
 {
@@ -3064,46 +480,6 @@
 "section": ""
 },
 {
-"id": "hq/shvat-09/b4",
-"en": "a storehouse full of jars of olive oil, baskets of dried figs, raisins and sacks of wheat after a blessed harvest, no people, no text",
-"topic": "🌳 ט״ו בשבט – פרות של אהבה",
-"caption": "",
-"question": "׳מה נאכל בשנה השביעת?׳ – מה עונה התורה?",
-"section": ""
-},
-{
-"id": "hq/simcha-01/b4",
-"en": "two boys wearing kippot in a synagogue with a Star of David on the wall: one dancing happily, the other standing quietly with a gentle smile, no text",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "",
-"question": "חבר רוקד בקול אחרי תפלה, ואני שמח בשקט. מה נכון?",
-"section": ""
-},
-{
-"id": "hq/simcha-03/a6/p0",
-"en": "a boy wearing a kippah yawning at a desk while saying a blessing from habit, only the one boy in this panel, no text (a boy wearing a kippah)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "למי שעושה בשגרה",
-"question": "למי קל יותר להתלהב ממצוה חדשה?",
-"section": ""
-},
-{
-"id": "hq/simcha-04/a5/p1",
-"en": "a balance scale in perfect balance with a cold drink can on one side and a closed book with a blank cover on the other, no people, no text (a balance scale in perfect)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "בדיוק כמו פחית",
-"question": "מה שוקלת מצוה אחת?",
-"section": ""
-},
-{
-"id": "hq/simcha-06/b1",
-"en": "a wide desert camp seen from a hilltop at sunset with a golden calf statue and a circle of dancing men wearing kippot, no text",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "",
-"question": "למה, לפי הספורנו, משה נתיאש דוקא כשראה את המחולות?",
-"section": ""
-},
-{
 "id": "hq/simcha-09/a1/p2",
 "en": "a king in a golden crown waving goodbye from a palace gate at three boys wearing kippot who walk away along a road, no text (come back next year)",
 "topic": "🌱 מדות טובות – שמחה",
@@ -3120,83 +496,11 @@
 "section": ""
 },
 {
-"id": "hq/simcha-13/a8/p1",
-"en": "a man wearing a kippah shrugging beside a pile of papers and a calculator, only the one man in this panel, no letters, no text (just business)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "סתם עסק",
-"question": "מה אמר הנכד על בית בארץ ישראל?",
-"section": ""
-},
-{
-"id": "hq/simcha-13/b5",
-"en": "a boy wearing a kippah smiling at a family dinner table with plates of food and an empty dessert dish, only the one boy visible in this scene, no text",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "",
-"question": "אכלתי ארוחה טעימה, והקנוח שאהבתי חסר. מה עושה מי שלמד את השעור?",
-"section": ""
-},
-{
-"id": "hq/simcha-14/b2",
-"en": "a boy wearing a kippah staring angrily at a single crooked picture frame on a wall in a room full of beautiful decorations, only the one boy in this scene, no text",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "",
-"question": "מה אמר המן, ומה זה מלמד על המבט שלו?",
-"section": ""
-},
-{
-"id": "hq/simcha-17/b3",
-"en": "a sad boy wearing a kippah sitting on a bench in a park under a small gray cloud, a shadowy shape of a tall hunched silhouette behind a tree, no faces, only one boy visible, no text",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "",
-"question": "מה היצר הרע רוצה אפלו יותר מכדי שנחטא?",
-"section": ""
-},
-{
 "id": "hq/simcha-19/b3",
 "en": "a boy wearing a kippah sitting on a quiet bench in a garden with a warm patch of golden sunlight on the bench beside him, only the one boy in this scene, no text",
 "topic": "🌱 מדות טובות – שמחה",
 "caption": "",
 "question": "מה מלמד הפסוק ׳השכן אתם בתוך טמאתם׳?",
-"section": ""
-},
-{
-"id": "hq/simcha-20/a2/p1",
-"en": "a grown tall man wearing a kippah with a tiny baby-sized head, humorous cartoon, only the one man in this panel, no text (stays small)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "קטנה כל החיים",
-"question": "מה מיחד בגלגלת?",
-"section": ""
-},
-{
-"id": "hq/simcha-20/a8/p2",
-"en": "a boy wearing a kippah frowning and pushing away a glass of water with a sour face, only the one boy in this panel, no text (pitiful and unhappy)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "מסכן ולא שמח",
-"question": "איך מרגיש מי שמתלונן על כוס המים?",
-"section": ""
-},
-{
-"id": "hq/simcha-26/a1/p2",
-"en": "a boy wearing a kippah standing on a golden podium with a medal and a proud smile, only the one boy in this panel, no text (panel)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "שהוא כבר משלם",
-"question": "מה נדמה למי שמתחיל דבר טוב?",
-"section": ""
-},
-{
-"id": "hq/simcha-27/a8/p0",
-"en": "two groups of silhouetted soldiers in the far distance of a desert arguing and pushing each other, a small peaceful group of men wearing kippot watching from a hill, no weapons raised, no text (panel)",
-"topic": "🌱 מדות טובות – שמחה",
-"caption": "האויבים נלחמו זה בזה",
-"question": "מה קרה כשהתחילו לשיר?",
-"section": ""
-},
-{
-"id": "hq/sukkotor-02/a3/p2",
-"en": "an old rolled map lying on a table, no people, no text (map)",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "מפה ישנה",
-"question": "מה בקש ה׳ שיביאו למשכן?",
 "section": ""
 },
 {
@@ -3208,30 +512,6 @@
 "section": ""
 },
 {
-"id": "hq/sukkotor-04/a6/p0",
-"en": "a boy wearing a kippah running away from a school desk, only one boy, no text (run away)",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "בורחים מהסכה",
-"question": "מה עושים לפני שסומכים על ה׳?",
-"section": ""
-},
-{
-"id": "hq/sukkotor-04/a6/p1",
-"en": "a boy wearing a kippah asleep with his head on a school desk, only one boy, no text (fall asleep)",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "נרדמים",
-"question": "מה עושים לפני שסומכים על ה׳?",
-"section": ""
-},
-{
-"id": "hq/sukkotor-04/a6/p2",
-"en": "a boy wearing a kippah studying hard at a desk with books before a test, only one boy, no text (make an effort)",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "משתדלים",
-"question": "מה עושים לפני שסומכים על ה׳?",
-"section": ""
-},
-{
 "id": "hq/sukkotor-04/b2",
 "en": "a sukkah seen from the inside with leafy branch roof above and plain wooden walls around, no people, no text",
 "topic": "🌿 סכות ושמחת תורה – חג האהבה",
@@ -3240,27 +520,11 @@
 "section": ""
 },
 {
-"id": "hq/sukkotor-09/a1/p0",
-"en": "boys and men wearing kippot walking in a circle around a raised reading platform in a synagogue with lulavim in hand, only men and boys, no text (the platform)",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "את הבימה",
-"question": "מה מקיפים בהקפות של סכות היום?",
-"section": ""
-},
-{
 "id": "hq/sukkotor-09/a1/p1",
 "en": "a few men walking in a line around a walled stone city on a hill, only men, no text (the city)",
 "topic": "🌿 סכות ושמחת תורה – חג האהבה",
 "caption": "את העיר הגדולה",
 "question": "מה מקיפים בהקפות של סכות היום?",
-"section": ""
-},
-{
-"id": "hq/sukkotor-10/b8",
-"en": "a boy wearing a kippah standing in front of friends and speaking with a happy smile, only boys, no text",
-"topic": "🌿 סכות ושמחת תורה – חג האהבה",
-"caption": "",
-"question": "לפני הרקוד כל אחד אומר בקול מה הוא לוקח לחרף. מה כדאי לבחר?",
 "section": ""
 },
 {
@@ -3312,35 +576,11 @@
 "section": ""
 },
 {
-"id": "hq/tefillin-07/a2/p2",
-"en": "a boy wearing a kippah looking at a wall clock with an hourglass beside him, only one boy, no text (in an hour)",
-"topic": "📿 אות של אהבה – תפלין, ציצית, מזוזה ובר מצוה",
-"caption": "בעוד שעה",
-"question": "אבא מבקש להוריד את הפח. מה עונים?",
-"section": ""
-},
-{
 "id": "hq/tefillin-07/b6",
 "en": "a simple stack of four small black cubes beside a single flat black square on a wooden table, no people, no text",
 "topic": "📿 אות של אהבה – תפלין, ציצית, מזוזה ובר מצוה",
 "caption": "",
 "question": "מה הרמז בכך שביד קלף אחד ובראש ארבעה?",
-"section": ""
-},
-{
-"id": "hq/tefillin-09/a3/p1",
-"en": "a small pile of folded paper notes on a table, no people, no text (bills)",
-"topic": "📿 אות של אהבה – תפלין, ציצית, מזוזה ובר מצוה",
-"caption": "שטרות",
-"question": "מה מצא הרב בנרתיק?",
-"section": ""
-},
-{
-"id": "hq/tehillim-04/a3/p0",
-"en": "a man in ancient robes writing on a parchment with a feather pen, no text (Only in writing)",
-"topic": "🎵 תהלים",
-"caption": "רק בכתב",
-"question": "איפה הצדיק אומר אמת?",
 "section": ""
 },
 {
@@ -3352,83 +592,11 @@
 "section": ""
 },
 {
-"id": "hq/tehillim-08/a6/p2",
-"en": "men digging in the ground for a treasure chest, no text (Those who search for treasures)",
-"topic": "🎵 תהלים",
-"caption": "המחפשים אוצרות",
-"question": "מי הם ׳דור דרשיו׳?",
-"section": ""
-},
-{
-"id": "hq/tehillim-10/a5/p0",
-"en": "an ancient olive tree with a very thick trunk full of rings, many seasons of leaves falling around it, no people, no text (Many many years)",
-"topic": "🎵 תהלים",
-"caption": "הרבה שנים רבות",
-"question": "כמה זמן הכעס של ה׳?",
-"section": ""
-},
-{
-"id": "hq/tehillim-11/a1/p0",
-"en": "a wooden city gate with crooked scribbled lines drawn on it, no people, no text (Pretended to be crazy)",
-"topic": "🎵 תהלים",
-"caption": "עשה עצמו משוגע",
-"question": "מה עשה דוד כשהיה בסכנה אצל מלך פלשתים?",
-"section": ""
-},
-{
-"id": "hq/tehillim-11/a6/p0",
-"en": "an open book with a quill pen and an ink jar, no people, no text (Write a big book)",
-"topic": "🎵 תהלים",
-"caption": "לכתוב ספר גדול",
-"question": "למה דוד מזמין אותנו?",
-"section": ""
-},
-{
-"id": "hq/tehillim-11/a7/p1",
-"en": "an open old book with a glowing golden light above it, no people, no text (Those who seek God)",
-"topic": "🎵 תהלים",
-"caption": "הדורשים את ה׳",
-"question": "מי לא יחסרו להם שום טוב?",
-"section": ""
-},
-{
-"id": "hq/tehillim-13/a8/p0",
-"en": "an open scroll lit by a candle on a wooden table in a courtyard, no people, no text (Teach others to return)",
-"topic": "🎵 תהלים",
-"caption": "ללמד אחרים לשוב",
-"question": "מה דוד מבטיח לעשות אחרי ששב?",
-"section": ""
-},
-{
-"id": "hq/tehillim-15/a8/p1",
-"en": "an open book with a gold bookmark closing its last page, no people, no text (Amen and Amen)",
-"topic": "🎵 תהלים",
-"caption": "אמן ואמן",
-"question": "במה נסגר המזמור בברכה?",
-"section": ""
-},
-{
 "id": "hq/tehillim-17/a4/p0",
 "en": "a grand palace with many towers, no people, no text (A grand house)",
 "topic": "🎵 תהלים",
 "caption": "מי שגר בבית גדול",
 "question": "מי מאשר לפי הפסוק?",
-"section": ""
-},
-{
-"id": "hq/tehillim-19/a1/p0",
-"en": "a table with a festive scroll and a noisemaker, no people, no text (Purim)",
-"topic": "🎵 תהלים",
-"caption": "יום פורים",
-"question": "לאיזה יום נאמר המזמור ׳טוב להדות לה׳׳?",
-"section": ""
-},
-{
-"id": "hq/tehillim-26/a6/p2",
-"en": "tiny scattered houses far apart on wide fields, no people, no text (Scattered villages)",
-"topic": "🎵 תהלים",
-"caption": "ככפרים מפזרים",
-"question": "כמו מה ירושלים הבנויה?",
 "section": ""
 },
 {
@@ -3448,67 +616,11 @@
 "section": ""
 },
 {
-"id": "hq/teshuva-02/a1/p1",
-"en": "an old man with a white beard in a simple robe hiding a stone tablet behind a big rock, only one man, no text (hid)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "הסתיר אותם",
-"question": "מה עשה משה ללוחות הראשונים?",
-"section": ""
-},
-{
-"id": "hq/teshuva-02/a1/p2",
-"en": "an old man with a white beard in a simple robe handing a stone tablet to a merchant at a market stall, only two men, no text (sold)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "מכר אותם",
-"question": "מה עשה משה ללוחות הראשונים?",
-"section": ""
-},
-{
-"id": "hq/teshuva-02/a9/p1",
-"en": "a boy wearing a kippah worried in front of a very hard test paper, only one boy, no text (hard test)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "מבחן קשהומלחיץ",
-"question": "מה אפשר לבקש בימי רצון?",
-"section": ""
-},
-{
-"id": "hq/teshuva-03/a1/p0",
-"en": "a boy wearing a kippah reading a long scroll in a festive room, only one boy, no text (megillah)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "מגילת אסתרהקדושה",
-"question": "מה אומרים בכל יום באלול?",
-"section": ""
-},
-{
-"id": "hq/teshuva-03/a1/p1",
-"en": "a boy wearing a kippah reading from a small book of Psalms beside a window, only one boy, no text (psalm)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "מזמור ה׳ אורי",
-"question": "מה אומרים בכל יום באלול?",
-"section": ""
-},
-{
 "id": "hq/teshuva-03/a7/p0",
 "en": "a king wearing a simple crown sitting peacefully inside a synagogue, only one man, no text (sit in the house)",
 "topic": "🎺 אלול ותשובה – התחלה חדשה",
 "caption": "לשבת בבית ה׳",
 "question": "מה דוד המלך בקש?",
-"section": ""
-},
-{
-"id": "hq/teshuva-03/a8/p2",
-"en": "a boy wearing a kippah relaxed at home on a sofa with a warm smile, only one boy, no text (at home)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "שהוא בבית",
-"question": "מה מרגיש מי שיושב בבית ה׳?",
-"section": ""
-},
-{
-"id": "hq/teshuva-03/b4",
-"en": "a boy wearing a kippah writing in a small notebook at his desk in the evening with a quiet smile, only one boy, no text",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "",
-"question": "היום היה יום קשה והלב עצוב. מה אפשר לעשות באלול?",
 "section": ""
 },
 {
@@ -3528,59 +640,11 @@
 "section": ""
 },
 {
-"id": "hq/teshuva-08/a9/p0",
-"en": "a shopping basket with a paper list on a table, no people, no text (a shopping list)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "רשימת קניות",
-"question": "מה כותבים לפני התפלה?",
-"section": ""
-},
-{
-"id": "hq/teshuva-08/a9/p1",
-"en": "a boy wearing a kippah writing a short list in a notebook with a happy smile, only one boy, no text (three kindnesses)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "שלושה חסדים",
-"question": "מה כותבים לפני התפלה?",
-"section": ""
-},
-{
-"id": "hq/teshuva-08/a9/p2",
-"en": "a boy wearing a kippah doing homework with a pencil at a desk, only one boy, no text (homework)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "שיעורי בית",
-"question": "מה כותבים לפני התפלה?",
-"section": ""
-},
-{
-"id": "hq/teshuva-08/b3",
-"en": "a man blowing a long steady shofar note with a calm face in a quiet synagogue hall, only one man, no text",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "",
-"question": "מה מכונים בתקיעה האחרונה?",
-"section": ""
-},
-{
-"id": "hq/teshuva-09/a2/p2",
-"en": "a boy wearing a kippah and white clothes standing quietly in front of a closed ark with a velvet curtain in a synagogue with a Star of David, only one boy, no text (before the Lord)",
-"topic": "🎺 אלול ותשובה – התחלה חדשה",
-"caption": "לפני ה׳",
-"question": "מרגישים שעומדים…",
-"section": ""
-},
-{
 "id": "hq/teshuva-09/b8",
 "en": "a table with a white tablecloth, a round challah, an apple, a pomegranate and grapes in a bright dining room, no people, no text",
 "topic": "🎺 אלול ותשובה – התחלה חדשה",
 "caption": "",
 "question": "למה היום שלפני הצום הוא יום של שמחה ותודה?",
-"section": ""
-},
-{
-"id": "hq/torah-10/b1",
-"en": "a boy wearing a kippah dancing joyfully while holding a small Torah scroll in a velvet cover, eyes gently lifted toward a bright window, a lit synagogue, only the one boy in this scene, no text",
-"topic": "🌱 מדות טובות – אהבת התורה",
-"caption": "",
-"question": "למה ההקפות נפתחות בבקשות ׳הושיעה נא׳?",
 "section": ""
 },
 {
@@ -3600,243 +664,11 @@
 "section": ""
 },
 {
-"id": "hq/vayikra-08/a5/p2",
-"en": "seven different priestly garments laid out in a row on a long table: tunic, belt, blue robe, golden apron, breastplate, turban and golden plate, no people, no text (seven garments)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "שבעה בגדים",
-"question": "כמה בגדים לבש אהרן הכהן?",
-"section": ""
-},
-{
-"id": "hq/vayikra-08/a7/p0",
-"en": "a colorful feathered hat on a hook, no people, no text (feather hats)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "כובעי נוצות",
-"question": "מה לבשו בני אהרן על הראש?",
-"section": ""
-},
-{
-"id": "hq/vayikra-12/b6",
-"en": "an open old book on a wooden table beside an oil lamp, with several small clay figures of animals arranged next to it, warm candlelight, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה אומר רש״י על ׳להבדיל בין הטמא ובין הטהר׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-13/b2",
-"en": "a wise elderly man with a white beard in medieval French clothes sitting at a wooden desk with a large open book and a quill, with a vineyard of grapes visible through the window, warm light, only a man, no readable text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה שואל רש״י על המלים ׳בדד ישב׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-16/a5/p0",
-"en": "an open prayer book resting on a wooden stand in a quiet room, soft light, no people, no letters, no text (praying)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "להתפלל",
-"question": "מה אסור לעשות ביום הכפורים?",
-"section": ""
-},
-{
-"id": "hq/vayikra-16/a5/p2",
-"en": "a Torah scroll rolled open on a reading table with a silver pointer beside it, no people, no letters, no text (reading the Torah)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "לקרוא בתורה",
-"question": "מה אסור לעשות ביום הכפורים?",
-"section": ""
-},
-{
-"id": "hq/vayikra-16/b6",
-"en": "an open ancient scroll on a wooden desk next to a clay lamp and a quill, a window with soft morning light, no letters, no text, no people",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "באיזה פרק ובאיזו פרשה מתארת עבודת הכהן הגדול והשעיר לעזאזל?",
-"section": ""
-},
-{
-"id": "hq/vayikra-19/a3/p2",
-"en": "a Torah scroll open on a wooden stand next to a thick old volume of the Talmud, warm candlelight, no people, no text (Torah and Talmud)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "ספר תורה וגמרא",
-"question": "על אילו ספרים כתב רש״י פרוש?",
-"section": ""
-},
-{
-"id": "hq/vayikra-19/b6",
-"en": "an open old book with a large panel of text in the center and smaller notes around it, drawn as abstract wavy lines only, on a wooden desk, no readable text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה ההבדל בין הפסוק לבין הפרוש של רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikra-19/b7",
-"en": "an old printing workshop with a wooden press and stacks of bound books, warm light, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה נכון על הפרוש של רש״י לתורה?",
-"section": ""
-},
-{
-"id": "hq/vayikra-20/a1/p0",
-"en": "an old open book page with one single word glowing in gold among rows of plain lines, drawn as abstract wavy lines, no readable text (one word glowing)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "מילה מהפסוק",
-"question": "מהו ׳דבור המתחיל׳ בפרוש רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikra-20/a1/p2",
-"en": "the bottom line of a parchment page highlighted with a soft yellow band, abstract wavy lines, no readable text (last line)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "שורה אחרונה",
-"question": "מהו ׳דבור המתחיל׳ בפרוש רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikra-20/a7/p0",
-"en": "rows of rounded handwriting-style curls on an old page, drawn as abstract flowing shapes, no readable text (type of letters)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "סוג אותיות",
-"question": "מהו ׳כתב רש״י׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-20/b4",
-"en": "an open book with a wide center column and a narrower side column drawn as abstract wavy lines in two different handwriting styles, no readable text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "למה מדפיסים את פרוש רש״י בכתב שונה מן הפסוק?",
-"section": ""
-},
-{
-"id": "hq/vayikra-21/a1/p1",
-"en": "a thoughtful man in a plain robe pointing at one word in a big open book with a questioning look, only one man, drawn text as abstract lines, no readable text (why was it said)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "למה נאמר אדם",
-"question": "מה שואל רש״י על המלה ׳אדם׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-21/a5/p0",
-"en": "a large heavy stone tablet stamped with a big golden seal on a pedestal, no people, no text (big obligation)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "חובה גדולה",
-"question": "למה הכהן מחליף בגדים לפני הוצאת הדשן?",
-"section": ""
-},
-{
-"id": "hq/vayikra-21/a7/p0",
-"en": "an Egyptian king with a striped headdress seated on a throne, only one man, no text (Pharaoh)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "פרעה",
-"question": "מי נכנס עם אהרן לאהל מועד, ובקשו רחמים יחד?",
-"section": ""
-},
-{
-"id": "hq/vayikra-21/b2",
-"en": "a thoughtful man in a plain robe studying a large open book by an oil lamp, only one man, no readable text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "ברש״י ׳אדם. למה נאמר? מה אדם הראשון לא הקריב מן הגזל...׳ – מה השאלה של רש״י?",
-"section": ""
-},
-{
 "id": "hq/vayikra-24/a7/p2",
 "en": "a boy in an ancient tunic telling a lie to a friend with a sly smile, only boys, no text (lying to a friend)",
 "topic": "🕯️ חמש ויקרא",
 "caption": "משקר לחבר בכוונה",
 "question": "מי נוהג לפי הפסוק?",
-"section": ""
-},
-{
-"id": "hq/vayikra-25/a5/p2",
-"en": "a bearded teacher standing before a small group of boys holding a scroll, only men and boys, ancient clothing, no women, no text (the teacher)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "המורה",
-"question": "מי יודע מה היה בלב הנותן עצה?",
-"section": ""
-},
-{
-"id": "hq/vayikra-25/a6/p2",
-"en": "a wise bearded man reading a thick scroll, only men and boys, ancient clothing, no women, no text (wise)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "חכם",
-"question": "מה קורא רש״י לשופט שמקלקל את הדין?",
-"section": ""
-},
-{
-"id": "hq/vayikra-27/a5/p0",
-"en": "an old sage with a white beard in ancient clothes sitting with a scroll in a study hall, only men and boys, ancient clothing, no women, no text (Rabbi Yehuda HaNasi)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "רבי יהודה הנשיא",
-"question": "מי אמר ׳זה כלל גדול בתורה׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-27/a5/p1",
-"en": "an old sage with a gray beard teaching a few students with an open scroll, only men and boys, ancient clothing, no women, no text (Rabbi Akiva)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "רבי עקיבא",
-"question": "מי אמר ׳זה כלל גדול בתורה׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-27/a5/p2",
-"en": "a sage with a short dark beard reading by an oil lamp, only men and boys, ancient clothing, no women, no text (Rabbi Eliezer)",
-"topic": "🕯️ חמש ויקרא",
-"caption": "רבי אליעזר",
-"question": "מי אמר ׳זה כלל גדול בתורה׳?",
-"section": ""
-},
-{
-"id": "hq/vayikra-27/b4",
-"en": "a large open scroll lying on a wooden stand beside an oil lamp in a quiet study hall, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מי אמר ׳זה כלל גדול בתורה׳, ועל איזה חלק של הפסוק?",
-"section": ""
-},
-{
-"id": "hq/vayikra-32/b7",
-"en": "two open parchment scrolls side by side on a stone table with soft golden light, no readable writing, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מהו ההבדל בלשון בין האסור בשבת לאסור בחג?",
-"section": ""
-},
-{
-"id": "hq/vayikra-35/b2",
-"en": "an open ancient scroll lying on a wooden table next to a menorah and a shofar, warm light, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה ההבדל בין חגי התורה לחנכה ופורים?",
-"section": ""
-},
-{
-"id": "hq/vayikra-36/b3",
-"en": "a heavy blue and purple curtain hanging in front of a golden ark inside a tent with a menorah beside it, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה פרוש ׳פרכת העדת׳, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikra-37/b1",
-"en": "a tent village in a desert at dusk with a path leading out from a large tent of judgment toward the camp, tribal banners around, no people, no text",
-"topic": "🕯️ חמש ויקרא",
-"caption": "",
-"question": "מה שואל רש״י על המלה ׳ויצא׳ בפסוק?",
-"section": ""
-},
-{
-"id": "hq/vayikras-02/a4/p0",
-"en": "H: two priests in white linen eating thin flat matzah in a courtyard beside the Tent of Meeting, no text (Matzah)",
-"topic": "📖 ויקרא",
-"caption": "מצות",
-"question": "איך אוכלים הכהנים את שאר המנחה?",
 "section": ""
 },
 {
@@ -3848,35 +680,11 @@
 "section": ""
 },
 {
-"id": "hq/vayikras-04/a5/p1",
-"en": "H: an Israelite man in simple desert robes and a head cloth sitting alone peacefully reading a scroll under a palm tree, no text (Wanted quiet)",
-"topic": "📖 ויקרא",
-"caption": "רצה להיות לבד בשקט",
-"question": "למה הוא יושב דוקא לבד, לפי רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikras-05/b5",
-"en": "a Jewish boy with a kippah learning from an open Chumash at a table, fully focused and happy, no text",
-"topic": "📖 ויקרא",
-"caption": "",
-"question": "מה התקון של מספרי לשון הרע, לפי הגמרא?",
-"section": ""
-},
-{
 "id": "hq/vayikras-05/b7",
 "en": "a Jewish boy with a kippah handing a borrowed ladder to a smiling elderly neighbor with a kippah at his door, no text",
 "topic": "📖 ויקרא",
 "caption": "",
 "question": "הגמרא: האות בא על ׳מי שמיחד ביתו לו׳. מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/vayikras-06/a5/p1",
-"en": "H: Aaron in plain white linen robes only, no gold, standing in front of a curtained tent entrance drawing two small tablets from a wooden box with both hands, two identical goats standing beside him, no text (By lot)",
-"topic": "📖 ויקרא",
-"caption": "בגורל",
-"question": "איך יודעים איזה שעיר לה׳?",
 "section": ""
 },
 {
@@ -3888,59 +696,11 @@
 "section": ""
 },
 {
-"id": "hq/vayikras-07/a8/p0",
-"en": "H: a bearded man of ancient Israel in a simple robe and a head cloth asking his neighbor to lend him a curved sickle for cutting wheat, no text (Sickle)",
-"topic": "📖 ויקרא",
-"caption": "מגל",
-"question": "מה בקש ראובן משמעון במשל של רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikras-07/a8/p1",
-"en": "H: a bearded man of ancient Israel in a simple robe and a head cloth asking his neighbor to lend him a donkey, no text (Donkey)",
-"topic": "📖 ויקרא",
-"caption": "חמור לנסיעה",
-"question": "מה בקש ראובן משמעון במשל של רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikras-07/a8/p2",
-"en": "H: a bearded man of ancient Israel in a simple robe and a head cloth asking his neighbor for a clay jar of oil, no text (Oil jar)",
-"topic": "📖 ויקרא",
-"caption": "כד שמן",
-"question": "מה בקש ראובן משמעון במשל של רש״י?",
-"section": ""
-},
-{
-"id": "hq/vayikras-07/b4",
-"en": "two Jewish boys with kippot talking face to face in a quiet classroom, one explaining with open hands, no text",
-"topic": "📖 ויקרא",
-"caption": "",
-"question": "מה מבאר הרמב״ן על ׳הוכח תוכיח׳?",
-"section": ""
-},
-{
-"id": "hq/vayikras-08/a1/p1",
-"en": "H: a modern synagogue with men in white prayer shawls and boys with kippot, a very small boy with a kippah walking up to the reading table, no text (Smallest boy)",
-"topic": "📖 ויקרא",
-"caption": "הילד הכי קטן",
-"question": "מי עולה ראשון לתורה?",
-"section": ""
-},
-{
 "id": "hq/vayikras-08/b4",
 "en": "H: ancient stone walls of a holy house in Jerusalem rising behind a harvested field where a poor man gathers grain, golden light, no text",
 "topic": "📖 ויקרא",
 "caption": "",
 "question": "פאה באמצע החגים: מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/vayikras-08/b6",
-"en": "an old leather-bound book open beside a lulav, etrog, myrtle and willow on a wooden table, soft light, no people, no text",
-"topic": "📖 ויקרא",
-"caption": "",
-"question": "איך מתרגם אנקלוס את ארבעת המינים?",
 "section": ""
 },
 {
@@ -3952,51 +712,11 @@
 "section": ""
 },
 {
-"id": "hq/vayikras-10/a11/p0",
-"en": "H: ten sheep passing one by one through a narrow gate, a shepherd marking the tenth sheep with a stick dipped in red paint, no text (One of ten)",
-"topic": "📖 ויקרא",
-"caption": "אחד מכל עשרה",
-"question": "כמה נותנים לה׳ במעשר?",
-"section": ""
-},
-{
-"id": "hq/vayikras-10/b2",
-"en": "a Jewish boy with a kippah reading from a book of laws and then carefully washing his hands from a two handled cup, no text",
-"topic": "📖 ויקרא",
-"caption": "",
-"question": "לשם מה עמלים בתורה, לפי רש״י?",
-"section": ""
-},
-{
 "id": "hq/vayikras-10/b8",
 "en": "H: a family of men and boys in desert robes going up to Jerusalem with baskets of grain, grapes and jars of oil, the city walls ahead, no text",
 "topic": "📖 ויקרא",
 "caption": "",
 "question": "מעשר ׳משלחנו של ה׳׳: מה אנחנו לומדים מזה?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-02/a6/p1",
-"en": "boys with kippot standing with their feet together in prayer in a synagogue, men and boys only, no text (In the Kedusha)",
-"topic": "📜 יחזקאל",
-"caption": "בקדשה",
-"question": "איפה אנחנו אומרים את ׳ברוך כבוד ה׳ ממקומו׳?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-03/a1/p2",
-"en": "a clay brick with a small city with walls and towers scratched into it, resting on the ground, no text (On a brick)",
-"topic": "📜 יחזקאל",
-"caption": "על לבנה",
-"question": "על מה יחזקאל ציר את ירושלים?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-03/a3/p0",
-"en": "four small pictures of the four seasons: spring blossoms, summer sun, autumn leaves, winter rain clouds, no people, no text (One year)",
-"topic": "📜 יחזקאל",
-"caption": "שנה אחת",
-"question": "מה מסמל כל יום שיחזקאל שוכב על צדו?",
 "section": ""
 },
 {
@@ -4048,51 +768,11 @@
 "section": ""
 },
 {
-"id": "hq/yechezkel-14/a8/p0",
-"en": "a family of men and boys in ancient robes sitting calmly under a vine beside a new stone house with a small vineyard, no text (Dwell in safety)",
-"topic": "📜 יחזקאל",
-"caption": "ישבו לבטח בארצם",
-"question": "מה ה׳ מבטיח לישראל בסוף הנבואה?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-14/a8/p1",
-"en": "builders in ancient robes building big ships at a harbor, no text (Build big ships)",
-"topic": "📜 יחזקאל",
-"caption": "יבנו ספינות גדולות",
-"question": "מה ה׳ מבטיח לישראל בסוף הנבואה?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-14/a8/p2",
-"en": "men in ancient robes sitting by a river in Babylon with no hope, no text (Exile forever)",
-"topic": "📜 יחזקאל",
-"caption": "יהיו בגולה לנצח",
-"question": "מה ה׳ מבטיח לישראל בסוף הנבואה?",
-"section": ""
-},
-{
 "id": "hq/yechezkel-16/a2/p0",
 "en": "a watchman in ancient robes blowing a ram's horn on a tower, the city below, no text (Blows the shofar)",
 "topic": "📜 יחזקאל",
 "caption": "תוקע בשופר",
 "question": "מה הצפה עושה כשהוא רואה סכנה?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-19/a8/p0",
-"en": "a map-like landscape divided among several ancient men in different robes pointing at it, no text (Inheritance of the nations)",
-"topic": "📜 יחזקאל",
-"caption": "תהיה מורשה לאמות",
-"question": "מה ה׳ מבטיח לארץ בסוף הנבואה?",
-"section": ""
-},
-{
-"id": "hq/yechezkel-21/a5/p1",
-"en": "four directions seen from a hilltop with soft winds blowing from east, west, north and south toward one valley, simple map-like landscape, no text (From four winds)",
-"topic": "📜 יחזקאל",
-"caption": "מארבע רוחות",
-"question": "מאיפה ה׳ מזמין את הרוח לבוא?",
 "section": ""
 },
 {
@@ -4104,83 +784,11 @@
 "section": ""
 },
 {
-"id": "hq/yechezkel-23/a5/p0",
-"en": "men in a synagogue holding palm branches and citrons while reading, no text (Hallel)",
-"topic": "📜 יחזקאל",
-"caption": "הלל",
-"question": "הפסוק ׳והתגדלתי והתקדשתי׳ מוכר מאיזו תפלה?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-07/a2/p1",
-"en": "a golden covered ark with two long carrying poles resting on a stone path, no people, no text (the ark)",
-"topic": "🏹 ספר יהושע",
-"caption": "ארון הברית",
-"question": "מה הלך באמצע המחנה, אחרי הכהנים?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-07/b2",
-"en": "an open ancient scroll lying on a flat rock beside a silver ram's horn shofar, soft light, no people, no text",
-"topic": "🏹 ספר יהושע",
-"caption": "",
-"question": "מנין לך שהעם היה צריך לשתק בימי ההקף? איזה משפט בפרק אומר זאת?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-09/a8/p1",
-"en": "large smooth white-plastered stones covered with neat rows of tiny carved lines like a scroll, no letters, no people, no text (the Torah of Moses)",
-"topic": "🏹 ספר יהושע",
-"caption": "תורת משה",
-"question": "מה כתבו על האבנים?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-10/b2",
-"en": "an open ancient scroll lying on a wooden table in warm light, no people, no text",
-"topic": "🏹 ספר יהושע",
-"caption": "",
-"question": "איזה צטוט מן הפרק מלמד שלא שאלו את ה׳ לפני הברית?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-18/b5",
-"en": "two hands holding each other tightly, with a soft glow of light behind them, no people, no text",
-"topic": "🏹 ספר יהושע",
-"caption": "",
-"question": "מה פרוש ׳בה׳ תדבקו׳, לפי ההקשר?",
-"section": ""
-},
-{
-"id": "hq/yehoshua-21/b3",
-"en": "an open scroll lying on a flat rock with a wooden staff beside it on a hill, no people, no text",
-"topic": "🏹 ספר יהושע",
-"caption": "",
-"question": "איזה משפט מוכיח שה׳ יהיה עם יהושע כמו שהיה עם משה?",
-"section": ""
-},
-{
-"id": "hq/yehoshuas-06/a7/p1",
-"en": "H: a procession circling a city wall seven times shown as seven rings of footprints, no text (Seven times)",
-"topic": "📜 יהושע",
-"caption": "שבע פעמים",
-"question": "כמה פעמים הקיפו ביום השביעי?",
-"section": ""
-},
-{
 "id": "hq/yehoshuas-07/a1/p1",
 "en": "H: an ancient man crouching inside a tent beside a hidden bundle, looking over his shoulder, no text (Achan)",
 "topic": "📜 יהושע",
 "caption": "עכן",
 "question": "מי לקח מן החרם?",
-"section": ""
-},
-{
-"id": "hq/yehoshuas-13/a1/p0",
-"en": "a fully marked map-like valley with a finished stone border wall all around, no people, no text (You conquered everything)",
-"topic": "📜 יהושע",
-"caption": "כבר כבשת את הכול",
-"question": "מה אמר ה׳ ליהושע הזקן?",
 "section": ""
 },
 {
@@ -4192,62 +800,6 @@
 "section": ""
 },
 {
-"id": "hq/yehoshuas-18/a5/p0",
-"en": "H: a pile of silver coins on a cloth, no people, no text (Money)",
-"topic": "📜 יהושע",
-"caption": "בכסף ובזהב",
-"question": "במי צריך לדבק?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-26/a1/p1",
-"en": "a bright crowded square of an ancient hilltop city full of men and boys in ancient robes, no text (Many children)",
-"topic": "📜 ישעיהו",
-"caption": "בנים רבים",
-"question": "מה יהיה בירושלים השוממה?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-27/a3/p0",
-"en": "a small wooden calendar block with one mark on a table, no text (A one-year covenant)",
-"topic": "📜 ישעיהו",
-"caption": "ברית לשנה אחת",
-"question": "מה כורת ה׳ עם העם?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-29/a3/p2",
-"en": "a man in ancient robes handing bread to a poor person, no text (A fast that helps others)",
-"topic": "📜 ישעיהו",
-"caption": "צום שעוזרים בו לזולת",
-"question": "איזה צום ה׳ לא רוצה?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-29/a5/p2",
-"en": "a scroll of songs and a small harp, no text (Songs and prayers)",
-"topic": "📜 ישעיהו",
-"caption": "שירים ותפילות",
-"question": "מה נותנים לרעב ולערם?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-31/a1/p2",
-"en": "dark sand dunes of a desert at night, no people, no text (The desert)",
-"topic": "📜 ישעיהו",
-"caption": "על המדבר",
-"question": "על מי זורח ה׳ כשהחשך מכסה את העולם?",
-"section": ""
-},
-{
-"id": "hq/yeshayahu-32/a4/p2",
-"en": "a balanced scale of justice on a stone table next to an open scroll, no people, no text (Justice)",
-"topic": "📜 ישעיהו",
-"caption": "משפט",
-"question": "מה אוהב ה׳, לפי הפסוק?",
-"section": ""
-},
-{
 "id": "hq/yeshayahu-34/a3/p1",
 "en": "a shining golden palace on a hill, no people, no text (A golden palace)",
 "topic": "📜 ישעיהו",
@@ -4256,80 +808,8 @@
 "section": ""
 },
 {
-"id": "hq/yeshayahu-34/a7/p2",
-"en": "a humble bearded man in simple robes with bowed head holding a scroll in trembling hands, soft morning light, men only, no text (The humble one)",
-"topic": "📜 ישעיהו",
-"caption": "אל העני והחרד",
-"question": "אל מי ה׳ מביט?",
-"section": ""
-},
-{
-"id": "og/s-0370a3f21499ef",
-"en": "Men and boys in kippot singing and swaying together in a sunny courtyard, open mouths, raised hands and joyful faces, an open book of Psalms on a stone table.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-044c338ce639b2",
-"en": "A father and his son in kippot sitting at a Shabbat table with candles and an open book, the father raising a finger in question and the son thinking, warm glowing light",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-0b4265ad9d7101",
-"en": "A basketball resting on a wooden synagogue bench beside an open prayer book and a black kippah, soft morning light from a tall window, quiet empty hall, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-168503950a400c",
-"en": "A man's hands slowly counting gold coins one by one onto a wooden table beside an open prayer book, a warm oil lamp glowing, close view, no face",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-1bddef16240e6b",
-"en": "A Seder table with an open haggadah and a cup of wine, a broken iron chain lying on the white tablecloth beside the matzah, warm candlelight, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-228bdd98de35dd",
-"en": "A man in a kippah studying an open sefer at a wooden table with a thoughtful willing smile, morning light from a window, a stack of books beside him, calm mood.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "og/s-22a105725882ff",
 "en": "A round challah and a silver cup of wine on a white tablecloth in a warm room, an open window showing the golden stone buildings of Jerusalem in soft afternoon light, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-24bf8f0a2749a4",
-"en": "An open Torah scroll on a wooden reading table in a quiet room, a sunbeam from a window across it, writing shown only as tiny illegible lines, a small vase of flowers beside it, no people.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-27870b3e80cbbd",
-"en": "A father in a kippah and his sons at a table after a meal holding small booklets, bread and a cup on the cloth, a framed painting of a golden sunrise over fields on the wall",
 "topic": "",
 "caption": "",
 "question": "",
@@ -4344,32 +824,8 @@
 "section": ""
 },
 {
-"id": "og/s-2cf74b0b31955c",
-"en": "An elderly rabbi with a white beard seen from behind, seated at a wooden table with an open book, a young man in a black hat and white shirt standing before him, soft window light in a small study",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-30149c1f1d401f",
-"en": "A quiet yeshiva study hall at dawn in the month of Elul, an open book on a wooden table and a shofar resting beside it, soft sunrise light through the window, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "og/s-30b95a63e63d7f",
 "en": "The stone walls of ancient Jerusalem at dusk seen from a hill, a distant encampment of tents and campfires on the plain, one man in an ancient robe seen from behind standing on the wall.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-34096f78837722",
-"en": "A man in a kippah at a kitchen table at dawn holding a glass of water and saying a blessing with closed eyes, a prayer book beside him, calm warm light",
 "topic": "",
 "caption": "",
 "question": "",
@@ -4384,144 +840,8 @@
 "section": ""
 },
 {
-"id": "og/s-458e4dee570a87",
-"en": "A golden calf statue half hidden behind desert rocks, a large clay jug of water spilled on the sand in front of it, dusty sunset, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-45983dc661d775",
-"en": "A synagogue on the Sabbath before Passover, an open Torah scroll on the reading table, men and boys in kippot and tallitot standing around it, soft morning light through the windows",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-4974c4bcae77b0",
-"en": "A single worn page of an old Hebrew book held in thin hands, barbed wire and a gray sky blurred behind, a faint ray of warm light falling on the page, no faces, writing shown only as tiny illegible lines",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-4a2b951658d5c3",
-"en": "An open Torah scroll on a wooden bimah beside a tall candle and a basket of first fruits, soft light, no people, the writing shown only as blurred lines.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-58f85390a78c7b",
-"en": "An open Torah scroll on a table with dawn light falling across it, a man in a kippah beside it with a hand on his heart and a thankful expression, writing shown only as tiny illegible lines",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "og/s-5961518bdb0cc6",
 "en": "A thin ray of golden light breaking through dark storm clouds over the walls of Jerusalem at dawn, the dark night sky fading on one side, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-67066dd3b26a66",
-"en": "A row of four lit candles of equal height on a wooden table beside an open book, the blue sea shining through the window behind them, warm quiet glow, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-685ea95c0ab63c",
-"en": "A shelf full of large worn books of Jewish law with one volume open on a table, a man in a kippah turning pages with a puzzled thoughtful face, warm lamp light",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-68a02a4793b484",
-"en": "A wooden table under an olive tree with baskets of figs, pomegranates, grapes and dates in warm Jerusalem light, an old open book resting beside them, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-68f528c69299aa",
-"en": "A bearded rabbi in a long dark coat seen from behind, bent over an open book at a wooden table in a quiet study hall, a single oil lamp, a few men waiting at a distance",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-6a5d087811589d",
-"en": "A deep stone well in a sunlit courtyard with a wooden bucket on a rope, a fruit tree heavy with ripe fruit beside it, an old open book resting on the well edge, warm morning light, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-6cb671805e240f",
-"en": "A bearded groom in a tallit approaches the bimah in a synagogue as men and boys smile and sing, an open Torah scroll waiting on the reading table, writing shown only as tiny illegible lines.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-70182cff470557",
-"en": "A boy in a kippah sits calmly at a wooden table with an open large book, sunlit window behind him; a toy and a cookie lie untouched at the edge of the table, focused peaceful face.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-71ddaaa7017b69",
-"en": "A father in a kippah and his young son walking home at dawn after the Seder night, a pink spring sky above them, the father's hand resting on the boy's shoulder",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-75e69dfd41b275",
-"en": "Eight small oil lamps in a row on a stone shelf, each glowing at the same height under an arched window, warm gold light, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-7987b784fa24b1",
-"en": "A young boy in a kippah sitting on the edge of his bed at dawn with an open prayer book on his lap, a gentle morning glow through the window, a quiet room",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-7aa9f97c7a9237",
-"en": "A calm man in a white shirt and kippah sits at the wheel of a small parked car on a quiet morning street, hands on the steering wheel, a prayer book on the passenger seat, soft sunrise, no text.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-7c710a8b0e32e6",
-"en": "A man in a kippah standing with an open prayer book in a quiet synagogue at morning, his finger resting beside one marked line, a thoughtful grateful smile, soft light",
 "topic": "",
 "caption": "",
 "question": "",
@@ -4536,104 +856,8 @@
 "section": ""
 },
 {
-"id": "og/s-8f184c3b81a2f8",
-"en": "A simple wooden door of an ancient stone house at night with a mark on the doorposts and lintel, a bright full moon over the quiet village, warm light glowing under the door, no people",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-91d7d1f50f2dbb",
-"en": "A king with a simple gold crown seen from behind, sitting at a desk writing a Torah scroll with a quill, a second scroll rolled beside him, warm palace light",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-9f5d3603f6d32a",
-"en": "A bearded man in a kippah kneeling beside a small stream in a public park in spring, an empty cloth bag beside him, picking up scattered handwritten pages from the grass",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "og/s-a025c2ac679a52",
 "en": "A thin crescent new moon rising over the stone rooftops of Jerusalem at dusk, soft silver glow on the walls, a few stars, two men with kippot seen far away on a rooftop looking up",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-a465e6e8946a63",
-"en": "Two men in dark coats and hats study together over a large open book at a wooden table in a quiet stone study hall, warm light falling from a high window onto the pages, no text.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-a917f8e88d727c",
-"en": "A man in a tallit standing in prayer facing the wall of a synagogue in early morning light, an open prayer book in his hands, seen from behind, quiet and focused",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-c05642df7173b3",
-"en": "A man in a kippah sitting at a desk with a wall calendar and a notebook with blank rows, deep in thought, daylight from a window, calm calculating mood, no text.",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-c245a5b5887b4a",
-"en": "An open Torah scroll on a reading table with a silver pointer resting on it, a man in a kippah leaning over it and searching with a finger, lamp light, writing only as tiny illegible lines",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-c48b62030ee33e",
-"en": "A rolled megillah scroll on a wooden lectern with a closed study book beside it, a man in a kippah walking in hurriedly from the doorway, warm lamplight",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-cc1e59fb4a1f21",
-"en": "A festive Rosh Hashanah table with a plate of apple slices and a bowl of honey, a round challah and a shofar beside them, a father and his sons in white shirts and kippot looking up together",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-d3557b678f9406",
-"en": "A worn old Book of Psalms lying open on a wooden table beside a lit candle in the early morning, soft golden light, no people, no legible writing",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-d6eb9efe7c3940",
-"en": "A groom in a white shirt and tallit standing at the open Torah scroll on the synagogue reading table, men and boys in kippot gathered around him smiling, golden light through the windows",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-d8817229102ee2",
-"en": "A bearded man in a black kippah sitting at a simple wooden table with bread, a cup of grape juice and an open book, eyes closed in quiet joy, sunlight streaming from a window",
 "topic": "",
 "caption": "",
 "question": "",
@@ -4688,297 +912,9 @@
 "section": ""
 },
 {
-"id": "og/s-fd6590507c2ac8",
-"en": "A man in a kippah sitting at a simple wooden table at night holding an unfolded letter with a relieved expression, a single candle burning, a heavy closed door behind him",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "og/s-fdb73b0fa8c1f4",
-"en": "A table prepared for Purim with a rolled scroll in a cloth case, a gift basket, a plate of coins and a festive meal, men in kippot laughing around it, sunlit room",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/bot2",
-"en": "A friendly cute round robot helper holding up a glowing open book, surrounded by floating colorful study sheets and books, a smiling boy with a kippah beside it",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/chidot",
-"en": "Boys with kippot gathered around a table, one holding a big question-mark card, a magnifying glass and old scrolls, playful mystery atmosphere, warm lamplight",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/chidushim",
-"en": "An open Chumash on a wooden stand by a sunny window, a cup of tea beside it, warm golden morning light",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/ketuvim",
-"en": "An open scroll on a table among symbols of Ketuvim: a harp of King David, a crown and scepter (Esther), wheat sheaves (Ruth), a lion's den (Daniel) in the background, rich colors",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/notebooklm-library",
-"en": "A cozy library desk with open notebooks, a laptop and glowing floating pages and books rising from it, warm lamplight, magical study atmosphere",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/osef-lamore",
-"en": "A teacher's desk piled with neatly organized colorful folders, books and worksheets, an apple and a mug, sunny classroom, a teacher with a kippah smiling",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/record",
-"en": "A rabbi's desk with a professional microphone, headphones, a laptop and an open sefer, warm studio light",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/shas-games",
-"en": "Two boys with kippot learning a big Talmud volume together (chavruta), game cards and dice on the table, playful energy, beit midrash background",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/shiur-ledaf",
-"en": "A rabbi teaching at a lectern (seen from behind), and from the sound waves a beautiful illustrated web page floats out on a screen, magical transformation",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/sifriyat-hachinuch",
-"en": "A warm school library with long shelves, boys with kippot reading at round tables, sunlight, a teacher handing a book to a child",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "ogmain/tamlul",
-"en": "A smartphone recording a shiur on a table in a beit midrash, from it neat glowing pages of text fly into an envelope, magical",
-"topic": "",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/1913",
-"en": "A plain wooden desk with a laptop, a neat pile of printed code pages and a simple folder on top, soft lamp light and a calm tidy workspace",
-"topic": "יצוא קוד HTML לקובץ",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2",
-"en": "A tidy wooden study desk with an open holy book, a steaming cup of tea and a stack of fresh papers, warm lamp light, a window showing the morning sun",
-"topic": "מאמרים תורנים חדשים",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/200",
-"en": "Yom Kippur in a bright synagogue, men in white kittels and boys in white shirts standing in deep prayer, soft white light streaming through high windows, a feeling of purity and calm.",
-"topic": "כוונת הצום ביום כיפור",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2008",
-"en": "two boys in kippot sitting across from each other at a wooden table in a sunny study hall, open books between them, learning together",
-"topic": "שיטת החברותא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2022",
-"en": "a thoughtful boy in a kippah sitting alone at a classroom desk while a kind bearded teacher in a kippah sits beside him listening, an open Chumash on the desk, warm light from the window",
-"topic": "מדוע השיטה התורנית חולקת על תרבות התיוג הפסיכולוגי",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2026",
-"en": "a solid iron bar standing upright on a wooden table in a sunlit classroom beside an open notebook, a boy in a kippah gazing at it with respect, strong steady light",
-"topic": "חוזק המילה שלנו",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2034",
-"en": "an open research book on a wooden desk beside a magnifying glass and a neat stack of wooden blocks forming a simple bar chart, a calm study room, no writing visible",
-"topic": "משמעת – מחקר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2036",
-"en": "a warm classroom where a glowing electric lamp is switched on, rows of boys in kippot sitting quietly at neat desks, bright calm morning light",
-"topic": "משמעת – מצב 0",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2038",
-"en": "a line of bare footprints in soft golden sand leading straight toward a rising sun, a Torah scroll lying on a smooth rock beside the path, calm desert morning",
-"topic": "3- חשיבות המשמעת ביהדות — חלק שלישי",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2039",
-"en": "a Torah scroll with a silver crown resting on a wooden lectern in a sunny beit midrash, a boy in a kippah reading quietly beside it, warm light through tall windows",
-"topic": "4 - חשיבות המשמעת ביהדות — חלק רביעי חשיבות המשמעת ביהדות — חלק רביעי",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2048",
-"en": "a dignified carved wooden chair at the head of a long study table in a beit midrash, an open holy book on the table, warm lamplight and tall bookshelves behind",
-"topic": "ספר - הסמכות היהודית החדשה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2051",
-"en": "a thick old dictionary lying open on a wooden desk, a pen resting across its pages, a cup of tea and warm lamp light in a quiet study",
-"topic": "משפטים מנטרלי התנגדות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2058",
-"en": "a bearded teacher in a kippah gently patting the shoulder of a boy in a kippah who smiles warmly, a bright classroom with sunlight through the window",
-"topic": "שבח תיאורי",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2060",
-"en": "a handful of colorful candies flying through the air over a joyful crowd of boys in kippot at a celebration, a Torah scroll on a table nearby",
-"topic": "שלושה עקרונות ברזל להטלת משמעת בכיתה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2065",
-"en": "Two chairs at a wooden table in a bright classroom, one with a kippah resting on its seat and one with a colorful open book beside it, a warm school atmosphere, no people",
-"topic": "מדריך עיצוב 4",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2068",
-"en": "A stack of handwritten-style calligraphy sheets with ornate ink flourishes on a wooden table, a quill pen and a small bottle of dark ink beside them, warm soft light, abstract ink patterns only",
-"topic": "קטלוג כתבים מלא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2072",
-"en": "a bearded scholar in a kippah studying an old open book beside a brass microscope on a wooden desk, warm lamp light in a quiet study room",
-"topic": "הפער הנעלם",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2073",
-"en": "A wide wooden bookshelf with many colorful game boxes and folders arranged in neat rows, warm lamp light, and a stack of open books at the end of the shelf",
-"topic": "קטלוג ראשי למדור זה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2084",
-"en": "an open Mishnah book on a wooden lectern with a candle beside it, a boy in a kippah reading with his finger on the page in a quiet study hall",
-"topic": "מידת משנה בדרך אחרת - מדריך מעשי ללימוד משנה שמתחבר לנשמה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2088",
-"en": "Two men in kippot sitting side by side at a wooden table in a study hall, an open Talmud volume between them, lit candles on the shelf behind them",
-"topic": "ספר השיעור — תורה שבעל פה וסמכות חז\"",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2094",
-"en": "Two bearded men with kippot standing face to face in a warm study hall, one raising a hand in blessing, a small candle and a Gemara on the table between them.",
-"topic": "כוחו של דיבור – ברכה לזולת מכל הלב",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2105",
-"en": "An elder with a white beard and a plain robe standing before a large desert tent, a wooden tablet and scroll on a stand, a gathering of elders, tribal tents in the distance.",
-"topic": "מעלת בנות צלפחד - חיבבו את הארץ",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/2119",
 "en": "A festive room with a decorated chair, a silver kiddush cup on a table, a window full of sunlight and a bouquet of flowers, a joyful warm atmosphere.",
 "topic": "ברית מילה – סרטון סיכום",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2155",
-"en": "A large open old book on a wooden lectern with a soft glowing heart shape rising above its pages, a warm sunlit study room, no text.",
-"topic": "כיצד חומש דברים הוא ספר אהבה בין ישראל לאביהם שבשמים הרב יהודה טרופר",
 "caption": "",
 "question": "",
 "section": ""
@@ -5008,14 +944,6 @@
 "section": ""
 },
 {
-"id": "kolcards/2186",
-"en": "An open old book lying on a wooden desk beside a lit oil lamp, a small stone wall and a dawn sky through the window, a calm mood of faith and perseverance, no people, no text.",
-"topic": "מוסרת של אמונה ומסירות נפש",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/2202",
 "en": "An old olive field beside a low stone wall, an ancient clay jar and a sealed wooden box resting on a rock ledge, golden late-afternoon light over green hills, no people, no text.",
 "topic": "קניין כפול בארץ ישראל: חיבור נצחי כדוגמת מערת המכפלה",
@@ -5024,265 +952,9 @@
 "section": ""
 },
 {
-"id": "kolcards/2236",
-"en": "A tall glass memorial candle with a warm flame on a simple table, beside a small open siddur, a quiet home at dusk with soft light, no people, no text.",
-"topic": "נר נשמה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2259",
-"en": "A stack of old study books and a wooden lectern beside an open window, morning light across the pages, a calm serious study room, no people, no text.",
-"topic": "מאמר חמור על השיר הנורא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/2261",
 "en": "A neat wooden desk with a stack of colorful study notebooks, a pencil and a bowl of fresh almonds, a bonfire glowing faintly through the window at dusk, no text.",
 "topic": "מפתח מאמרי לג בעומר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2447",
-"en": "A bearded man standing on a mountain slope with two heavy stone tablets lifted high above his head, his face full of sorrow, a small golden calf far below in the valley.",
-"topic": "למה שבר משה את הלוחות?",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/2476",
-"en": "An Egyptian palace hall with a golden throne and a crowned king seated alone, long shadows across the stone floor, a heavy quiet atmosphere with light from a high window.",
-"topic": "פרעה שבלב – דף לימוד",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/320",
-"en": "A warm desk lamp lighting an old open book with a bookmark and a steaming cup of tea, a quiet study room with a window showing a soft sunrise, thoughtful and peaceful.",
-"topic": "חומר על חשיבות ההודיה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/3724",
-"en": "A cheerful colorful game board on a wooden table with a spinning dreidel, puzzle pieces and tokens, a glowing hanukkiyah at one corner, bright festive playful atmosphere, no people",
-"topic": "משחק חנוכה מלא אור והידור!",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/3826",
-"en": "A boy in a kippah smiling warmly while studying a big open volume at a wooden table in a sunny study hall, bright windows and warm wooden shelves around him.",
-"topic": "הדרך אל אהבת השם דרך לימוד התורה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/3831",
-"en": "A quiet synagogue at dawn in the month of Elul, men in prayer shawls praying, a curved ram's horn shofar resting on a wooden table, soft morning light.",
-"topic": "ראה - ראה אלול הגיע",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/3847",
-"en": "A group of boys in kippot sitting around a wooden table in a sunlit study hall, an open ancient scroll on a lectern, a walking staff leaning against the wall, all listening to a teacher.",
-"topic": "ללמד עם לקח - ומל את לבבך",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/449",
-"en": "An old open book on a wooden table beside a lit hanukkiyah, warm candlelight glowing on the pages in a quiet study room, shelves of books in the soft background",
-"topic": "אור ההודיה: עיון מעמיק במהות נר חנוכה ואהבת ה'",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/45",
-"en": "A retro audio player with headphones resting on an open prayer book on a wooden table, soft warm lamp light, a quiet corner for listening to lessons and songs.",
-"topic": "נגן שיעורים ושירים",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/9",
-"en": "Colorful puzzle and building blocks on a rug beside an open Chumash, and two boys with kippot sitting together and laughing",
-"topic": "משחקי היכרות לתורה ולמשנה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/98",
-"en": "An old wooden study desk with an open folio of a Talmud page on one side and a glowing laptop on the other, a single candle burning between them, soft golden light, shelves of holy books behind, no writing.",
-"topic": "למה חשוב לבקר את הבינה המלאכותית",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0253ede7c79c",
-"en": "A desk lamp glowing on a study table at night, an open Gemara folio and a small clock showing a late hour, a dark blue window with stars outside, a warm cup of tea, no people, no writing anywhere.",
-"topic": "שקידה בלילה - מרן ובתו",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0355e376b140",
-"en": "a classroom of boys in kippot working together at tables, a bearded teacher smiling beside them, a row of colorful stars on the wall, warm light",
-"topic": "מדריך למורה: כיתה שלומדת",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x05940e313e90",
-"en": "A victory banner unfurling over a bright hilltop with a hanukkiyah placed in front, warm morning light, a cheerful feeling of celebration and triumph with clear blue sky",
-"topic": "מגילת הניצחון לימי החנוכה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x075aa17e8938",
-"en": "a balanced wooden scale with a classic open book on one side and a bright lamp on the other, on a study table in warm light",
-"topic": "עיון או חינוך: בחינה מקיפה של עדיפות דרכי התורה, השכל הישר וההבנה התרבותית-פסיכולוגית (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0777ce8c57ed",
-"en": "A stone study hall in ancient times with elderly sages and young boys gathered around a table of scrolls, a single oil lamp glowing warmly in the evening.",
-"topic": "סיפורים מתוך השיעורים – מסיפורי התורה וחז״ל, חלק ב",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x07843b1218bf",
-"en": "A golden chain of connected rings stretching across an old wooden table from one open book to another, each book lit by a candle, a row of old volumes behind",
-"topic": "שרשרת הזהב - המסרת שלנו מדור לדור (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0a2b53a55d6f",
-"en": "A quiet old synagogue with a lit silver lamp hanging from the ceiling and a small open prayer book on a wooden stand, warm soft light, no people",
-"topic": "סגולות ותפילות ליולדת - אוצר רוחני של ישועות ורחמים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0ac0df35539e",
-"en": "a bearded teacher in a kippah sitting on a wooden stool beside boys reading a book in a small study room, warm light through a window",
-"topic": "למה אנשים לא רוצים להיות מלמדים? הפער בין רבני מתיבתא למלמדי חיידר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0c6b80a284e9",
-"en": "A quiet synagogue at dusk on a fast day, men in kippot sitting near an open book, a single window glowing with the last light of the day, a calm and serious mood, no text.",
-"topic": "תענית אסתר - סודות עומק ורוחניות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0cee0fca9696",
-"en": "An old stone study hall with arched windows and wooden benches in a green Israeli hill town, morning light through the windows and an olive grove outside, no people, no writing anywhere in the scene.",
-"topic": "ישיבות תורניות וחצרות חסידיות שעלו לארץ ישראל במאה השנים האחרונות (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x0d9a7139f443",
-"en": "A boy with a kippah standing confidently by a classroom window while other boys gather behind him, warm afternoon light across the desks, a feeling of inner courage and independence, boys only",
-"topic": "שיעור חמישי - לחץ חברתי ואותנטיות בחינוך",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1347bb2e8ab0",
-"en": "Four wooden chairs in a row in a quiet study room, one with a small lamp on it, a book open on a table, warm light through the window",
-"topic": "חידת הרביעי בחרוזים - חידה תורנית מרתקת",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x147d825d865d",
-"en": "A boy with a kippah standing in prayer with eyes closed and a silver siddur open in his hands, soft warm light falling through a tall window.",
-"topic": "פתיחת שמונה עשרה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x148041e45034",
-"en": "A plate of ripe pomegranate and a golden cup of tea on a wooden table in a quiet study corner, a steaming pot of warm soup nearby, bright window light, a feeling of warmth and enjoyment",
-"topic": "נספח: סיפורים מרכזיים מהשיעור - חינוך להנאה רוחנית",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1562b82d03c8",
-"en": "A father and sons sitting in a warm home around a wooden table, one boy holding a siddur, a garden with green trees visible through the window, soft evening light.",
-"topic": "אשרי יושבי ביתך (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x16615c57eaa8",
-"en": "A classroom of boys with kippot seated at wooden desks with open Chumashim, a teacher's desk with a small bell, and bright windows with green trees outside",
-"topic": "חידון כיתתי: חזרה למבחן – דברים ואתחנן",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1688a4e84352",
-"en": "A tall white candle placed carefully in a silver candlestick on a linen-covered table, a small glass of water beside it, gentle golden light.",
-"topic": "כבוד האישה - הערכה שבלב",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1bf4cdfcf750",
-"en": "a bearded old teacher seated on a wooden chair in a quiet room, boys sitting at his feet reading, a warm lamp glowing on the table beside him",
-"topic": "מעלת המלמד בספר קריינא דאגרתא (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1d329d0cce93",
-"en": "A young man in a kippah studying at a candlelit wooden desk with several open old books, an oil lamp, and a small model of a stone altar on the shelf behind him.",
-"topic": "חידושים לפרשת ויקרא",
 "caption": "",
 "question": "",
 "section": ""
@@ -5304,153 +976,9 @@
 "section": ""
 },
 {
-"id": "kolcards/x1ea407935ddb",
-"en": "A warm family home interior with a wooden dining table, a lit candle and an open book on a shelf, soft evening light, no people",
-"topic": "בית הספר לאהבה – הבית היהודי כהכשרה לאהבת ה׳ (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x1ef740fd54d2",
-"en": "Two boys with kippot at a wooden table, one studying quietly alone with a big open book, the other sitting across from him explaining with open hands, sunny classroom, no text.",
-"topic": "לימוד עצמי מול לימוד לאחרים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x2085744fcf7f",
-"en": "A polished wooden chest holding a rolled Torah scroll on a stone table in a royal palace hall, a red carpet on the floor, a golden crown-shaped lamp and warm golden light.",
-"topic": "הודיה על התורה — בת יחידה של המלך – משחק לפרשת תרומה, כיתה ג׳",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x232ad06e1fd8",
-"en": "A clean white city bus pulling in at a sunny stop beside a passenger train curving through green Israeli hills under a bright blue sky, no people in focus, no signs, no text.",
-"topic": "🚌 כל קווי האוטובוס והרכבת בישראל – חיפוש קל",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x25f6918e06ee",
-"en": "several old leather-bound books standing on a wooden shelf in a warm library, a brass lamp casting golden light over them and one open book on a reading desk, no text",
-"topic": "שאל את המחברות – תשובה מכמה מאגרים בבת אחת",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x2a4a38737bf2",
-"en": "A roasted Passover lamb on a stone altar beside a white linen tent, a bundle of hyssop lying across a stone, and a rocky hill in soft golden evening light, no people",
-"topic": "שתי בריתות: הקשר העמוק בין ברית המילה לקורבן פסח",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x2e34d4b4f829",
-"en": "An open old Jewish law book on a wooden desk beside a stethoscope, a neat stack of papers and a small glass of water, soft morning light through a window, no people",
-"topic": "סיכום שיעור: האם מותר לעשות \"קומבינות\" כדי לקבל זכויות רפואיות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x2eabb83bf95e",
-"en": "An ornate old Hebrew book open on a stone table beside a bowl of ripe figs and pomegranates, golden light falling across the pages, a blooming vineyard visible through an archway, no people",
-"topic": "שיר השירים - מפירוש תנך ספריא (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x2f215ae26c96",
-"en": "A festive seder table fully set with a full cup of red wine and an open blank haggadah at every place, a seder plate in the center, warm lamplight, no people, no writing anywhere in the scene.",
-"topic": "לאהוב את ארץ ישראל - מדריך הומוריסטי ללימוד מפסח (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/x30681cc29105",
 "en": "A tall ancient stone citadel tower with a defensive wall on a Jerusalem hill at golden sunset, a clear sky, olive trees and stone paths, no dome, no cross, no people, no writing anywhere.",
 "topic": "מוזיאון מגדל דוד - סיפורה של ירושלים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x31c4d89a1611",
-"en": "A smiling young boy with a tallit over his shoulders in a bright synagogue, soft light from tall windows, an open prayer book on the wooden bench in front of him",
-"topic": "תפילין ובר מצווה - מפתחות (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x31efdcae4a90",
-"en": "A small wooden baby cradle with a white embroidered cover beside an open book of Jewish law on a sunlit table, a single candle glowing, no people",
-"topic": "עיון מעמיק במקורות: משמעות מנהגים סביב הולדת תינוק (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x32076a44f200",
-"en": "A young boy in a white shirt and kippah with a tallit draped on his shoulders, standing beside a tall window of a bright synagogue, warm golden light across an open prayer book",
-"topic": "בר מצווה - בגיל אהבה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x3387d0dc18da",
-"en": "A young boy in a kippah aiming a bow at a bright target in a sunny field, a friendly cartoon monster with big eyes peeking from behind the target, colorful ground and a blue sky.",
-"topic": "ירי במפלצות הידע – משחק בפרשת כי תבוא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x33e189d98374",
-"en": "A quiet path through green hills at sunrise, a stone bench with an open book, and a boy with a kippah sitting thoughtfully in golden light",
-"topic": "חידון כיתתי: פרשת התשובה – דף לימוד ושאלה לדקה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x347d44d2cb0e",
-"en": "A group of boys in kippot seated around a wooden table with a colorful game board, question cards spread out, a bowl of grapes and warm sunny afternoon light.",
-"topic": "חידונים נוספים לפרשת השבוע מתוך פניני הפרשה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x349bd4447b91",
-"en": "A bright synagogue hall with a silver cup of wine on a tall table, a white cloth and an embroidered pillow, soft candlelight, no people",
-"topic": "התעמקות בברית המילה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x360cf1274ae2",
-"en": "A long winding road lined with tall stone pillars, each pillar showing a different ancient era, from tents to stone study halls, warm sunset light across the hills.",
-"topic": "ציר הדורות – מאברהם אבינו ועד דורנו",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x36ea64870bfd",
-"en": "A simple wooden study desk with an open old book, a cup of tea and a sprig of olive, a ray of soft sunlight through a window, a calm scholarly room, no people, no writing anywhere in the scene.",
-"topic": "הקמת מדינה כמצווה: המקורות ההלכתיים במשנתו של הרב משה צבי נריה",
 "caption": "",
 "question": "",
 "section": ""
@@ -5464,57 +992,9 @@
 "section": ""
 },
 {
-"id": "kolcards/x3ae6dfa72e23",
-"en": "An open Torah scroll on a wooden reading stand in a quiet study hall, warm sunlight on the parchment, shelves of holy books behind it, no people",
-"topic": "תורה לשמה – שיעור א': הגדרות, יסודות ומקורות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x3c6d59d1a3c5",
-"en": "A joyful late-night seder table with a father, grandfather and sons with kippot singing together, open haggadot on the table and an extra cup set in the middle",
-"topic": "ליל הסדר - שיא ההודיה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/x3ca8d8a65481",
 "en": "A cozy home at evening with a table set for Shabbat, two candles, challah on a cloth and two glasses of grape juice, a warm sunset through the window, no people.",
 "topic": "פרשת כי תשא - קול חמישי: הכרת הטוב לזוג",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x3d8b881ec780",
-"en": "a classroom wall decorated with colorful pinned paper stars and boys' drawings, a bearded teacher in a kippah smiling at a row of desks below, no writing",
-"topic": "כללי הכיתה שלנו (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x3f9cb6f8e582",
-"en": "A boy in a kippah smiling warmly while studying a big open volume at a wooden table in a sunny study hall, soft light across the pages, holiness and joy of learning Torah",
-"topic": "קדושת היהודי ומעלת לימוד התורה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x416c54fda06a",
-"en": "An old prayer book open on a wooden lectern beside a lit candle and a small silver bowl, soft golden light, a tall stone wall behind, no people",
-"topic": "תפילות וסגולות ללידה בשלום - ויהי נועם יושב בסתר (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x4321ad4dbe7a",
-"en": "A warm wooden synagogue interior with a carved Torah ark and men and boys with kippot standing close together, soft golden light through tall windows",
-"topic": "הקשר המיוחד בין הקדוש ברוך הוא לעם ישראל (מצגת)",
 "caption": "",
 "question": "",
 "section": ""
@@ -5528,33 +1008,9 @@
 "section": ""
 },
 {
-"id": "kolcards/x45469d445c0b",
-"en": "An old wooden desk with an open map of the Land of Israel, a quill pen and a candle, through the window a stone village on green hills, a young man with a kippah standing thoughtfully",
-"topic": "מהמהפכה הצרפתית ועד המדינה היהודית: היבטים היסטוריים והלכתיים",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x504103738df6",
-"en": "Colorful flashcards fanned across a wooden table beside an open halacha book, a group of boys with kippot in a bright classroom with big windows",
-"topic": "חידוני הלכה בשלוש רמות – תפילה, ברכות, שבת, כשרות, בין אדם לחברו והחגים, לכיתות ג׳–ו׳",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/x565a8b7b7f17",
 "en": "Boys and men singing joyfully on a green hilltop at sunrise, hands raised in celebration, a clear blue sky and birds in flight.",
 "topic": "הללו יה – מזמור של שמחה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x58fa73dc23d1",
-"en": "an open storybook glowing with soft golden light on a wooden stool, a circle of boys in kippot listening intently, a bearded storyteller seated in the center",
-"topic": "קסם הכיתה",
 "caption": "",
 "question": "",
 "section": ""
@@ -5576,38 +1032,6 @@
 "section": ""
 },
 {
-"id": "kolcards/x68b4f20b3fa1",
-"en": "A bright sunlit study room with open holy books on a wooden table, a vase of flowers and a window showing green hills, no people",
-"topic": "פרויקט \"מצוות = אושר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x6dd23c749c3e",
-"en": "A scroll of glory unrolled across a golden table with a lit hanukkiyah beside it and a rising sun over the hills on the horizon, bright spring colors and a sense of renewal",
-"topic": "מגילת התקומה - חנוכה תשפ''ו",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x6f46271d849a",
-"en": "The royal palace of Shushan in ancient Persia with a golden throne room and a sealed royal scroll on a cushion, and an elderly bearded Mordechai riding a royal horse through the street",
-"topic": "חידושי מוסר השכל במגילת אסתר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x74720cc87d5c",
-"en": "An open old scroll on a stone table beside a glowing hanukkiyah, a bright sunny sky and calm desert hills seen through a window, a strong peaceful and triumphant mood",
-"topic": "מגילת הניסים – מלחמת ישראל ואירן (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/x78210d284ccf",
 "en": "The tall stone walls of an old Jerusalem city at dusk, a lit hanukkiyah glowing in a window of a house, a bright evening star above, a thoughtful and quiet atmosphere",
 "topic": "מה שקורה איתנו היום: גאולה, מלחמה ואמונה",
@@ -5624,185 +1048,9 @@
 "section": ""
 },
 {
-"id": "kolcards/x79ebca0efae7",
-"en": "A large wall clock with no numbers above a neat wooden desk with a planner, a cup of tea and a pen, a sunlit window with a tree outside, no people, no text.",
-"topic": "שיטת ניהול הזמן של ד-ר שירלי הרשקו",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x7b144e534921",
-"en": "An open prayer book resting on a carved wooden lectern beside a tall white candle, soft golden glow filling a quiet stone room, a single red rose on the table.",
-"topic": "ברכת האהבה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x7bfaeb721cea",
-"en": "a glowing tablet on a wooden study table beside an open holy book and a row of bookmarks, warm lamplight over the pages in a quiet study room, no faces, no text",
-"topic": "בוט שיעורי הרב יהודה טאוב – חיפוש בשיעורים הכתובים",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x7ccf46a21094",
-"en": "A wooden desk with an open study book and a pencil, a window showing autumn leaves and a crisp blue sky, warm lamp light, a calm study atmosphere, no people.",
-"topic": "הלכה בחשון תשפ״ז",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x836e71deec9d",
-"en": "A magnifying glass resting on an old open ledger beside a lit candle in a stone study room, a wooden desk with an old inkwell, warm golden light, a sense of careful investigation, no people, no writing.",
-"topic": "מר זוטרא החכם-הבלש - סיפור על חוכמת החקירה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/x9162dc9d4092",
-"en": "A Shavuot morning in a synagogue decorated with green plants and flowers, a tall open Torah scroll on a wooden bimah, sunlight through the windows, no text",
-"topic": "חג השבועות: מקורות ומשמעות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/x9f6f452c9fa9",
 "en": "A wise old man with a kippah sitting beside a young man under a big tree in a field, the old man gently offering a cup of water, the young man looking away thoughtfully in soft evening light.",
 "topic": "עם נבל ולא חכם – הכרת הטוב ותשובה מאהבה – משחק לפרשת האזינו, כיתה ג׳",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xa4cd5dc09dd7",
-"en": "An open Torah scroll resting on a wooden reading stand in a sunlit study hall, two silver candlesticks beside it, quiet and respectful, no people.",
-"topic": "מעמד האשה בעיני התורה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xa7474a591646",
-"en": "An open prayer book on a stand beside a hanukkiyah in a bright sunlit hall, golden light on the pages and a sense of joyful song and thanks",
-"topic": "שיר הודיה עם פירוש מלא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xa761b05c3ce5",
-"en": "Two boys in kippot sitting together at a wooden table with an open Gemara between them, a Chumash and a candle, warm lamp light in a cozy study room.",
-"topic": "ברכת התורה - ללמוד וללמד",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xacf8a2309ed1",
-"en": "A stack of printed pages on a wooden desk beside an open book and a pair of reading glasses, a cup of tea, soft window light over green hills",
-"topic": "קול צופיך – התגשמות נבואות הגאולה בימינו, חלק א (PDF)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xaf22d7e80952",
-"en": "an ornate empty ceremonial chair with a velvet cushion in a warm synagogue corner, a stack of open books on a reading stand and a row of lit candles beside it, no text",
-"topic": "מפתח – שיעורי ברית מילה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xb0d3ca3d6762",
-"en": "a quiet candlelit room at night with a silver kiddush cup, a pair of candlesticks and an open book on a white cloth, a small clock showing the late hour, soft golden light, no text",
-"topic": "ליל שימורים: המשמעות העמוקה של המנהג לפני ברית מילה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xb2b319682756",
-"en": "An old wooden prayer book open on a stone window ledge, morning light falling across its pages, a sheaf of wheat in a clay vase nearby, quiet and peaceful, no people, no writing anywhere in the scene.",
-"topic": "יודו לך רעיוני - ר' ישראל אבוחצירא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xb3406a42d962",
-"en": "A bright study hall with rows of wooden shtenders and open Gemara volumes, men and boys with kippot and white shirts studying side by side, sunlight through tall arched windows",
-"topic": "מדינת התורה - החזון והמציאות",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xc2e13dd4a4c8",
-"en": "a golden crown and a silver shield resting on a red velvet cushion beside an ancient scroll, soft candlelight in a stone palace hall, rich warm colors, no text",
-"topic": "יהודים בני מלכים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xc62eb1b6e2ca",
-"en": "a glowing tablet on a wooden table beside a partly unrolled Torah scroll and a small wooden weekly calendar, warm morning light from a window, no text",
-"topic": "בוט פרשת השבוע – חיפוש בכאלף מסמכים על הפרשה והמועדים",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xc8a9513188db",
-"en": "a bright window in an old stone wall with a bouquet of yellow flowers and sunlight streaming across a wooden table and a small open book, warm peaceful mood, no text",
-"topic": "סוד החיוך השנים שהפכו לקדש (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xcc2ae7c2672e",
-"en": "An open window in a quiet stone house with a view of green hills at sunrise, a small open prayer book and a cup of water on a wooden table, white curtains moving in the breeze.",
-"topic": "נשמת כל חי מבואר- מהרב הרבסט (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xcd601afcc136",
-"en": "a single open book with a ribbon bookmark on a wooden desk beside a steaming cup of tea and a small lamp, warm evening light, a quiet study room, no text",
-"topic": "נתקע בפרק ד פסוק ב (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xd068a3f527c8",
-"en": "An open volume of Jewish law on a wooden study table beside a lit oil lamp, a bookshelf of holy books behind, a boy with a kippah reading thoughtfully in warm light.",
-"topic": "הוראת הלכה בעומק",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xd2123a7f8dd8",
-"en": "A bearded teacher with a kippah seen from behind at a wooden lectern with a large open Gemara volume, young boys with kippot sitting around a long table, a study hall with tall bookshelves.",
-"topic": "שיעור \"כיצד מלמדים גמרא\" - תמליל מלא",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xd4fb872f7f33",
-"en": "a quiet candlelit room with a book open on a wooden stand, a small olive oil lamp and a window with soft morning light, calm peaceful atmosphere, no people, no text",
-"topic": "תפילת היולדת - עיון מעמיק (מצגת)",
 "caption": "",
 "question": "",
 "section": ""
@@ -5816,41 +1064,9 @@
 "section": ""
 },
 {
-"id": "kolcards/xd70b5e018808",
-"en": "A row of old leather-bound books on a wooden shelf in a warm study room, a single candle burning on the table, soft lamplight, no people.",
-"topic": "שלום בית בעיני גדולי ישראל",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xd834f22dbf51",
-"en": "An old wooden writing desk with a brass inkwell, a quill pen and a stack of handwritten pages beside a warm lamp, a closed wooden book, a quiet study room, no people, no writing anywhere.",
-"topic": "האיש שכתב ספר בסוד",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xd8f43e46dc5a",
-"en": "a boy in a white shirt and kippah with a tallit draped over his shoulders and tefillin on his arm, standing in a synagogue at sunrise beside an open Torah scroll on the bimah, no text",
-"topic": "שמחת הבר מצווה: המשמעות העמוקה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/xda6270ddf9df",
 "en": "A dignified man with a dark grey beard leading a long caravan of camels, donkeys and sheep out of a city across a dusty desert plain toward distant green hills, morning light.",
 "topic": "חידושים ושאלות בפרשת לך לך – אינפוגרפיקה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xdb26688b9538",
-"en": "a bright flame burning steadily in an ancient oil lamp on a stone pillar, a Torah scroll on a wooden table beside it in a quiet synagogue",
-"topic": "שיעור רביעי - משמעת: יסוד הקיום הרוחני",
 "caption": "",
 "question": "",
 "section": ""
@@ -5864,169 +1080,9 @@
 "section": ""
 },
 {
-"id": "kolcards/xe1c7052bb295",
-"en": "A quiet palace courtyard in ancient Persia with a royal scroll on a stone bench, an elderly bearded Jewish sage with a kippah reading it under a palm tree",
-"topic": "חידושי מוסר השכל במגילת אסתר – חלק שני",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe2127d8e04d0",
-"en": "a wooden crossroads in a sunny field with a compass rose carved into a flat stone and a single path glowing with gold, a rolled map beside it, calm morning sky, no text",
-"topic": "שלב א - מי באמת מחליט בחיים שלנו? (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe396f9d13918",
-"en": "A clay jug of milk and a honeycomb on a wooden table beside an old open book, and through the window green hills of the Land of Israel with fig and pomegranate trees",
-"topic": "ארץ זבת חלב ודבש (פירוש הרמב\"ן) (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe3d81feb5458",
-"en": "A wooden table with a blank map of the Land of Israel, a pencil and a pair of glasses, and a group of men with kippot sitting around it in a bright meeting room",
-"topic": "האם יש מצווה להקים מדינה יהודית? (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe48abd4bb8e7",
-"en": "a glowing open book releasing colorful bubbles of light that float up into a sunny garden, a wooden bench and a bowl of fresh fruit beside it, joyful mood, no text",
-"topic": "מילים שבוראות שמחה - אמנות השפה (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe8b12f35fc8b",
-"en": "The hills of Betar at dusk, a quiet stone field with simple old tombstones under an evening sky, two men with kippot standing reverently, no blood, no fighting",
-"topic": "ט\"ו באב - נתנו הרוגי ביתר לקבורה",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xe91a8ddf6166",
-"en": "An open Torah scroll on a wooden lectern beside a lit oil lamp and a stack of notebooks, a desert sunrise glowing through a tent flap, warm and peaceful, no people, no text.",
-"topic": "חידושים לפרשת השבוע – הרב יהודה טאוב",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xea08dc0bb63b",
-"en": "a silver goblet of wine and a row of lit candles on a white cloth in a quiet synagogue corner, a decorated Torah ark in the background, warm light, no people",
-"topic": "ברכות ברית המילה - משמעויות עמוקות (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xea37ec26c6a6",
-"en": "a glowing open Torah scroll on a wooden reading stand in a warm synagogue, a silver Torah pointer beside it and morning sunlight through tall windows, no text",
-"topic": "ברכת \"כשם שנכנס לברית, כן יכנס לתורה, לחופה ולמעשים טובים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xeddded25bee9",
-"en": "a glowing golden thread linking an ancient scroll and a pair of tefillin on a wooden table, warm lamplight, a soft gleam of a silver cup nearby, quiet and sacred mood, no text",
-"topic": "הקשר שלנו עם הבורא יתברך דרך הבריתות (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xede45d36e078",
-"en": "A wooden study table with an open Tanach and a closed psychology book side by side, a warm lamp between them, a bearded man with a kippah seen from behind looking at both.",
-"topic": "המבט התורני מול הפסיכולוגיה המודרנית בחינוך",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
 "id": "kolcards/xee6eee8939c5",
 "en": "A child's small wooden ladder leaning against a wall with a painted star on its top step, a bright window above, warm evening light, an image of climbing with encouragement",
 "topic": "שיעור בנושא דימוי עצמי והשפעתו על החינוך",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xef0163b89ed8",
-"en": "An elderly man with a long white beard seated at a wooden desk in a desert tent, writing on a parchment scroll with a quill, a line of men carrying a wooden chest behind him, warm sunset light.",
-"topic": "שמונה פנינים בפרשת וילך",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf313b5dc3da4",
-"en": "A Jewish boy in a white shirt and kippah lifting a silver kiddush cup of wine on a festive table, two candles glowing beside him, a bright window showing green trees.",
-"topic": "קדוש השם על ידי הודיה – משחק לפרשת אמור, כיתה ג׳",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf53532a0a6c8",
-"en": "A quiet desert dawn with soft golden clouds over low hills, a small hanukkiyah and an open book of blessing on a stone table in the foreground, calm and reflective mood",
-"topic": "ברכת הודיה על הפצצת הכור האטומי (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf59596090855",
-"en": "a bright sunrise over a green hill with a golden sun rising above the horizon, a wooden cup of coffee on a sunny windowsill and a single open book, fresh morning mood, no text",
-"topic": "ספר החיוך – פרק 7: בוקר טוב, לפתוח את היום באור (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf6565fff8c36",
-"en": "a bowl of ripe red apples and a warm mug of tea on a wooden table beside a window, soft afternoon light, a calm satisfied and cozy atmosphere, no text",
-"topic": "פעלות לטפוח תחושת ספוק - ב (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf6ce0ab26ecc",
-"en": "A group of boys in white shirts and kippot singing from open books in a sunlit synagogue, hands raised with joy, bright rose-colored light through tall windows.",
-"topic": "פרקי הלל (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf792c338a210",
-"en": "A young boy in a white shirt and kippah standing straight with feet together and hands at his sides, a small open siddur on a wooden stand, warm lamp light in a quiet room.",
-"topic": "תפלת שמונה עשרה לילדים (מצגת)",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xf85d0fd3a085",
-"en": "A joyful synagogue on Purim morning with a Star of David, men and boys with kippot listening to a reader holding a parchment scroll, warm candlelight",
-"topic": "נס פורים - הקדמת רפואה למכה: גילוי חסדי ה' בתוך ההסתר",
-"caption": "",
-"question": "",
-"section": ""
-},
-{
-"id": "kolcards/xff65f6c1f4bf",
-"en": "a wooden rattle and a soft blanket beside a sunny window with a small potted plant, colorful blocks on the rug, gentle warm morning light, no people, no text",
-"topic": "השפעת השנה הראשונה כיצד מוח, רגש, קשר ולחץ מעצבים את האדם מהלידה והלאה (מצגת)",
 "caption": "",
 "question": "",
 "section": ""

@@ -15,9 +15,11 @@ VJ, VP = os.path.join(D, "visionjobs"), os.path.join(D, "visionparts")
 NIK = re.compile(r"[֑-ׇ]")
 BAD = re.compile(r"(?:^|\s)(?:אישה|אשה|נשים|ילדה|ילדות|בחורה|אמא|סבתא|בת)(?=\s|$)")
 FLAGS = {"women", "text", "church", "statue", "dome", "other"}
+OUT = {"church", "dome"}   # 7.12.2026 (המשתמש): רק צלב וכיפת הסלע/מסגד בחוץ. text/statue/other/women – מתייגים ומסמנים ב-has
 EMO = re.compile(r"[^\w\s׳״'\"\-–›,.()]+", re.U)
 DESC_LIST = os.path.join(VJ, "batch-2026-12-07.txt")   # גיליונות שחייבים he_desc (תיאור מפורט לבוט, בקשת המשתמש 7.12)
 NEED_DESC = set(open(DESC_LIST, encoding="utf-8").read().split()) if os.path.exists(DESC_LIST) else set()
+NEED_HAS = set()   # גיליונות חדשים (אחרי 7.12) נבדקים עם הכלל החדש: סימון text/statue/other/women חייב גם תיוג
 
 
 def jl(p, default=None):
@@ -102,10 +104,10 @@ def check(k):
         fl = t.get("flags")
         if not isinstance(fl, list) or set(fl) - FLAGS:
             err.append("flags: %s %s" % (i, fl)); continue
-        if fl:
-            if not t.get("note"):
-                err.append("מסומן בלי note: " + i)
-            continue
+        if fl and not t.get("note"):
+            err.append("מסומן בלי note: " + i)
+        if set(fl) & OUT or (fl and not (t.get("he_title") and t.get("he_tags")) and k not in NEED_HAS):
+            continue   # בחוץ, או סימון ישן בלי תיוג
         ti, tg = t.get("he_title", ""), t.get("he_tags", [])
         if not ti or NIK.search(ti) or len(ti.split()) > 14:
             err.append("כותרת: %s | %s" % (i, ti))
@@ -114,7 +116,7 @@ def check(k):
         de = t.get("he_desc", "")
         if k in NEED_DESC and (not isinstance(de, str) or NIK.search(de) or not (20 <= len(de.split()) <= 90)):
             err.append("he_desc (תיאור מפורט, 20-90 מילים, בלי ניקוד): %s | %s" % (i, str(de)[:60]))
-        if BAD.search(ti + " " + " ".join(tg if isinstance(tg, list) else []) + " " + (de if isinstance(de, str) else "")):
+        if "women" not in fl and BAD.search(ti + " " + " ".join(tg if isinstance(tg, list) else []) + " " + (de if isinstance(de, str) else "")):
             err.append("אישה/ילדה בתיוג (אם באמת יש – לסמן flags women): %s | %s" % (i, ti))
     if set(part) - set(job):
         err.append("מזהים מיותרים: %d" % len(set(part) - set(job)))
@@ -144,7 +146,7 @@ def merge():
         for i, t in jl(f).items():
             if rev.get(i, {}).get("by") == "user":
                 continue
-            if t["flags"]:
+            if t["flags"] and (set(t["flags"]) & OUT or not (t.get("he_title") and t.get("he_tags"))):
                 rev[i] = {"status": "bad", "flags": t["flags"], "note": t.get("note", ""), "by": "agent-vision"}
                 flagged[i] = {"flags": t["flags"], "note": t.get("note", ""), "sheet": k}
                 tags.pop(i, None)
@@ -152,7 +154,12 @@ def merge():
                 tags[i] = {"he_title": t["he_title"], "he_tags": t["he_tags"]}
                 if t.get("he_desc"):
                     tags[i]["he_desc"] = t["he_desc"]
-                rev[i] = {"status": "ok", "flags": [], "note": "", "by": "agent-vision"}
+                has = sorted(set(t.get("flags") or []) - {"women"})
+                if has:
+                    tags[i]["has"] = has
+                if "women" in (t.get("flags") or []):
+                    tags[i]["women"] = True
+                rev[i] = {"status": "ok", "flags": t.get("flags") or [], "note": t.get("note", ""), "by": "agent-vision"}
                 flagged.pop(i, None)
                 ok += 1
     json.dump(tags, open(tp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
