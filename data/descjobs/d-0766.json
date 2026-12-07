@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/hodaya-20/a9/p1",
+"title": "ילד עם כיפה מושיט מתנה עטופה לחבר מחייך בחצר",
+"tags": [
+"ילד",
+"כיפה",
+"מתנה עטופה",
+"חבר",
+"צחוק",
+"חצר שמשית",
+"עזרה",
+"שמחה"
+],
+"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
+"en": "a boy wearing a kippah handing a wrapped gift to a smiling friend wearing a kippah, both laughing in a sunny yard, no text (help others be happy)"
+},
+{
+"n": 2,
+"id": "hq/hodaya-20/a9/p2",
+"title": "ילד עם כיפה עומד לבד רחוק ממסיבה שמחה",
+"tags": [
+"ילד",
+"כיפה",
+"לבד",
+"מסיבה",
+"ריקוד",
+"ילדים",
+"כיפות",
+"בדידות"
+],
+"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
+"en": "a boy wearing a kippah standing alone far away from a lively party of dancing boys wearing kippot, no text (stay away from celebrations)"
+},
+{
+"n": 3,
+"id": "hq/irkodesh-01/a1/p0",
+"title": "איש זקן בבגדים קדומים עומד על גבעה סלעית בזריחה",
+"tags": [
+"איש זקן",
+"גבעה",
+"סלע",
+"זריחה",
+"בגדים קדומים",
+"אברהם",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a bearded man in simple ancient robes standing on a rocky hilltop at sunrise, calm face, only the one man in this panel, no text (Abraham)"
+},
+{
+"n": 4,
+"id": "hq/irkodesh-01/a1/p1",
+"title": "איש במדבר לבוש בגדים פשוטים ואוחז מקל עץ",
+"tags": [
+"איש",
+"מדבר",
+"מקל עץ",
+"בגדים פשוטים",
+"משה",
+"ירושלים",
+"עיר הקדש",
+"מנהיג"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a bearded man in desert robes holding a wooden staff, calm face, only the one man in this panel, no text (Moses)"
+},
+{
+"n": 5,
+"id": "hq/irkodesh-01/a1/p2",
+"title": "מטייל בבגדים פשוטים עם מקל הליכה בדרך אבקית",
+"tags": [
+"מטייל",
+"מקל הליכה",
+"דרך אבקית",
+"בגדים פשוטים",
+"יעקב",
+"ירושלים",
+"עיר הקדש",
+"אבות"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a bearded traveler in simple robes holding a walking stick on a dusty road, only the one man in this panel, no text (Jacob)"
+},
+{
+"n": 6,
+"id": "hq/irkodesh-01/a2/p0",
+"title": "איש צעיר עם זקן בבגדים פשוטים יושב בשקט בשדה בשקיעה",
+"tags": [
+"איש צעיר",
+"שדה",
+"שקיעה",
+"בגדים פשוטים",
+"יצחק",
+"ירושלים",
+"עיר הקדש",
+"יושב"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a young bearded man in simple robes sitting calmly in a field at sunset, only the one man in this panel, no text (Isaac)"
+},
+{
+"n": 7,
+"id": "hq/irkodesh-01/a2/p1",
+"title": "איש זקן ומלך בגלימה ארוכה עומד לפני שער אבן",
+"tags": [
+"איש זקן",
+"מלך",
+"גלימה ארוכה",
+"שער אבן",
+"עיר",
+"שם",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a wise elderly bearded king in a long robe standing in front of a small stone city gate, gentle face, only the one man in this panel, no text (Shem)"
+},
+{
+"n": 8,
+"id": "hq/irkodesh-01/a2/p2",
+"title": "איש במדבר בבגדים פשוטים אוחז מקל עץ",
+"tags": [
+"איש",
+"מדבר",
+"מקל עץ",
+"בגדים פשוטים",
+"משה",
+"ירושלים",
+"עיר הקדש",
+"שם"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a bearded man in desert robes holding a wooden staff, calm face, only the one man in this panel, no text (Moses)"
+},
+{
+"n": 9,
+"id": "hq/irkodesh-01/a3/p0",
+"title": "עמוד אבן בודד על גבעה עם עצי זית",
+"tags": [
+"עמוד אבן",
+"גבעה",
+"עצי זית",
+"בית אל",
+"בלי אנשים",
+"מקום",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a single large stone pillar standing on a hill with olive trees, no people, no text (Bethel)"
+},
+{
+"n": 10,
+"id": "hq/irkodesh-01/a3/p1",
+"title": "שדה קבורה עתיק עם מערות ואלון עתיק",
+"tags": [
+"שדה קבורה",
+"מערות",
+"אלון",
+"חברון",
+"בלי אנשים",
+"מקום",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "an old stone-and-cave burial field with an ancient oak tree, no people, no text (Hebron)"
+},
+{
+"n": 11,
+"id": "hq/irkodesh-01/a3/p2",
+"title": "עיר עתיקה של מבני אבן בצבע שמנת וחומות על גבעה ירוקה",
+"tags": [
+"עיר עתיקה",
+"אבן",
+"חומות",
+"גבעה ירוקה",
+"בלי אנשים",
+"שמש",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "an ancient city of cream-colored stone houses and city walls on a green hill, sunny day, no domes, no crosses, no towers, no people, no text (Jerusalem)"
+},
+{
+"n": 12,
+"id": "hq/irkodesh-01/a4/p0",
+"title": "הר סלעי גבוה עם פסגה שטוחה תחת שמיים כחולים",
+"tags": [
+"הר",
+"סלע",
+"פסגה",
+"שמיים כחולים",
+"בלי אנשים",
+"מקום",
+"ירושלים",
+"עיר הקדש"
+],
+"topic": "🗺️ ירושלים – עיר הקדש",
+"en": "a tall rocky mountain with a flat peak under a blue sky, no people, no text (mountain)"
+}
+]

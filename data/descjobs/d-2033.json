@@ -1,0 +1,201 @@
+[
+{
+"n": 1,
+"id": "hq/vayikra-28/a2/p1",
+"title": "שדה חיטה זהובה בשורות מסודרות",
+"tags": [
+"שדה",
+"חיטה",
+"שורות",
+"זהוב",
+"בלי אנשים",
+"שיבולים",
+"קמה",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a field planted only with neat rows of golden wheat, no people, no text (one kind)"
+},
+{
+"n": 2,
+"id": "hq/vayikra-28/a2/p2",
+"title": "שדה שיש בו חיטה וגפנים ירוקות באותן שורות",
+"tags": [
+"שדה",
+"חיטה",
+"גפנים",
+"ענבים",
+"שורות",
+"בלי אנשים",
+"ירוק",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a single field planted with wheat and green grape vines mixed together in the same rows, no people, no text (two kinds together)"
+},
+{
+"n": 3,
+"id": "hq/vayikra-28/a3/p0",
+"title": "עץ אורן ירוק וגבוה עומד על גבעה",
+"tags": [
+"עץ",
+"אורן",
+"גבעה",
+"שדה",
+"שיחים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a tall dark green pine tree without fruit on a hill, no people, no text (tall pine)"
+},
+{
+"n": 4,
+"id": "hq/vayikra-28/a3/p1",
+"title": "עץ פירות עם תפוחים ורימונים על ענפיו",
+"tags": [
+"עץ",
+"תפוחים",
+"רימונים",
+"פירות",
+"עלים",
+"דשא",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a young fruit tree with ripe apples and pomegranates hanging on its branches, no people, no text (fruit tree)"
+},
+{
+"n": 5,
+"id": "hq/vayikra-28/a3/p2",
+"title": "עץ יבש בלי עלים בשדה סדוק",
+"tags": [
+"עץ",
+"עץ יבש",
+"שדה",
+"שמיים",
+"ענפים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a bare dead dry tree with no leaves in a dry field, no people, no text (dry bare tree)"
+},
+{
+"n": 6,
+"id": "hq/vayikra-28/a4/p0",
+"title": "מדבר חולי ריק עם סלעים מתחת לשמיים בהירים",
+"tags": [
+"מדבר",
+"חול",
+"סלעים",
+"שמיים",
+"הר חולי",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "an empty sandy desert with a few rocks under a bright sky, no people, no text (middle of the desert)"
+},
+{
+"n": 7,
+"id": "hq/vayikra-28/a4/p1",
+"title": "חוף ים שקט עם גלים עדינים וחול",
+"tags": [
+"ים",
+"חוף",
+"גלים",
+"חול",
+"מים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a quiet sandy sea shore with gentle waves and blue water, no people, no text (sea shore)"
+},
+{
+"n": 8,
+"id": "hq/vayikra-28/a4/p2",
+"title": "עיר חומה עתיקה מוזהבת עם שער פתוח על גבעה",
+"tags": [
+"עיר",
+"חומה",
+"שער",
+"מגדלים",
+"גבעה",
+"ירושלים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "the ancient golden stone city of Jerusalem with a high wall and an open gate on a hill, no people, no text (Jerusalem)"
+},
+{
+"n": 9,
+"id": "hq/vayikra-28/a5/p0",
+"title": "ילד בבגדים לבנים אוכל תאנה תחת עץ פירות",
+"tags": [
+"ילד",
+"תאנה",
+"עץ",
+"פירות",
+"אוכל",
+"שדה",
+"שמח",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a smiling boy in simple robes eating a ripe fig under a leafy fruit tree full of fruit, only one boy, no text (eating the fruit)"
+},
+{
+"n": 10,
+"id": "hq/vayikra-28/a5/p1",
+"title": "איש במעיל אדום מושך עץ בחבל מתוך האדמה",
+"tags": [
+"איש",
+"עץ",
+"חבל",
+"משיכה",
+"עוקר",
+"שדה",
+"שמש",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a man pulling a whole tree out of the ground with ropes in a field, only one man, no text (uprooting the tree)"
+},
+{
+"n": 11,
+"id": "hq/vayikra-28/a5/p2",
+"title": "שני אנשים מחליפים שק עם אדמה בשדה",
+"tags": [
+"אנשים",
+"שק",
+"אדמה",
+"שדה",
+"מכירה",
+"שמש",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a man handing a sack of soil to another man in a field, only men, no text (selling the land)"
+},
+{
+"n": 12,
+"id": "hq/vayikra-28/a6/p0",
+"title": "איש מארז תרמיל ושקים ליד חמור במדבר",
+"tags": [
+"איש",
+"חמור",
+"תרמיל",
+"שקים",
+"הליכה",
+"מדבר",
+"הרים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a man in simple robes packing a big travel backpack and a sack beside a donkey, only one man, no text (packing a bag)"
+}
+]

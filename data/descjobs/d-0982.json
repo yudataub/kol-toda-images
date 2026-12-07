@@ -1,0 +1,205 @@
+[
+{
+"n": 1,
+"id": "hq/melachim1-17/a6/p0",
+"title": "איש מזוקן עם חלב בקנקן חרס וקערה",
+"tags": [
+"איש",
+"מזוקן",
+"קנקן",
+"חלב",
+"קערה",
+"חרס",
+"מלכים א",
+"אוכל"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jug of milk and a bowl, no people, no text (Milk)"
+},
+{
+"n": 2,
+"id": "hq/melachim1-17/a6/p1",
+"title": "ילד ואיש עומדים ליד כוס חרס וקנקן זכוכית עם מים",
+"tags": [
+"ילד",
+"איש",
+"מים",
+"כוס",
+"קנקן",
+"חרס",
+"מלכים א",
+"זכוכית"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a simple clay cup of water beside a water jar, no people, no text (A little water)"
+},
+{
+"n": 3,
+"id": "hq/melachim1-17/a6/p2",
+"title": "איש לבוש כחול ליד קנקן יין אדום וכוס חרס",
+"tags": [
+"יין",
+"קנקן",
+"כוס",
+"חרס",
+"איש",
+"מלכים א",
+"אוכל",
+"אדום"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jug of red wine and a cup, no people, no text (Wine)"
+},
+{
+"n": 4,
+"id": "hq/melachim1-17/a7/p0",
+"title": "ילד ליד כד חרס מלא עדשים חומות",
+"tags": [
+"עדשים",
+"כד",
+"חרס",
+"ילד",
+"אוכל",
+"זרעים",
+"מלכים א"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jar full of brown lentils, no people, no text (Lentils)"
+},
+{
+"n": 5,
+"id": "hq/melachim1-17/a7/p1",
+"title": "דבש זהוב בכד חרס עם כף עץ ליד איש",
+"tags": [
+"דבש",
+"כד",
+"חרס",
+"כף עץ",
+"איש",
+"אוכל",
+"מלכים א",
+"זהב"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jar of golden honey with a wooden spoon, no people, no text (Honey)"
+},
+{
+"n": 6,
+"id": "hq/melachim1-17/a7/p2",
+"title": "כד חרס עם קמח לבן ליד איש",
+"tags": [
+"קמח",
+"כד",
+"חרס",
+"איש",
+"מזוקן",
+"אוכל",
+"מלכים א",
+"לחם"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jar with a little white flour, no people, no text (Flour)"
+},
+{
+"n": 7,
+"id": "hq/melachim1-17/a8/p0",
+"title": "קנקן מים שקוף וקנקן יין אדום זה לצד זה",
+"tags": [
+"קנקן",
+"מים",
+"יין",
+"זכוכית",
+"חרס",
+"כלי",
+"בלי אנשים",
+"מלכים א"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a water jar and a wine jug side by side, no people, no text (Water and wine)"
+},
+{
+"n": 8,
+"id": "hq/melachim1-17/a8/p1",
+"title": "כד חרס מלא קמח ליד בקבוק שמן",
+"tags": [
+"קמח",
+"כד",
+"חרס",
+"שמן",
+"בקבוק",
+"כלי",
+"בלי אנשים",
+"מלכים א"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a clay jar overflowing with flour next to a small oil flask, no people, no text (Flour and oil)"
+},
+{
+"n": 9,
+"id": "hq/melachim1-17/a8/p2",
+"title": "כיכר לחם ליד דגים מיובשים",
+"tags": [
+"לחם",
+"כיכר",
+"דגים",
+"אוכל",
+"מזון",
+"בלי אנשים",
+"מלכים א",
+"מאפה"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a loaf of bread next to a few dried fish, no people, no text (Bread and fish)"
+},
+{
+"n": 10,
+"id": "hq/melachim1-17/a9/p0",
+"title": "ילד בחלוק עומד ליד שולחן נמוך בחדר אוכל עם כריות",
+"tags": [
+"ילד",
+"חדר אוכל",
+"שולחן נמוך",
+"כריות",
+"בית",
+"עומד",
+"מלכים א",
+"בלי אנשים"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a plain dining room with a low table and cushions, no people, no text (Dining room)"
+},
+{
+"n": 11,
+"id": "hq/melachim1-17/a9/p1",
+"title": "שני אנשים וילד קטן עומדים בעליית גג עם מיטה וחלון",
+"tags": [
+"אנשים",
+"ילד",
+"עליה",
+"מיטה",
+"חלון",
+"עומדים",
+"בית",
+"מלכים א"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a small upper room on a flat roof with a simple bed and a window, no people, no text (Upper room)"
+},
+{
+"n": 12,
+"id": "hq/melachim1-17/a9/p2",
+"title": "שני אנשים עומדים על גג שטוח תחת שמיים בהירים",
+"tags": [
+"אנשים",
+"גג",
+"שמיים",
+"עומדים",
+"בית",
+"קיר",
+"בוקר",
+"מלכים א"
+],
+"topic": "🏛️ מלכים א׳",
+"en": "a flat roof under the open sky, no people, no text (Roof)"
+}
+]

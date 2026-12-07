@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/yechezkel-15/a8/p0",
+"title": "עץ קטן ונמוך בין עצים גבוהים ביער",
+"tags": [
+"עץ",
+"יער",
+"עצים גבוהים",
+"קטן",
+"גזע",
+"עלים",
+"צמחייה",
+"בלי אנשים"
+],
+"topic": "📜 יחזקאל",
+"en": "a small short tree among tall trees, no people, no text (Too small)"
+},
+{
+"n": 2,
+"id": "hq/yechezkel-15/a8/p1",
+"title": "ארז גבוה מאוד עולה מעל כל העצים",
+"tags": [
+"ארז",
+"גובה",
+"עץ",
+"עננים",
+"ענפים",
+"שמיים",
+"הרים",
+"בלי אנשים"
+],
+"topic": "📜 יחזקאל",
+"en": "a very tall cedar stretching high above all other trees, towering alone, no people, no text (Proud of its height)"
+},
+{
+"n": 3,
+"id": "hq/yechezkel-15/a8/p2",
+"title": "עץ יבש ליד נחל יבש במדבר",
+"tags": [
+"עץ יבש",
+"נחל יבש",
+"מדבר",
+"חול",
+"אבנים",
+"צחיחות",
+"ענפים",
+"בלי אנשים"
+],
+"topic": "📜 יחזקאל",
+"en": "a dry tree beside a dried-up stream bed, no people, no text (No water)"
+},
+{
+"n": 4,
+"id": "hq/yechezkel-16/a1/p0",
+"title": "שופט לבוש בגדים עתיקים יושב על כסא אבן בין אנשים",
+"tags": [
+"שופט",
+"כסא אבן",
+"אנשים",
+"זקן",
+"ילד",
+"עץ",
+"חצר",
+"שיפוט"
+],
+"topic": "📜 יחזקאל",
+"en": "a judge in ancient robes sitting on a stone seat among people, no text (A judge)"
+},
+{
+"n": 5,
+"id": "hq/yechezkel-16/a1/p1",
+"title": "שומר עומד על חומה ומביט אל המרחק",
+"tags": [
+"שומר",
+"חומה",
+"אבן",
+"מבט",
+"שדה",
+"עשן",
+"אופק",
+"איש"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes standing on a city wall looking out over the distance, a dust cloud far on the horizon, no text (A watchman on the wall)"
+},
+{
+"n": 6,
+"id": "hq/yechezkel-16/a1/p2",
+"title": "סוחר עומד בדוכן שוק ומוכר סחורה",
+"tags": [
+"סוחר",
+"שוק",
+"דוכן",
+"פירות",
+"צנצנות",
+"שקים",
+"ילד",
+"מסחר"
+],
+"topic": "📜 יחזקאל",
+"en": "a merchant in ancient robes selling goods at a market stall, no text (A merchant)"
+},
+{
+"n": 7,
+"id": "hq/yechezkel-16/a2/p1",
+"title": "איש רץ לבד ביציאה משער עיר",
+"tags": [
+"איש",
+"שער",
+"ריצה",
+"דרך",
+"חומה",
+"בריחה",
+"דשא",
+"הליכה"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes running out of a city gate alone, no text (Runs away)"
+},
+{
+"n": 8,
+"id": "hq/yechezkel-16/a2/p2",
+"title": "שומר ישן על ספסל ליד חומת אבן ומקלו לצדו",
+"tags": [
+"שומר",
+"שינה",
+"ספסל",
+"חומה",
+"חנית",
+"אבן",
+"מנוחה",
+"איש"
+],
+"topic": "📜 יחזקאל",
+"en": "a watchman in ancient robes sleeping on a bench at the foot of a wall, no text (Goes to sleep)"
+},
+{
+"n": 9,
+"id": "hq/yechezkel-16/a3/p0",
+"title": "איש יושב בעצב על ספסל אבן",
+"tags": [
+"איש",
+"ספסל",
+"אבן",
+"עצב",
+"חרטה",
+"מטפחת",
+"ישיבה",
+"גלימה"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes sitting sadly on a stone bench, no text (Regrets later)"
+},
+{
+"n": 10,
+"id": "hq/yechezkel-16/a3/p1",
+"title": "איש עומד קפוא ליד דלת כשענן אבק מתקרב",
+"tags": [
+"איש",
+"דלת",
+"אבק",
+"סכנה",
+"עמידה",
+"מדבר",
+"גלימה",
+"חרדה"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes standing frozen at a door while a dust cloud approaches, no text (Stays in danger)"
+},
+{
+"n": 11,
+"id": "hq/yechezkel-16/a3/p2",
+"title": "איש רץ עם בניו לבית אבן בטוח אחרי קול השופר",
+"tags": [
+"איש",
+"בנים",
+"ילדים",
+"שופר",
+"בית",
+"ריצה",
+"הצלה",
+"גלימה"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes running to a safe stone house with his boys after hearing a horn, relieved, no text (Is saved)"
+},
+{
+"n": 12,
+"id": "hq/yechezkel-16/a4/p0",
+"title": "שומר עומד על מגדל עם שופר מושפל ומבט מודאג",
+"tags": [
+"שומר",
+"מגדל",
+"שופר",
+"סולם",
+"חומה",
+"שקיעה",
+"גלימה",
+"אבן"
+],
+"topic": "📜 יחזקאל",
+"en": "a watchman in ancient robes standing on a tower with his shofar lowered, looking guilty, no text (The watchman)"
+}
+]

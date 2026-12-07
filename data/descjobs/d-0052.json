@@ -1,0 +1,216 @@
+[
+{
+"n": 1,
+"id": "hq/bamidbar-03/a2/p0",
+"title": "מחנה במדבר בצהריים, השמש גבוהה בשמיים",
+"tags": [
+"שמש",
+"צהריים",
+"אוהלים",
+"מחנה",
+"מדבר",
+"אנשים",
+"ילד",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a hot desert camp at midday with the sun high above, bright light, no people, no text (south, the sun at midday)"
+},
+{
+"n": 2,
+"id": "hq/bamidbar-03/a2/p1",
+"title": "מחנה במדבר בזריחה, השמש עולה מעל האופק",
+"tags": [
+"זריחה",
+"שמש",
+"אוהלים",
+"מחנה",
+"מדבר",
+"אנשים",
+"ילד",
+"בוקר",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunrise with the sun rising over the horizon, golden light, no people, no text (east, the sunrise)"
+},
+{
+"n": 3,
+"id": "hq/bamidbar-03/a2/p2",
+"title": "מחנה במדבר בלילה, כוכב גדול בשמי החשכה",
+"tags": [
+"כוכב",
+"לילה",
+"אוהלים",
+"מחנה",
+"מדבר",
+"איש",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at night under a bright north star in a dark sky, no people, no text (north, the night star)"
+},
+{
+"n": 4,
+"id": "hq/bamidbar-03/a3/p0",
+"title": "מחנה אוהלים בשקיעה, השמש שוקעת מעל הים",
+"tags": [
+"שקיעה",
+"שמש",
+"ים",
+"אוהלים",
+"מחנה",
+"שקיעה",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunset with the sun going down over the sea on the horizon, no people, no text (west, the sunset)"
+},
+{
+"n": 5,
+"id": "hq/bamidbar-03/a3/p1",
+"title": "מחנה במדבר בצהריים, עם מדורה וכלי חרס",
+"tags": [
+"צהריים",
+"שמש",
+"אוהלים",
+"מדורה",
+"כלי חרס",
+"מחצלת",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a hot desert camp at midday with the sun directly overhead, bright light, no people, no text (south, the sun at midday)"
+},
+{
+"n": 6,
+"id": "hq/bamidbar-03/a3/p2",
+"title": "מחנה במדבר בלילה עם מדורה וכוכב בשמיים",
+"tags": [
+"לילה",
+"מדורה",
+"כוכב",
+"אוהלים",
+"מחצלת",
+"הרים",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at night under a bright north star and a cold dark sky, no people, no text (north, the night star)"
+},
+{
+"n": 7,
+"id": "hq/bamidbar-03/a4/p0",
+"title": "אוהלים במדבר בזריחה, השמש עולה מעל האופק",
+"tags": [
+"זריחה",
+"שמש",
+"אוהלים",
+"מדבר",
+"הרים",
+"בוקר",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunrise with the sun rising over the horizon, golden light, no people, no text (east, the sunrise)"
+},
+{
+"n": 8,
+"id": "hq/bamidbar-03/a4/p1",
+"title": "אוהלים במדבר בצהריים, השמש זורחת מעל סלעים",
+"tags": [
+"צהריים",
+"שמש",
+"אוהלים",
+"סלעים",
+"מדבר",
+"צמחים",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a hot desert camp at midday with the sun directly overhead, bright light, no people, no text (south, the sun at midday)"
+},
+{
+"n": 9,
+"id": "hq/bamidbar-03/a4/p2",
+"title": "אוהלים על שפת הים בשקיעה, עם עצי תמר וסלעים",
+"tags": [
+"שקיעה",
+"ים",
+"אוהלים",
+"תמר",
+"סלעים",
+"גלים",
+"בלי אנשים",
+"חמש במדבר",
+"במדבר"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunset next to the blue sea with waves, the sun going down over the water, no people, no text (west, the sea at sunset)"
+},
+{
+"n": 10,
+"id": "hq/bamidbar-03/a5/p0",
+"title": "כוכב בהיר בשמי הלילה מעל אהלים במדבר",
+"tags": [
+"כוכב",
+"שמיים",
+"לילה",
+"אהלים",
+"מדבר",
+"דקלים",
+"במדבר",
+"בלי אנשים"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at night under a bright north star and a cold dark sky, no people, no text (north, the night star)"
+},
+{
+"n": 11,
+"id": "hq/bamidbar-03/a5/p1",
+"title": "שמש עולה מעל אהלים וחולות במדבר בבוקר",
+"tags": [
+"שמש",
+"זריחה",
+"בוקר",
+"אהלים",
+"מדבר",
+"חולות",
+"במדבר",
+"בלי אנשים"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunrise with the sun rising over the horizon, golden light, no people, no text (east, the sunrise)"
+},
+{
+"n": 12,
+"id": "hq/bamidbar-03/a5/p2",
+"title": "שקיעה מעל הים ליד אהלים ודקלים",
+"tags": [
+"שקיעה",
+"שמש",
+"ים",
+"דקלים",
+"אהלים",
+"מדבר",
+"ערב",
+"במדבר",
+"בלי אנשים"
+],
+"topic": "🏕️ חמש במדבר",
+"en": "a desert camp at sunset with the sun going down over the sea, no people, no text (west, the sunset)"
+}
+]

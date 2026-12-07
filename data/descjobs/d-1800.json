@@ -1,0 +1,202 @@
+[
+{
+"n": 1,
+"id": "hq/tehilim-10/a7/p0",
+"title": "ילד עם כיפה מחזיק קופסת מתנה עטופה עם סרט",
+"tags": [
+"ילד",
+"כיפה",
+"מתנה",
+"קופסה",
+"סרט",
+"מזמורי תהלים"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a boy wearing a kippah holding a wrapped gift box with a ribbon, only the one boy, no text (a gift)"
+},
+{
+"n": 2,
+"id": "hq/tehilim-10/a7/p1",
+"title": "ילד עם כיפה מחזיק גביע זהב נוצץ",
+"tags": [
+"ילד",
+"כיפה",
+"גביע",
+"זהב",
+"פרס",
+"מזמורי תהלים"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a boy wearing a kippah holding a shiny gold trophy cup, only the one boy, no text (a prize)"
+},
+{
+"n": 3,
+"id": "hq/tehilim-10/a7/p2",
+"title": "גברים עם כיפות הולכים בשמחה אל עיר חומה על הגבעה",
+"tags": [
+"ירושלים",
+"שמחה",
+"הליכה",
+"עיר חומה",
+"דרך אבנים",
+"שמש",
+"תהלים",
+"גברים"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a group of men in kippot walking happily together up a stone road toward an ancient walled city on a hill, sun and clouds, no text (invited to the House of God)"
+},
+{
+"n": 4,
+"id": "hq/tehilim-10/a8/p0",
+"title": "חומה גבוהה של אבן עם שער סגור בלי אנשים",
+"tags": [
+"חומה",
+"שער",
+"אבן",
+"עיר",
+"ירושלים",
+"בלי אנשים",
+"תהלים",
+"שלום"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a tall stone city wall with a closed gate, no people, no text (the wall)"
+},
+{
+"n": 5,
+"id": "hq/tehilim-10/a8/p1",
+"title": "סלון חם שבו אבא ושני בנים עם כיפות משחקים משחק לוח בשלום",
+"tags": [
+"בית",
+"אבא",
+"בנים",
+"כיפות",
+"משחק לוח",
+"שלום בית",
+"תהלים",
+"סלון"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a warm living room where a father wearing a kippah and his two sons wearing kippot sit together peacefully and play a board game, no text (inside the home)"
+},
+{
+"n": 6,
+"id": "hq/tehilim-10/a8/p2",
+"title": "שוק עתיק הומה עם דוכנים של פירות ובדים רק גברים",
+"tags": [
+"שוק",
+"דוכנים",
+"פירות",
+"בדים",
+"גברים",
+"עיר עתיקה",
+"תהלים",
+"מסחר"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a busy ancient market with stalls of fruit and cloth, only men, no text (the market)"
+},
+{
+"n": 7,
+"id": "hq/tehilim-10/a9/p0",
+"title": "חקלאי עם כובע וחרמש פניו עייפות וכואבות בשדה חיטה זהוב",
+"tags": [
+"חקלאי",
+"חרמש",
+"שדה חיטה",
+"כאב",
+"עייפות",
+"קציר",
+"תהלים",
+"דמעה"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a farmer man wearing a hat holding a sickle with a tired pained face in a golden wheat field, no text (with pain)"
+},
+{
+"n": 8,
+"id": "hq/tehilim-10/a9/p1",
+"title": "חקלאי עם כובע עומד בשקט בשדה חיטה עם מבט מושפל",
+"tags": [
+"חקלאי",
+"שדה חיטה",
+"שתיקה",
+"עומד",
+"קציר",
+"תהלים",
+"שקט",
+"כובע"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a farmer man wearing a hat standing silently in a wheat field with downcast eyes, no text (in silence)"
+},
+{
+"n": 9,
+"id": "hq/tehilim-10/a9/p2",
+"title": "חקלאי עם כובע נושא אלומות חיטה זהובה ושר בשמחה בחיוך רחב",
+"tags": [
+"חקלאי",
+"אלומות חיטה",
+"שירה",
+"שמחה",
+"שמש",
+"קציר",
+"תהלים",
+"חיוך"
+],
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"en": "a farmer man wearing a hat carrying bundles of golden wheat and singing joyfully with a wide smile, sun and clouds, no text (with joyful song)"
+},
+{
+"n": 10,
+"id": "hq/tehillim-01/a1/p0",
+"title": "איש עם זקן יושב על סלע ופניו עצובות",
+"tags": [
+"איש",
+"סלע",
+"עץ",
+"עצב",
+"יושב",
+"שמיים",
+"תהלים",
+"זקן"
+],
+"topic": "🎵 תהלים",
+"en": "a sad frowning bearded man in simple ancient robes sitting on a rock, no text (Sad and angry)"
+},
+{
+"n": 11,
+"id": "hq/tehillim-01/a1/p1",
+"title": "איש עם זקן פורש ידיים לשמש ושמח",
+"tags": [
+"איש",
+"שמש",
+"שמחה",
+"פורש ידיים",
+"גבעות",
+"עצים",
+"תהלים",
+"חלוק"
+],
+"topic": "🎵 תהלים",
+"en": "a cheerful bearded man in simple ancient robes with arms wide open in the sunshine, no text (Happy)"
+},
+{
+"n": 12,
+"id": "hq/tehillim-01/a1/p2",
+"title": "איש עייף מפהק ליד קיר אבן בערב",
+"tags": [
+"איש",
+"מפהק",
+"עייף",
+"קיר אבן",
+"עצים",
+"ערב",
+"תהלים",
+"חלוק"
+],
+"topic": "🎵 תהלים",
+"en": "a very tired bearded man in simple ancient robes yawning with half-closed eyes, no text (Very tired)"
+}
+]

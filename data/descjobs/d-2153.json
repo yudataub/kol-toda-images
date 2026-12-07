@@ -1,0 +1,214 @@
+[
+{
+"n": 1,
+"id": "hq/yehoshua-19/a1/p1",
+"title": "קבוצת אנשים וילדים מתכנסת מתחת לעץ אלון בעמק ירוק",
+"tags": [
+"עץ אלון",
+"אנשים",
+"ילדים",
+"עמק",
+"הרים",
+"התכנסות",
+"איש מבוגר",
+"ספר יהושע",
+"שכם"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a green valley between two mountains with an old oak tree and a crowd of men in simple tunics gathered together, only men, no women, no text (Shechem)"
+},
+{
+"n": 2,
+"id": "hq/yehoshua-19/a1/p2",
+"title": "עיר אבן על גבעות סלעיות בין עצי זית",
+"tags": [
+"עיר אבן",
+"בתים",
+"זיתים",
+"הרים",
+"סלעים",
+"שביל",
+"בלי אנשים",
+"ספר יהושע",
+"חברון"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an ancient stone town on rocky hills with olive trees, no people, no text (Hebron)"
+},
+{
+"n": 3,
+"id": "hq/yehoshua-19/a2/p0",
+"title": "זקן עם זקן לבן יושב בפתח אוהל במדבר",
+"tags": [
+"זקן",
+"אוהל",
+"יושב",
+"מקל",
+"מדבר",
+"איש מבוגר",
+"ספר יהושע",
+"תרח"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an old man with a long white beard in a simple robe sitting at the entrance of a tent, only one man, no women, no text (Terach)"
+},
+{
+"n": 4,
+"id": "hq/yehoshua-19/a2/p1",
+"title": "מלך עם כתר זהב ובגדים סגולים יושב על כס אבן",
+"tags": [
+"מלך",
+"כתר",
+"כס",
+"שרביט",
+"בגדים סגולים",
+"ארמון",
+"ספר יהושע",
+"בלק"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a king with a golden crown and rich robes on a stone throne, only one man, no women, no text (Balak)"
+},
+{
+"n": 5,
+"id": "hq/yehoshua-19/a2/p2",
+"title": "בחור בחולצה כחולה נושא צרור עצים על הכתף בשדה",
+"tags": [
+"בחור",
+"עצים",
+"סבל",
+"שדה",
+"הולך",
+"עץ",
+"ספר יהושע",
+"יצחק"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a young man in a simple tunic carrying a bundle of wood on his shoulder in a field, only one man, no women, no text (Isaac)"
+},
+{
+"n": 6,
+"id": "hq/yehoshua-19/a3/p0",
+"title": "מלך עם כתר עומד ליד איש בגלימה על גבעה",
+"tags": [
+"מלך",
+"כתר",
+"איש",
+"ילד קטן",
+"גבעה",
+"שדה",
+"עומדים",
+"ספר יהושע",
+"בלק ובלעם"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a king in a golden crown standing next to a man in a plain cloak on a hilltop, only two men, no women, no text (Balak and Bilam)"
+},
+{
+"n": 7,
+"id": "hq/yehoshua-19/a3/p1",
+"title": "איש עם מקל ואיש לבוש לבן הולכים בדרך חול אל עיר חומה",
+"tags": [
+"הליכה",
+"מקל",
+"בגד לבן",
+"עיר חומה",
+"מגדלים",
+"שני אנשים",
+"מדבר",
+"ספר יהושע",
+"משה ואהרן"
+],
+"topic": "🏹 ספר יהושע",
+"en": "two men, one holding a wooden staff and one in white priestly linen robes, walking together on a sandy road toward a great ancient city, only two men, no women, no text (Moshe and Aharon)"
+},
+{
+"n": 8,
+"id": "hq/yehoshua-19/a3/p2",
+"title": "בחור צעיר עומד על גבעה ומביט על מחנה אוהלים",
+"tags": [
+"בחור",
+"עומד",
+"מביט",
+"גבעה",
+"אוהלים",
+"מחנה",
+"מדבר",
+"ספר יהושע",
+"יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "one strong young man in a simple tunic standing on a hill looking over a camp of tents, only one man, no women, no text (Yehoshua)"
+},
+{
+"n": 9,
+"id": "hq/yehoshua-19/a4/p0",
+"title": "חומה גבוהה של אבנים גדולות לצד דרך חול במדבר",
+"tags": [
+"חומה",
+"אבנים גדולות",
+"דרך חול",
+"סלעים",
+"מדבר",
+"בלי אנשים",
+"ספר יהושע",
+"חומה גבוהה"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a tall stone wall across a sandy road in the desert, no people, no text (high wall)"
+},
+{
+"n": 10,
+"id": "hq/yehoshua-19/a4/p1",
+"title": "ענן שחור כבד מעל דרך חול ומרכבה רחוקה בין האוהלים",
+"tags": [
+"ענן שחור",
+"חשך",
+"דרך חול",
+"מרכבה",
+"אוהלים",
+"מדבר",
+"ערב",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a thick dark cloud of darkness over a sandy path between a camp of tents and ancient chariots far away, no people, no text (darkness)"
+},
+{
+"n": 11,
+"id": "hq/yehoshua-19/a4/p2",
+"title": "גשם חזק יורד על מחנה אוהלים במדבר",
+"tags": [
+"גשם",
+"ענן כבד",
+"אוהלים",
+"מחנה",
+"מדבר",
+"שיחים",
+"בלי אנשים",
+"ספר יהושע",
+"גשם חזק"
+],
+"topic": "🏹 ספר יהושע",
+"en": "heavy rain falling over a desert camp of tents, no people, no text (rain)"
+},
+{
+"n": 12,
+"id": "hq/yehoshua-19/a5/p0",
+"title": "איש בגלימה על פסגת הר מרים ידיים לברכה מעל מחנה אוהלים",
+"tags": [
+"איש",
+"הר",
+"פסגה",
+"ידיים מורמות",
+"ברכה",
+"מחנה",
+"אוהלים",
+"סלעים",
+"ספר יהושע",
+"יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a man in a plain cloak on a mountain peak raising both hands in blessing over a camp of tents far below, only one man, no women, no text (he blessed)"
+}
+]

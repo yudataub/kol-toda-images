@@ -1,0 +1,210 @@
+[
+{
+"n": 1,
+"id": "hq/kashrut-05/a4/p1",
+"title": "חקלאי עם כיפה מתרחק מהשדה ועני ניגש לעומר שנשכח",
+"tags": [
+"חקלאי",
+"כיפה",
+"עני",
+"עומר",
+"שדה קצור",
+"חיטה",
+"שכחה",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a farmer with a kippa walking away from a harvested field, a forgotten sheaf of wheat lying behind him and a poor man with a kippa coming toward it (leaving it)"
+},
+{
+"n": 2,
+"id": "hq/kashrut-05/a4/p2",
+"title": "חקלאי עם כיפה מצביע ושולח פועל להביא עומר שנשכח",
+"tags": [
+"חקלאי",
+"כיפה",
+"פועל",
+"עומר",
+"מצביע",
+"שדה",
+"שכחה",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a farmer with a kippa pointing and sending a worker with a kippa to fetch a forgotten sheaf of wheat (sending a worker)"
+},
+{
+"n": 3,
+"id": "hq/kashrut-05/a5/p0",
+"title": "שדה חיטה קצור עם רצועה לא קצורה בקצהו וחקלאי עם מגל",
+"tags": [
+"חקלאי",
+"כיפה",
+"מגל",
+"שדה חיטה",
+"קציר",
+"פאה",
+"קצה השדה",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a harvested wheat field with one uncut strip of standing wheat left at the far end, a farmer with a kippa resting his sickle (at the end)"
+},
+{
+"n": 4,
+"id": "hq/kashrut-05/a5/p1",
+"title": "שדה חיטה קצור עם חלקה קטנה לא קצורה באמצעו",
+"tags": [
+"חקלאי",
+"כיפה",
+"שדה חיטה",
+"קציר",
+"פאה",
+"אמצע השדה",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a wheat field harvested all around with a small patch of standing wheat left in the very middle, a farmer with a kippa nearby (in the middle)"
+},
+{
+"n": 5,
+"id": "hq/kashrut-05/a5/p2",
+"title": "שדה קצור עם כמה שיבולים יבשות ודלות ליד שוליים סלעיים",
+"tags": [
+"חקלאי",
+"כיפה",
+"שדה חיטה",
+"שיבולים יבשות",
+"סלעים",
+"פאה",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a harvested wheat field with only a few dry, thin, wilted stalks left near a rocky edge, a farmer with a kippa nearby (the poorest spot)"
+},
+{
+"n": 6,
+"id": "hq/kashrut-05/a6/p0",
+"title": "איש עם כיפה בוצר אשכולות ענבים קטנים לסל היין שלו",
+"tags": [
+"איש",
+"כיפה",
+"גפן",
+"ענבים",
+"אשכולות",
+"סל",
+"בוצר",
+"כרם",
+"עוללות",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a man with a kippa cutting tiny grape clusters from a vine into his own wine basket (cutting for wine)"
+},
+{
+"n": 7,
+"id": "hq/kashrut-05/a6/p1",
+"title": "איש עם כיפה זורק אשכולות ענבים קטנים לעזים ליד כרם",
+"tags": [
+"איש",
+"כיפה",
+"עזים",
+"ענבים",
+"אשכולות",
+"כרם",
+"זורק",
+"עוללות",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a man with a kippa tossing tiny grape clusters to goats beside a vineyard (to the goats)"
+},
+{
+"n": 8,
+"id": "hq/kashrut-05/a6/p2",
+"title": "איש עם כיפה עובר ליד גפן ועני מגיע עם סל",
+"tags": [
+"איש",
+"כיפה",
+"עני",
+"גפן",
+"ענבים",
+"סל",
+"כרם",
+"משאיר",
+"עוללות",
+"מתנות עניים"
+],
+"topic": "🍽️ הלכות כשרות › מתנות עניים",
+"en": "a man with a kippa walking past a vine, leaving tiny grape clusters hanging, while a poor man with a kippa comes with a basket (leaving them)"
+},
+{
+"n": 9,
+"id": "hq/kashrut-05/a7/p0",
+"title": "אבא עם כיפה עוטף פרי קטן במפית ומניח בפח",
+"tags": [
+"אבא",
+"כיפה",
+"פרי",
+"מפית",
+"פח",
+"עוטף",
+"מטבח",
+"כשרות",
+"תרומות ומעשרות"
+],
+"topic": "🍽️ הלכות כשרות",
+"en": "a father with a kippa wrapping a small piece of fruit in a napkin and placing it gently into a kitchen trash bin (wrapping it)"
+},
+{
+"n": 10,
+"id": "hq/kashrut-05/a7/p1",
+"title": "אבא עם כיפה אוכל פרי קטן שהפריש מקערת פירות",
+"tags": [
+"אבא",
+"כיפה",
+"פרי",
+"קערת פירות",
+"אוכל",
+"מטבח",
+"כשרות",
+"תרומות ומעשרות"
+],
+"topic": "🍽️ הלכות כשרות",
+"en": "a father with a kippa eating a small piece of fruit that he set apart from a bowl of fruit (eating it)"
+},
+{
+"n": 11,
+"id": "hq/kashrut-05/a7/p2",
+"title": "אבא עם כיפה זורק פרי קטן מהחלון לרחוב",
+"tags": [
+"אבא",
+"כיפה",
+"פרי",
+"חלון",
+"רחוב",
+"זורק",
+"כשרות",
+"תרומות ומעשרות"
+],
+"topic": "🍽️ הלכות כשרות",
+"en": "a father with a kippa tossing a small piece of fruit out of a window onto the street (throwing it out)"
+},
+{
+"n": 12,
+"id": "hq/kashrut-05/a8/p0",
+"title": "אבא ובן עם כיפות מחזיקים שק קמח סגור על השיש",
+"tags": [
+"אבא",
+"ילד",
+"כיפה",
+"שק קמח",
+"קמח",
+"שיש",
+"מטבח",
+"הפרשת חלה"
+],
+"topic": "🍽️ הלכות כשרות › חלה",
+"en": "a father with a kippa and his son with a kippa holding a closed sack of flour on the kitchen counter (flour sack)"
+}
+]

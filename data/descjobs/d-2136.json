@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/yehoshua-10/a8/p1",
+"title": "איש עם זקן ובגדים לבנים עומד ליד חומת אבנים בבנייה",
+"tags": [
+"איש",
+"חומה",
+"אבנים",
+"בנייה",
+"כלי עבודה",
+"שולחן עבודה",
+"ספר יהושע",
+"עפר"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a stone wall being built from big stones, no people, no text (building a wall)"
+},
+{
+"n": 2,
+"id": "hq/yehoshua-10/a8/p2",
+"title": "שער אבן פתוח עם פנס דולק בלילה וירח בשמיים",
+"tags": [
+"שער",
+"פנס",
+"לילה",
+"ירח",
+"חומה",
+"אבן",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an open city gate with a lantern at night, no people, no text (guarding the gate)"
+},
+{
+"n": 3,
+"id": "hq/yehoshua-11/a1/p0",
+"title": "עיר בנויה על גבעה עם חומה, שער ודרך מתפתלת",
+"tags": [
+"עיר",
+"גבעה",
+"חומה",
+"שער",
+"דרך",
+"בתים",
+"בלי אנשים",
+"גבעון"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a big ancient hilltop city with stone houses on a hill, no people, no text (Gibeon)"
+},
+{
+"n": 4,
+"id": "hq/yehoshua-11/a1/p1",
+"title": "בתים קטנים עם גגות אדומים בין עצי זית על מדרון",
+"tags": [
+"בתים",
+"גגות",
+"עצי זית",
+"מדרון",
+"הר",
+"חברון",
+"בלי אנשים",
+"עיר"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a quiet ancient town on a mountain slope with olive trees, no people, no text (Hebron)"
+},
+{
+"n": 5,
+"id": "hq/yehoshua-11/a1/p2",
+"title": "עיר עתיקה בין שני הרים גבוהים בעמק",
+"tags": [
+"עיר",
+"הרים",
+"עמק",
+"בתים",
+"שכם",
+"בלי אנשים",
+"דרך",
+"שמיים"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an ancient town between two tall mountains, no people, no text (Shechem)"
+},
+{
+"n": 6,
+"id": "hq/yehoshua-11/a2/p0",
+"title": "שלושה כתרי זהב מונחים בשורה על מדף אבן",
+"tags": [
+"כתרים",
+"זהב",
+"מדף",
+"אבן",
+"שלושה",
+"חדר",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "three golden crowns in a row on a stone table, no people, no text (three)"
+},
+{
+"n": 7,
+"id": "hq/yehoshua-11/a2/p1",
+"title": "שבעה כתרי זהב מונחים בשורה על מדף אבן",
+"tags": [
+"כתרים",
+"זהב",
+"מדף",
+"אבן",
+"שבעה",
+"חדר",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "seven golden crowns in a row on a stone table, no people, no text (seven)"
+},
+{
+"n": 8,
+"id": "hq/yehoshua-11/a2/p2",
+"title": "חמישה כתרי זהב מונחים בשורה על מדף אבן",
+"tags": [
+"כתרים",
+"זהב",
+"מדף",
+"אבן",
+"חמישה",
+"חדר",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "five golden crowns in a row on a stone table, no people, no text (five)"
+},
+{
+"n": 9,
+"id": "hq/yehoshua-11/a3/p0",
+"title": "שמש נמוכה באופק מעל מחנה אוהלים ורכסי גבעות",
+"tags": [
+"זריחה",
+"שמש",
+"אוהלים",
+"מחנה",
+"גבעות",
+"אופק",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a sunrise over a quiet camp with tents, no people, no text (morning)"
+},
+{
+"n": 10,
+"id": "hq/yehoshua-11/a3/p1",
+"title": "ירח סהר וכוכבים מעל דרך מתפתלת בלילה",
+"tags": [
+"לילה",
+"ירח",
+"כוכבים",
+"דרך",
+"הר",
+"בלי אנשים",
+"ספר יהושע",
+"שמיים"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a dark night road climbing a hill under a big moon and stars, no people, no text (night)"
+},
+{
+"n": 11,
+"id": "hq/yehoshua-11/a3/p2",
+"title": "שמש בוהקת מעל דרך יבשה בין גבעות חוליות",
+"tags": [
+"שמש",
+"צהריים",
+"דרך",
+"גבעות",
+"חול",
+"בלי אנשים",
+"ספר יהושע",
+"שמיים"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a bright noon sun over a dry hill road, no people, no text (noon)"
+},
+{
+"n": 12,
+"id": "hq/yehoshua-11/a4/p0",
+"title": "שביל הררי מכוסה שלג עם עצים בצדדים",
+"tags": [
+"שלג",
+"שביל",
+"הר",
+"עצים",
+"חורף",
+"בלי אנשים",
+"ספר יהושע",
+"מדבר"
+],
+"topic": "🏹 ספר יהושע",
+"en": "soft fluffy snow falling over a hill road, no people, no text (soft snow)"
+}
+]

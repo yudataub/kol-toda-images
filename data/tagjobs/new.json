@@ -1,5 +1,29 @@
 [
 {
+"id": "hq/ahava-03/b4",
+"en": "a boy wearing a kippah holding a glass of water, pausing quietly with a calm face before drinking, a sunny window behind him, only the one boy in this panel, no text",
+"topic": "💛 אהבת ה׳",
+"caption": "",
+"question": "אתה עומד לברך על כוס מים. מה כדאי לעשות קדם?",
+"section": ""
+},
+{
+"id": "hq/ahava-06/b1",
+"en": "a boy wearing a kippah sitting happily at a simple table with bread and fruit, looking at it with a thankful smile, a sunny window behind him, only the one boy in this scene, no text",
+"topic": "💛 אהבת ה׳",
+"caption": "",
+"question": "מה פרוש ׳עין טובה׳ לפי הרמב״ם על פרקי אבות?",
+"section": ""
+},
+{
+"id": "hq/ahava-07/b5",
+"en": "a boy wearing a kippah standing on a garden path holding a small watering can over a young plant, a thoughtful smile, only the one boy in this panel, no text",
+"topic": "💛 אהבת ה׳",
+"caption": "",
+"question": "מה שלושת החלקים בפסוק ׳בפיך ובלבבך לעשותו׳?",
+"section": ""
+},
+{
 "id": "hq/avot-02/a6/p0",
 "en": "a group of cats resting on a roof, no people, no text (cats)",
 "topic": "📜 פרקי אבות – חכמה לחיים",
@@ -136,6 +160,22 @@
 "section": ""
 },
 {
+"id": "hq/chanukaor-02/b4",
+"en": "a small group of bearded men in ancient clothes standing together on a hillside under a bright sun and soft clouds, only men, no text",
+"topic": "🕎 חנכה – להודות ולהלל",
+"caption": "",
+"question": "מה קורה כשמצירים את יהודה המכבי רק כגבור חזק?",
+"section": ""
+},
+{
+"id": "hq/chanukaor-03/b7",
+"en": "a boy wearing a kippah in a dark living room and then a lamp turning on, his face lighting up with a happy surprised smile, only one boy, no text",
+"topic": "🕎 חנכה – להודות ולהלל",
+"caption": "",
+"question": "החשמל כבה לכמה רגעים וחזר. מה הרעיון של חנכה?",
+"section": ""
+},
+{
 "id": "hq/devarims-07/b9",
 "en": "a Jewish family table on Shabbat with men and boys with kippot singing happily, challah and candles on the table, no text",
 "topic": "📖 דברים",
@@ -224,6 +264,134 @@
 "section": ""
 },
 {
+"id": "hq/emet-01/b2",
+"en": "a wise bearded man wearing a kippah placing his hand on his heart while a second man wearing a kippah nods trustingly at him on a dirt road, two men only, no text",
+"topic": "🌱 מדות טובות – אמת",
+"caption": "",
+"question": "לפי רש״י, מה המשמעות של ׳אנשי אמת׳?",
+"section": ""
+},
+{
+"id": "hq/emet-05/b4",
+"en": "a balance scale with a small pile of coins on one low side and a tall pile of banknotes on a high side, no people, no text",
+"topic": "🌱 מדות טובות – אמת",
+"caption": "",
+"question": "מהו המבחן האמתי של ישר לפי השעור?",
+"section": ""
+},
+{
+"id": "hq/emunah-04/a1/p1",
+"en": "a boy wearing a kippah riding a bicycle on a road lane that leads uphill toward a golden stone city on hills, a smile on his face, only the one boy in this panel, no text, no letters (Jerusalem)",
+"topic": "🌱 מדות טובות – אמונה",
+"caption": "לירושלים",
+"question": "במשל, לאן אי אפשר לנסע מן הצומת?",
+"section": ""
+},
+{
+"id": "hq/emunah-06/a7/p2",
+"en": "a peaceful royal young man wearing a kippah standing in a palace garden looking up at a bright sky with white clouds, only the one man in this panel, no text (חי את האמת)",
+"topic": "🌱 מדות טובות – אמונה",
+"caption": "חי את האמת",
+"question": "לפי הרב, במה גדול יוסף הצדיק?",
+"section": ""
+},
+{
+"id": "hq/eretz-05/a1/p0",
+"en": "a grand palace with tall towers standing far away across a wide empty desert, no people, no text (far palace)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "ארמון רחוק",
+"question": "מה בחר דוד לפי המדרש?",
+"section": ""
+},
+{
+"id": "hq/eretz-11/a8/p2",
+"en": "a bearded man wearing a kippah and a long coat leading a caravan of donkeys on a hill road toward a golden city, only the one man in front, no text (Rabbi Menachem Mendel of Shklov)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "רבי מנחם מנדל משקלוב",
+"question": "מי היה בראש השירות של תלמידי הגר״א?",
+"section": ""
+},
+{
+"id": "hq/eretz-12/a6/p2",
+"en": "a bright sun in a blue sky with white clouds over a stone street, no people, no text (in the sun)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "בשמש",
+"question": "לפי השליח, איפה הבעיה?",
+"section": ""
+},
+{
+"id": "hq/eretz-12/a8/p0",
+"en": "a bearded man wearing a kippah with a bundle walking away on a road leaving a stone city behind, only the one man in this panel, no text (left the land)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "עזב את הארץ",
+"question": "מה עשה הרב בסוף השנה?",
+"section": ""
+},
+{
+"id": "hq/eretz-14/a2/p1",
+"en": "a large crowded city of stone buildings seen from a hill, no people in front, no text (a big city)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "עיר גדולה",
+"question": "מה מצאו בהר ליד לטרון?",
+"section": ""
+},
+{
+"id": "hq/eretz-16/a7/p0",
+"en": "a sad bearded man wearing a kippah looking through iron bars at a distant ancient stone building he cannot reach, only the one man in this panel, no text (it was stolen)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "כי המערה היתה גזולה",
+"question": "למה אין פיוט על חברון?",
+"section": ""
+},
+{
+"id": "hq/eretz-17/a3/p1",
+"en": "a bearded man wearing a kippah in a car pointing with joy at a new hilltop village with caravans and a bulldozer in the distance, only the one man visible in the car, no text (saw a new settlement)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "ראה ישוב חדש",
+"question": "למה עצר הרב אליהו את הרכב?",
+"section": ""
+},
+{
+"id": "hq/eretz-17/a4/p2",
+"en": "a bearded man wearing a kippah and a robe singing with both arms spread and a radiant smile beside a road near a new hilltop village, only the one man in this panel, no text (please save us)",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "אנא ה הושיעה נא",
+"question": "מה שר הרב בצד הדרך?",
+"section": ""
+},
+{
+"id": "hq/eretz-17/b4",
+"en": "a bearded man wearing a kippah wearing a long dark robe, singing joyfully beside an old car on a dirt road near a hilltop village, only the one man in this scene, no letters, no text",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "",
+"question": "למה, כנראה, שר הרב אליהו ׳אנא ה׳ הושיעה נא׳?",
+"section": ""
+},
+{
+"id": "hq/eretz-19/b1",
+"en": "an elderly bearded man wearing a kippah and a hat standing on a ridge overlooking a green mountain slope and the sea with a joyful face, only the one man in this scene, no text",
+"topic": "🌱 מדות טובות – אהבת ארץ ישראל",
+"caption": "",
+"question": "מה אמרו האנשים על אהבתו של הרב מפוניבז׳ לארץ?",
+"section": ""
+},
+{
+"id": "hq/geula-20/a9/p1",
+"en": "a stone road rising out of an old city at dawn with a ram's horn shofar resting on a rock, hopeful, no people, no text (bigger than the exodus)",
+"topic": "🌅 הגאלה",
+"caption": "גדול מיציאת מצרים",
+"question": "מה היתה התחנה הקודמת?",
+"section": ""
+},
+{
+"id": "hq/geula-37/a3/p2",
+"en": "a peaceful golden city on a hill at sunrise with an open gate and a road leading up to it, calm and joyful, no people, no text (full redemption)",
+"topic": "🌅 הגאלה",
+"caption": "לגאולה השלמה",
+"question": "למי דומה השבת, לפי המשנה?",
+"section": ""
+},
+{
 "id": "hq/hodaya-09/b8",
 "en": "a boy wearing a kippah waking up in his bed in the morning, stretching his arms with a big smile as sunlight pours through the window, white clouds outside, only the one boy in this scene, no text",
 "topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
@@ -232,11 +400,355 @@
 "section": ""
 },
 {
+"id": "hq/hodaya-16/a6/p1",
+"en": "the golden-stone walls and rooftops of Jerusalem under a sunny sky with white clouds, no people, no text (ירושלים)",
+"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
+"caption": "ירושלים",
+"question": "על איזו עיר מודים ומבקשים בברכה?",
+"section": ""
+},
+{
+"id": "hq/hodaya-16/b6",
+"en": "the golden-stone walls and rooftops of Jerusalem with sunbeams from white clouds and golden fields and orchards spreading out toward the horizon, no people, no text",
+"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
+"caption": "",
+"question": "למה מודים על ירושלים בברכת המזון?",
+"section": ""
+},
+{
+"id": "hq/hodaya-18/b3",
+"en": "a bearded elderly man wearing a kippah standing at an open window in the early morning with his hand on his heart, a small bed and a desk behind him, sun and white clouds outside, only the one man in this scene, no text",
+"topic": "🌱 מדות טובות – הכרת הטוב לה׳ (הודיה)",
+"caption": "",
+"question": "מה משמעות הכונה של רבי אלכסנדר בברכת ׳שעשה לי כל צרכי׳?",
+"section": ""
+},
+{
+"id": "hq/irkodesh-04/a8/p1",
+"en": "colorful garlands decorating an ancient stone street, no people, no text (decorations)",
+"topic": "🗺️ ירושלים – עיר הקדש",
+"caption": "קשוטים לחג",
+"question": "מה תקנו בכסף השקלים?",
+"section": ""
+},
+{
+"id": "hq/irkodesh-04/b3",
+"en": "an ancient city of stone houses and walls on a hill with twelve different colored banners without any symbols hanging on poles at the gate, no people, no domes, no towers, no crosses, no text",
+"topic": "🗺️ ירושלים – עיר הקדש",
+"caption": "",
+"question": "מה הדין של חכמים: למי שיכת ירושלים?",
+"section": ""
+},
+{
+"id": "hq/irkodesh-05/a1/p0",
+"en": "a very tall stone tower city standing on top of a high mountain among clouds, no people, no domes, no crosses, no text (a very high city)",
+"topic": "🗺️ ירושלים – עיר הקדש",
+"caption": "עיר גבוהה מאוד",
+"question": "מה אומר הפסוק על ירושלים?",
+"section": ""
+},
+{
+"id": "hq/irkodesh-07/b2",
+"en": "a bearded craftsman in a leather apron standing up from his workbench in a stone market street, greeting arriving travelers carrying baskets with a warm smile, only men, no text",
+"topic": "🗺️ ירושלים – עיר הקדש",
+"caption": "",
+"question": "בעלי האמנות עומדים לפני העולים ושואלים בשלומם. מה לומדים מכך?",
+"section": ""
+},
+{
+"id": "hq/irkodesh-08/a3/p0",
+"en": "an old city of Jerusalem stone houses and ancient stone walls and a gate on a hill at golden sunrise, no domes, no crosses, no towers in the background, no people, no text (Jerusalem)",
+"topic": "🗺️ ירושלים – עיר הקדש",
+"caption": "לירושלים",
+"question": "לאן מכונים את הלב כשעומדים בארץ ישראל?",
+"section": ""
+},
+{
+"id": "hq/kashrut-01/b8",
+"en": "a peaceful green pasture with a mother cow and her calf grazing side by side",
+"topic": "🍽️ הלכות כשרות › אכילת בשר",
+"caption": "",
+"question": "למה צותה התורה מצוות כמו אסור אבר מן החי, ואסור לשחט בהמה ובנה ביום אחד?",
+"section": ""
+},
+{
+"id": "hq/kashrut-03/b9",
+"en": "a clean kitchen counter with a large bowl of chopped vegetable salad and several spoons lying beside it, no people",
+"topic": "🍽️ הלכות כשרות › בשר בחלב",
+"caption": "",
+"question": "נעה מכינה סלט ירקות בקערה בשרית. באיזו כף נכון לערבב אותו?",
+"section": ""
+},
+{
+"id": "hq/kashrut-05/b15",
+"en": "a bright living room with a small lemon tree growing in a large clay pot near the window, one yellow lemon hanging on it, no people",
+"topic": "🍽️ הלכות כשרות › ערלה ונטע רבעי",
+"caption": "",
+"question": "לפני שנה שתל ראובן שתיל לימון בעציץ חרס גדול בסלון, וכבר יש עליו לימון. מה הדין?",
+"section": ""
+},
+{
+"id": "hq/kashrut-06/b6",
+"en": "a festive banquet hall with round tables set with white tablecloths, men and boys with kippot seated, a waiter in a black vest carrying a tray of plates",
+"topic": "🍽️ הלכות כשרות › יין ומשקאות של גוים",
+"caption": "",
+"question": "באולם שמחות המלצר אינו יהודי. מה המנהג?",
+"section": ""
+},
+{
+"id": "hq/kavod-05/b4",
+"en": "a man in a dark cloak standing alone on a moonlit path with his head bowed and one hand on his chest, an empty quiet village far behind him, only the one man in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד הבריות",
+"caption": "",
+"question": "אף אחד לא ראה את הגנב בלילה. איך אפשר לומר שהוא התבזה?",
+"section": ""
+},
+{
+"id": "hq/kavod-05/b5",
+"en": "a classroom scene with several boys wearing kippot sitting at wooden desks listening warmly to a bearded teacher wearing a kippah, sunny window, no text",
+"topic": "🌱 מדות טובות – כבוד הבריות",
+"caption": "",
+"question": "מה הלקח מ׳קל וחמר׳ בסוגיה של הגנב והשה?",
+"section": ""
+},
+{
+"id": "hq/kibud-08/b1",
+"en": "an old bearded man wearing a kippah sitting at a laid table with a roasted bird on a plate, looking down sadly while a stern man in a kippah stands over him, no text",
+"topic": "🌱 מדות טובות – כבוד אב ואם",
+"caption": "",
+"question": "בספור הפסיוני, מה היתה הטעות של הבן?",
+"section": ""
+},
+{
+"id": "hq/kibud-10/b1",
+"en": "a big heap of brown walnuts in a wooden basket on a table beside a closed blank book, a sunny window, no people, no text",
+"topic": "🌱 מדות טובות – כבוד אב ואם",
+"caption": "",
+"question": "מה פרוש הכנוי ׳גל של אגוזים׳ שקראו החכמים לרבי טרפון?",
+"section": ""
+},
+{
+"id": "hq/kibud-10/b5",
+"en": "a boy wearing a kippah climbing a long staircase upward toward a bright sunny sky with white clouds, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד אב ואם",
+"caption": "",
+"question": "מה לומד הילד מ׳בור בלי תחתית׳ של כבוד הורים?",
+"section": ""
+},
+{
+"id": "hq/kotel-01/b5",
+"en": "a lone man in an old robe standing on a stone path looking toward a distant ancient wall at sunrise with hopeful posture, seen from behind, no text",
+"topic": "🧱 כתל ההודיות",
+"caption": "",
+"question": "מה למד רבי חיים ויטאל מכך שהשכינה לא זזה?",
+"section": ""
+},
+{
+"id": "hq/lama-01/a7/p2",
+"en": "a big stone palace on top of a hill under blue sky and white clouds, no people, no text (a big palace)",
+"topic": "🌱 מדות טובות – למה עושים מצוות?",
+"caption": "ארמון גדול מאד",
+"question": "מה הוא הטוב האמתי בחיים?",
+"section": ""
+},
+{
+"id": "hq/lama-04/b4",
+"en": "a boy wearing a kippah standing in the doorway of a synagogue at sunrise looking at a beautiful golden glowing city below, awestruck, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – למה עושים מצוות?",
+"caption": "",
+"question": "לפי המסלת ישרים, מה הכונה הגבוהה ביותר במצוה?",
+"section": ""
+},
+{
+"id": "hq/lama-07/b1",
+"en": "a joyful procession of men carrying wicker baskets of figs and grapes behind an ox with golden horns and an olive wreath on a path toward a city, men only, no text",
+"topic": "🌱 מדות טובות – למה עושים מצוות?",
+"caption": "",
+"question": "למה מספרת לנו מסלת ישרים על סדר הבכורים?",
+"section": ""
+},
+{
+"id": "hq/lama-07/b6",
+"en": "a basket of figs and grapes next to a lit chanukiah on a table, no people, no text",
+"topic": "🌱 מדות טובות – למה עושים מצוות?",
+"caption": "",
+"question": "מה משתף לבכורים ולחנכה?",
+"section": ""
+},
+{
+"id": "hq/lashon-02/b1",
+"en": "a king sitting on a throne in a palace hall with a golden cup beside him, thoughtful, only the one king in this scene, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "לאיזה פסוק בא המדרש של מלך פרס לבאר את כח הלשון?",
+"section": ""
+},
+{
+"id": "hq/lashon-05/b4",
+"en": "a boy wearing a kippah standing by an open window in the morning light, saying words aloud with a calm determined face, a small flower pot on the sill, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "אמרתי תודה לה׳ והלב שלי עוד לא מרגיש. מה עושים?",
+"section": ""
+},
+{
+"id": "hq/lashon-11/a2/p0",
+"en": "three men in desert robes looking carefully at a big walled city from a hill, one pointing, curious faces, three men only, no text (look and tell)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "לראות ולספר",
+"question": "מה בקש משה מהמרגלים?",
+"section": ""
+},
+{
+"id": "hq/lashon-12/a3/p2",
+"en": "a boy wearing a kippah with a hand on his heart looking lovingly at a golden-stone hilltop city at sunrise, only the one boy in this panel, no text (love)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "אהבה",
+"question": "מה הפתרון לאסור שלא להשוות?",
+"section": ""
+},
+{
+"id": "hq/lashon-12/a9/p0",
+"en": "a gray rainy golden-stone hill city under heavy dark clouds, no people, no text (sad)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "ציון עצובה",
+"question": "מה מראה הברכה ׳משמח ציון בבניה׳?",
+"section": ""
+},
+{
+"id": "hq/lashon-12/a9/p1",
+"en": "a hill city under a dark night sky with all lights off, quiet, no people, no text (sleeping)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "ציון ישנה",
+"question": "מה מראה הברכה ׳משמח ציון בבניה׳?",
+"section": ""
+},
+{
+"id": "hq/lashon-12/a9/p2",
+"en": "a golden-stone hill city at sunrise with flowers blooming and warm light, joyful mood, no people, no text (happy)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "ציון שמחה",
+"question": "מה מראה הברכה ׳משמח ציון בבניה׳?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/a2/p0",
+"en": "two hill cities side by side, the right one bigger and shinier than the left, no people, no text (better than yours)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "טובה מארצכם",
+"question": "מה אמר סנחריב על הארץ שאליה יקח אותם?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/a2/p1",
+"en": "two hill cities side by side that look exactly alike, no people, no text (like yours)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "כארצכם",
+"question": "מה אמר סנחריב על הארץ שאליה יקח אותם?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/a6/p1",
+"en": "a bearded man in a robe happily telling about a green hill city to a small group of listeners, he receives a golden crown from a friend, men only, only the one boy in this panel, no text (praising wins more)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "מי שמשבח זוכה יותר",
+"question": "מה למד רשב״י בקל וחמר?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/a8/p1",
+"en": "a boy wearing a kippah looking with a respectful smile at a hill city and a medal on his shirt, only the one boy in this panel, no text (does not criticize)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "מי שלא מגנה",
+"question": "מי זוכה להקרא ׳רבא ויקירא׳ בענין הארץ?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/a9/p2",
+"en": "a boy wearing a kippah telling two friends wearing kippot excitedly about a beautiful hill city, three boys, no text (tells what he loves)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "מספר מה הוא אוהב",
+"question": "מה עושה ילד שרוצה להיות ׳רבא ויקירא׳ בדבורו?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/b2",
+"en": "a group of men in plain robes arriving at a foreign town with unfamiliar rooftops, pointing at it and gesturing as if comparing it with something remembered, men only, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "מה עשו ישראל שנחשב גנות לארץ, לפי הגמרא?",
+"section": ""
+},
+{
+"id": "hq/lashon-13/b5",
+"en": "a king with a crown standing at a wall with his hand on his chin and a thoughtful, calculating face, a hill city in the distance, only the one king in this scene, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "למי שאמר ׳פקח היה׳, למה סנחריב לא אמר שארצו טובה יותר?",
+"section": ""
+},
+{
+"id": "hq/lashon-14/a1/p0",
+"en": "an elderly bearded rabbi in a long coat standing on a sunny hill with eyes wide open and a warm smile, looking at a golden-stone city, only the one man in this panel, no text (open the good eye)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "אפתח עין טובה",
+"question": "הזהירו את האמרי אמת שבארץ יראה דברים לא טובים. מה ענה?",
+"section": ""
+},
+{
+"id": "hq/lashon-14/a7/p0",
+"en": "an elderly bearded rabbi smiling warmly at a golden-stone Jerusalem skyline at sunset, only the one man in this panel, no text (see the good)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "וראה בטוב ירושלים",
+"question": "מה היה אומר הרב זוננפלד על ירושלים?",
+"section": ""
+},
+{
+"id": "hq/lashon-14/b5",
+"en": "an elderly bearded rabbi smiling warmly while looking at a golden-stone Jerusalem skyline at sunset from a balcony, only the one man in this scene, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "איזה לקח היה הרב זוננפלד מדגיש ב׳וראה בטוב ירושלים׳?",
+"section": ""
+},
+{
+"id": "hq/lashon-16/a5/p1",
+"en": "a driver wearing a cap standing next to a car with a distant Jerusalem stone-walled city behind, only the one man in this panel, no text (driver from Jerusalem)",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "נהג מירושלים",
+"question": "מי הסיע את החסיד לירושלים?",
+"section": ""
+},
+{
+"id": "hq/lashon-16/b7",
+"en": "a Hasidic man in a dark coat standing alone at his window at dusk, looking toward the distance with a heavy sad face, a packed bag left unopened on the floor, only the one man in this scene, no text",
+"topic": "🌱 מדות טובות – שמירת הלשון",
+"caption": "",
+"question": "החסיד נמנע מלנסע לרבי בראש השנה. למה?",
+"section": ""
+},
+{
+"id": "hq/melachim1-02/a3/p1",
+"en": "a stone burial place on a hill inside ancient city walls with olive trees, no people, no text (City of David)",
+"topic": "🏛️ מלכים א׳",
+"caption": "בעיר דוד",
+"question": "איפה נקבר דוד המלך?",
+"section": ""
+},
+{
 "id": "hq/melachim1-05/a1/p2",
 "en": "a harbor city on a rocky island with ships and a tall wall, no people, no text (Hiram of Tyre)",
 "topic": "🏛️ מלכים א׳",
 "caption": "חירם",
 "question": "מי שלח את עבדיו אל שלמה?",
+"section": ""
+},
+{
+"id": "hq/melachim1-12/a6/p0",
+"en": "a stone city with a wall and a tower on a hill, no people, no text (Jerusalem)",
+"topic": "🏛️ מלכים א׳",
+"caption": "לירושלים",
+"question": "לאן הלכו ישראל?",
 "section": ""
 },
 {
@@ -253,6 +765,30 @@
 "topic": "🔥 מלכים ב׳",
 "caption": "בירושלים",
 "question": "באיזו עיר היה אלישע כשארם הקיפו אותה?",
+"section": ""
+},
+{
+"id": "hq/melachim2-06/b2",
+"en": "a riverside bank with a wooden handle floating in the water and a ripple, no people, no text",
+"topic": "🔥 מלכים ב׳",
+"caption": "",
+"question": "מה צער האיש שנפל הברזל, לפי רש״י על ׳והוא שאול׳?",
+"section": ""
+},
+{
+"id": "hq/melachim2-17/b7",
+"en": "a wide open wooden door of a stone house with warm light inside and a path leading to it, no people, no text",
+"topic": "🔥 מלכים ב׳",
+"caption": "",
+"question": "למה שלח ה׳ את הנביאים שוב ושוב, לפי פסוק י״ג?",
+"section": ""
+},
+{
+"id": "hq/melachim2-20/a5/p1",
+"en": "a coastal stone city with towers by the sea, no people, no text (Philistines)",
+"topic": "🔥 מלכים ב׳",
+"caption": "מלך פלשתים",
+"question": "ממי הבטיח ה׳ להציל את חזקיהו ואת העיר?",
 "section": ""
 },
 {
@@ -312,11 +848,147 @@
 "section": ""
 },
 {
+"id": "hq/mishpacha-02/a5/p0",
+"en": "an ancient village scene, an old man with a kippa grinding grain at a small stone hand mill while his grown son with a kippa walks away with the king's officers toward a palace (son goes)",
+"topic": "👨‍👩‍👧 כבוד הורים ומשפחה",
+"caption": "הולך במקומו",
+"question": "בן אחד הכניס את אביו לטחן ברחים – וזכה לגן עדן. למה?",
+"section": ""
+},
+{
+"id": "hq/mishpacha-05/b1",
+"en": "a quiet living room during the week of mourning: a man with a kippa sitting on a very low chair, and a father and son with kippot sitting quietly near him on regular chairs, a memorial candle burning softly on a shelf with holy books",
+"topic": "👨‍👩‍👧 כבוד הורים ומשפחה",
+"caption": "",
+"question": "ישבת עם אבא בבית האבלים, והאבל עדין שותק. מה נכון לעשות?",
+"section": ""
+},
+{
 "id": "hq/misparim-04/a4/p1",
 "en": "a joyful group of men and boys in white clothes walking together toward a city on a hill at sunrise, no women, no letters, no digits, no text (redemption)",
 "topic": "🔢 סודם של המספרים בתורה",
 "caption": "הגאלה",
 "question": "מה בא אחרי ארבע הגליות?",
+"section": ""
+},
+{
+"id": "hq/nefesh-03/a1/p0",
+"en": "a big bright sun with a proud smiling face looking down at a small crescent moon with a sad face over a sleeping village, no people, no text (yes she is bigger)",
+"topic": "🌱 מדות טובות – ענוה ונחת",
+"caption": "כן, היא גדולה יותר",
+"question": "השמש גדולה מהירח. האם היא יכולה להתגאות עליו?",
+"section": ""
+},
+{
+"id": "hq/noraim-01/a3/p0",
+"en": "men with kippot walking to a synagogue under a bright midday sun (noon)",
+"topic": "🎺 ראש השנה ויום הכפורים › סליחות ותפלות",
+"caption": "בצהריים",
+"question": "מתי הזמן הכי טוב לומר סליחות?",
+"section": ""
+},
+{
+"id": "hq/noraim-01/a3/p2",
+"en": "men with kippot walking quietly to a synagogue in the deep blue darkness just before dawn, a few stars still in the sky (before dawn)",
+"topic": "🎺 ראש השנה ויום הכפורים › סליחות ותפלות",
+"caption": "לפני עלות השחר",
+"question": "מתי הזמן הכי טוב לומר סליחות?",
+"section": ""
+},
+{
+"id": "hq/noraim-04/a1/p0",
+"en": "a boy with a kippa sitting on his bed at night with his eyes closed thoughtfully and a hand on his heart, a small lamp on (thinking)",
+"topic": "🎺 ראש השנה ויום הכפורים › עשרת ימי תשובה",
+"caption": "חשבון נפש",
+"question": "בעשרת ימי תשובה, מה טוב לעשות כל לילה לפני השנה?",
+"section": ""
+},
+{
+"id": "hq/noraim-05/b13",
+"en": "a young boy with a kippa sitting at a small kitchen table on Yom Kippur eating a simple sandwich, his father with a kippa in white clothes smiling nearby",
+"topic": "🎺 ראש השנה ויום הכפורים › דיני התענית",
+"caption": "",
+"question": "שמעון בן שש אוכל ארוחה קלה ביום הכפורים. מה נכון?",
+"section": ""
+},
+{
+"id": "hq/oneg-04/b8",
+"en": "a sage wearing a kippah and robe carefully setting aside a fine ripe fruit on a special shelf in his kitchen, a calm smile, only the one sage in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "מה העקר שמלמד שמאי על זכרון השבת?",
+"section": ""
+},
+{
+"id": "hq/oneg-05/b6",
+"en": "a boy wearing a kippah sitting at a Shabbat table with candlesticks and a round loaf, tasting a spoonful of soup with a thoughtful happy smile, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "אני יושב לסעודת שבת והאכל טעים מאד. איך אעשה את האכילה לענג אמתי?",
+"section": ""
+},
+{
+"id": "hq/oneg-06/b5",
+"en": "a boy wearing a kippah sitting on a hill and gazing at a wide green valley with a river, a bright sun and white clouds, a content smile, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "למה המזמור ׳שיר ליום השבת׳ אף שלא כתוב בו על שבת?",
+"section": ""
+},
+{
+"id": "hq/oneg-07/b8",
+"en": "a boy wearing a kippah standing in a meadow with raised arms and a joyful singing face under a sun and white clouds, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "מה אומר מי ששומע את המנגינה של טוב ה׳?",
+"section": ""
+},
+{
+"id": "hq/oneg-09/a2/p0",
+"en": "old men, men and boys wearing kippot all walking together on a road, no text (everyone)",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "כולם",
+"question": "פרעה אמר שילכו לעבד את ה׳…",
+"section": ""
+},
+{
+"id": "hq/oneg-09/b6",
+"en": "a boy wearing a kippah standing in a green meadow looking up at the sky with a hopeful, determined smile, sun and clouds above, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "מה מבקשים במלים ׳משך עבדך אל רצונך׳?",
+"section": ""
+},
+{
+"id": "hq/oneg-10/b1",
+"en": "a clear spring flowing from a hill and branching into streams that water green fields, orchards and a village in the distance, sun and clouds above, no people, no text",
+"topic": "🌱 מדות טובות – כבוד שבת וענג שבת",
+"caption": "",
+"question": "מה פרוש ׳שבת היא מקור הברכה׳?",
+"section": ""
+},
+{
+"id": "hq/orchim-02/b1",
+"en": "a bearded man in desert robes and a kippah bowing low with a gracious smile before three travelers on a sunny path, only men in this scene, no text",
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"caption": "",
+"question": "למה אברהם השתחוה לפני האורחים?",
+"section": ""
+},
+{
+"id": "hq/orchim-02/b5",
+"en": "a bearded man in desert robes running joyfully toward guests in the foreground, and a calmer man in a kippah standing up politely near a city gate in the background, only men, no text",
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"caption": "",
+"question": "מה לומדים מההבדל בין הריצה של אברהם לקימה של לוט?",
+"section": ""
+},
+{
+"id": "hq/orchim-04/b7",
+"en": "a bearded man in desert robes and a kippah smiling with all his heart as he walks to three travelers, a hand over his chest, sun and white clouds, only men, no text",
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"caption": "",
+"question": "מה היה שונה בחסד של אברהם מחסד רגיל?",
 "section": ""
 },
 {
@@ -392,6 +1064,102 @@
 "section": ""
 },
 {
+"id": "hq/ratzon-10/b2",
+"en": "a boy wearing a kippah climbing a steep hill step by step with a fierce determined smile, hands gripping the rocks, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – רצון וחשק לעבודת ה׳",
+"caption": "",
+"question": "מה פרוש שהאבות נקראו ׳איתנים׳?",
+"section": ""
+},
+{
+"id": "hq/shabbat-01/a8/p0",
+"en": "a dark night sky over rooftops with three small stars close together (three small stars)",
+"topic": "🕯️ הלכות שבת › זמני השבת",
+"caption": "שלושה כוכבים קטנים",
+"question": "במוצאי שבת – מתי השבת יוצאת?",
+"section": ""
+},
+{
+"id": "hq/shabbat-01/a8/p1",
+"en": "a dusky blue sky over rooftops with one single big bright star (one big star)",
+"topic": "🕯️ הלכות שבת › זמני השבת",
+"caption": "כוכב גדול אחד",
+"question": "במוצאי שבת – מתי השבת יוצאת?",
+"section": ""
+},
+{
+"id": "hq/shabbat-01/a8/p2",
+"en": "an orange glowing sky over rooftops just after the sun has set, no stars (just after sunset)",
+"topic": "🕯️ הלכות שבת › זמני השבת",
+"caption": "השמש שקעה",
+"question": "במוצאי שבת – מתי השבת יוצאת?",
+"section": ""
+},
+{
+"id": "hq/shabbat-11/a8/p0",
+"en": "a boy with a kippa on a sidewalk explaining directions with both hands to a man driver leaning out of a car window (explaining)",
+"topic": "🕯️ הלכות שבת › מעשה שבת ולפני עור",
+"caption": "מסביר את הדרך",
+"question": "נהג עוצר בשבת ושואל איך מגיעים למקום. מה עושים?",
+"section": ""
+},
+{
+"id": "hq/shalom-03/a1/p1",
+"en": "two boys wearing kippot sitting together at a table smiling warmly at each other and sharing a book, no text (love and a smile)",
+"topic": "🌱 מדות טובות – שלום וותור",
+"caption": "אהבה וחיוך",
+"question": "שני ילדים יושבים בשקט ואין ריב. מה חסר לשלום?",
+"section": ""
+},
+{
+"id": "hq/shalom-04/b1",
+"en": "an old oak tree beside a desert tent with a low wooden table set with bread and cups for three travelers, bright sun and white clouds, no people, no text",
+"topic": "🌱 מדות טובות – שלום וותור",
+"caption": "",
+"question": "מה שנה ה׳ בדברי שרה כשספר לאברהם?",
+"section": ""
+},
+{
+"id": "hq/shalom-07/b7",
+"en": "a boy wearing a kippah sitting on his bed at sunrise with a window full of morning light, a small wrapped gift box on his lap, a happy smile, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – שלום וותור",
+"caption": "",
+"question": "החג נגמר, ואני רוצה להמשיך את הסכה כל השנה. מה אעשה בבקר?",
+"section": ""
+},
+{
+"id": "hq/shalom-08/b2",
+"en": "a bearded father man wearing a kippah kneeling and gently speaking to two small boys wearing kippot who are holding hands, a warm sunny yard, no text",
+"topic": "🌱 מדות טובות – שלום וותור",
+"caption": "",
+"question": "למה ה׳ עשה מן המחלקת אסור?",
+"section": ""
+},
+{
+"id": "hq/shavuot-05/b6",
+"en": "a boy wearing a kippah standing at a window looking happily at his friend's tall wooden model house, with his own small unfinished model on the table beside him, two boys, no text",
+"topic": "⛰️ שבועות – עמדנו בהר סיני",
+"caption": "",
+"question": "מה הגבול של ״לא תחמד״ בין מה שמתר למה שאסור?",
+"section": ""
+},
+{
+"id": "hq/shema-05/a6/p2",
+"en": "a crowd of men far away waving at a palace, a boy in the corner not looking, no text (others' king)",
+"topic": "👂 קריאת שמע",
+"caption": "מלך של אחרים",
+"question": "לא מספיק לדעת שיש מלך. צריך להכיר שהוא...",
+"section": ""
+},
+{
+"id": "hq/shemot-12/b8",
+"en": "an Israelite man in a simple robe standing at the edge of a city looking calmly at a stormy sky that is slowly clearing, only the one man, no text",
+"topic": "🔥 חמש שמות",
+"caption": "",
+"question": "מה פרוש ׳טרם תיראון מפני ה׳׳ לפי רש״י?",
+"section": ""
+},
+{
 "id": "hq/shemot-48/a8/p1",
 "en": "a building topped with a big golden dome in a desert, no people, no text (golden dome)",
 "topic": "🔥 חמש שמות",
@@ -413,6 +1181,54 @@
 "topic": "📖 שמות",
 "caption": "",
 "question": "היה מעט זהב, והשכינה שרתה. מה אנחנו לומדים מזה?",
+"section": ""
+},
+{
+"id": "hq/shirot-01/a4/p1",
+"en": "a small village at sunrise with a soft orange sky, no people, no text (morning)",
+"topic": "🎶 עשר השירות",
+"caption": "בבוקר",
+"question": "מתי אמרו ישראל את השיר במצרים?",
+"section": ""
+},
+{
+"id": "hq/shirot-07/b1",
+"en": "an old king in ancient robes and a simple gold crown sitting on a rooftop terrace at sunset looking out over hills with a warm grateful face, holding an ancient lyre, no text",
+"topic": "🎶 עשר השירות",
+"caption": "",
+"question": "לפי רש״י, מתי אמר דוד את השירה, ועל מה?",
+"section": ""
+},
+{
+"id": "hq/shirot-08/a8/p2",
+"en": "one man playing a harp alone on a flat stone roof, no text (only the roof)",
+"topic": "🎶 עשר השירות",
+"caption": "רק בגג",
+"question": "היכן היה שיר התודה בירושלים?",
+"section": ""
+},
+{
+"id": "hq/shirot-08/b3",
+"en": "an ancient stone city wall and large gate in Jerusalem with a king in simple gold crown and robes and men in robes standing before it, solemn and joyful faces, no letters, no text",
+"topic": "🎶 עשר השירות",
+"caption": "",
+"question": "מה צריך, לפי המשנה, בין השאר כדי להוסיף על העיר ועל העזרות?",
+"section": ""
+},
+{
+"id": "hq/shirot-09/a6/p1",
+"en": "ancient stone walls and gates of Jerusalem on a hill at dawn, no people, no text (Jerusalem)",
+"topic": "🎶 עשר השירות",
+"caption": "ירושלים",
+"question": "איזו עיר הציל ה׳ בימי חזקיהו?",
+"section": ""
+},
+{
+"id": "hq/shirot-09/b7",
+"en": "a king in ancient robes and a simple gold crown standing on a city wall at dawn, lifting his eyes with a hopeful expression, ancient stone city behind him, no letters, no text",
+"topic": "🎶 עשר השירות",
+"caption": "",
+"question": "מה אמר השל״ה על השירה של חזקיהו?",
 "section": ""
 },
 {
@@ -480,6 +1296,54 @@
 "section": ""
 },
 {
+"id": "hq/siddur-04/b4",
+"en": "a boy wearing a kippah sitting at a desk with open notebooks with blank pages, a friendly boy wearing a kippah sitting beside him pointing at a page, soft evening lamp light, no letters, no text",
+"topic": "🙏 פרקי התפלה",
+"caption": "",
+"question": "מחר אני חושש ממבחן, וחבר מצלח הבטיח לעזר לי. מה כדאי לחשב?",
+"section": ""
+},
+{
+"id": "hq/siddur-07/a6/p2",
+"en": "many men and boys wearing kippot walking from every direction on roads toward a city on a hill, only males, no text (all the Jews in the land)",
+"topic": "🙏 פרקי התפלה",
+"caption": "כל היהודים בארץ",
+"question": "מה מבקשים בברכת ׳תקע בשופר גדול׳?",
+"section": ""
+},
+{
+"id": "hq/siddur-08/b2",
+"en": "a view of the old city of Jerusalem with golden stone walls at sunrise, a few men wearing kippot walking on a path, sun and white clouds, no letters, no text",
+"topic": "🙏 פרקי התפלה",
+"caption": "",
+"question": "את מי מבקשים שה׳ יזכר ב׳יעלה ויבוא׳?",
+"section": ""
+},
+{
+"id": "hq/simcha-02/b2",
+"en": "a boy wearing a kippah handing a glass of water to a younger brother wearing a kippah in a cozy home, both smiling, no text",
+"topic": "🌱 מדות טובות – שמחה",
+"caption": "",
+"question": "לאילו מצוות שיכת השמחה הגדולה לפי ספר חרדים?",
+"section": ""
+},
+{
+"id": "hq/simcha-03/b5",
+"en": "a boy wearing a kippah climbing a steep green hill with determination toward a sunny top, only the one boy in this scene, no text",
+"topic": "🌱 מדות טובות – שמחה",
+"caption": "",
+"question": "מה השכר של מי שעובד קשה לחדש את השמחה?",
+"section": ""
+},
+{
+"id": "hq/simcha-06/b4",
+"en": "a boy wearing a kippah studying at a table with an open book with blank pages, a happy glowing smile and a small drawn heart on his chest, only the one boy in this scene, no letters, no text",
+"topic": "🌱 מדות טובות – שמחה",
+"caption": "",
+"question": "לפי האגלי טל, מה עקר מצות למוד התורה?",
+"section": ""
+},
+{
 "id": "hq/simcha-09/a1/p2",
 "en": "a king in a golden crown waving goodbye from a palace gate at three boys wearing kippot who walk away along a road, no text (come back next year)",
 "topic": "🌱 מדות טובות – שמחה",
@@ -504,6 +1368,14 @@
 "section": ""
 },
 {
+"id": "hq/simcha-30/b2",
+"en": "a long dirt road winding across green hills from a small house in the distance to a calm home with a garden, a pair of worn walking shoes in the foreground, a bright sun and white clouds, no people, no text",
+"topic": "🌱 מדות טובות – שמחה",
+"caption": "",
+"question": "מה התברר כשהמחנכת שאלה ׳איפה את גרה?׳",
+"section": ""
+},
+{
 "id": "hq/sukkotor-03/a3/p0",
 "en": "a grand stone palace with towers, no people, no text (palace)",
 "topic": "🌿 סכות ושמחת תורה – חג האהבה",
@@ -525,6 +1397,38 @@
 "topic": "🌿 סכות ושמחת תורה – חג האהבה",
 "caption": "את העיר הגדולה",
 "question": "מה מקיפים בהקפות של סכות היום?",
+"section": ""
+},
+{
+"id": "hq/tamuz-06/a5/p1",
+"en": "a big bright full moon over the hills of Jerusalem in a calm night sky, no people, no text, no letters (full moon)",
+"topic": "🕯️ משבעה עשר בתמוז עד שבעה דנחמתא",
+"caption": "ירח מלא",
+"question": "איזה ירח ראו בט״ו באב?",
+"section": ""
+},
+{
+"id": "hq/tefila-02/b5",
+"en": "a boy with a kippa standing in a home garden holding a watering can and a small shovel, flower beds around him, a synagogue roof visible down the street",
+"topic": "🙏 הלכות תפלה › הכנות לתפלה",
+"caption": "",
+"question": "גלעד עבד בגנה בבגדים מלכלכים, והמנין כבר מתחיל. מה עדיף?",
+"section": ""
+},
+{
+"id": "hq/tefila-03/a6/p0",
+"en": "a boy with a kippa running fast along a path toward a synagogue building (running)",
+"topic": "🙏 הלכות תפלה › קריאת שמע",
+"caption": "רץ בשביל",
+"question": "יוסי הולך בדרך ומגיע לפסוק הראשון של שמע. מה יעשה?",
+"section": ""
+},
+{
+"id": "hq/tefila-06/a6/p2",
+"en": "a boy with a kippa in bed in pajamas playing with a toy car under the blanket (playing)",
+"topic": "🙏 הלכות תפלה › קריאת שמע על המטה",
+"caption": "משחק במיטה",
+"question": "יוסי כבר קרא שמע בערבית. מה יעשה כשהוא נכנס למטה?",
 "section": ""
 },
 {
@@ -584,11 +1488,59 @@
 "section": ""
 },
 {
+"id": "hq/tehilim-01/b3",
+"en": "a calm view of ancient palace rooftops at night with stars and a full moon, one single lit window high in a tower, no people, no text",
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"caption": "",
+"question": "באיזה דבר היה דוד שונה משאר המלכים לפי הגמרא?",
+"section": ""
+},
+{
+"id": "hq/tehilim-03/a8/p0",
+"en": "a very tall tower rising above small houses, no people, no text (tall)",
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"caption": "גבוה",
+"question": "על מה דוד מתפלא ב׳מה אנוש׳?",
+"section": ""
+},
+{
+"id": "hq/tehilim-03/b7",
+"en": "a small boy wearing a kippah standing in front of a huge mountain range under a big sky, a warm glow around him, calm and happy, only the one boy, no text",
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"caption": "",
+"question": "אני מרגיש קטן מול דברים גדולים. מה אומר המזמור?",
+"section": ""
+},
+{
+"id": "hq/tehilim-05/b6",
+"en": "a boy wearing a kippah holding a prayer book at a window with the morning sun, a fresh excited smile, only the one boy, no text",
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"caption": "",
+"question": "אתה מרגיש שהתפלה בבקר היא כבר הרגל. מה המזמור מלמד?",
+"section": ""
+},
+{
+"id": "hq/tehilim-06/b8",
+"en": "a boy wearing a kippah standing on a hilltop with open arms looking up at a bright sky with soft clouds, a calm confident smile, only the one boy, no text",
+"topic": "📖 מזמורי תהלים – דוד מדבר אתנו",
+"caption": "",
+"question": "מה ההבדל בין ׳ה׳ הושיעה׳ לבין ׳יעננו ביום קראנו׳?",
+"section": ""
+},
+{
 "id": "hq/tehillim-06/a2/p2",
 "en": "Jerusalem and the holy Temple glowing in golden light on a hill, no people, no text (From the holy place)",
 "topic": "🎵 תהלים",
 "caption": "מן הקודש",
 "question": "מאיפה תבוא העזרה?",
+"section": ""
+},
+{
+"id": "hq/tehillim-12/a2/p0",
+"en": "a royal palace with tall towers on a hill, no people, no text (The palace)",
+"topic": "🎵 תהלים",
+"caption": "אל בית המלך",
+"question": "לאן המשורר מתגעגע לבוא?",
 "section": ""
 },
 {
@@ -648,6 +1600,38 @@
 "section": ""
 },
 {
+"id": "hq/torah-02/b4",
+"en": "a group of boys wearing kippot sitting in a classroom, one boy raising his hand with a thoughtful smile, a teacher wearing a kippah asking a question, no letters, no text",
+"topic": "🌱 מדות טובות – אהבת התורה",
+"caption": "",
+"question": "מה הכונה בבטוי ׳מי כאן הלל?׳",
+"section": ""
+},
+{
+"id": "hq/torah-05/a6/p1",
+"en": "a bearded man in ancient robes sitting outside a stone synagogue reading from an open book with blank pages, only the one man in this panel, no letters, no text (reading and learning)",
+"topic": "🌱 מדות טובות – אהבת התורה",
+"caption": "קרא ולמד",
+"question": "מה עשה רבי יוחנן כשהשליט עבר?",
+"section": ""
+},
+{
+"id": "hq/torah-08/a2/p2",
+"en": "dark storm clouds over old stone rooftops with a lightning bolt, no people, no text (big thunder)",
+"topic": "🌱 מדות טובות – אהבת התורה",
+"caption": "רעם גדול",
+"question": "מה שמעו ברחוב באלול?",
+"section": ""
+},
+{
+"id": "hq/torah-08/a8/p2",
+"en": "a bearded elderly man wearing a kippah walking slowly to a synagogue at sunset, wiping a tear and looking back at the setting sun, only the one man in this panel, no text (Elul is ending)",
+"topic": "🌱 מדות טובות – אהבת התורה",
+"caption": "על שאלול נגמר",
+"question": "על מה בכה הזקן בערב ראש השנה?",
+"section": ""
+},
+{
 "id": "hq/treiasar-01/a3/p2",
 "en": "a large ancient walled city with towers seen from far away, no people, no text (To the big city)",
 "topic": "📜 תרי עשר",
@@ -661,6 +1645,30 @@
 "topic": "📜 תרי עשר",
 "caption": "ה׳ חומת אש",
 "question": "מי שומר על ירושלים שאין לה חומה?",
+"section": ""
+},
+{
+"id": "hq/tzniut-10/a6/p0",
+"en": "a large blank dark television screen on a wall in an empty living room, no people, no mannequins, no hands, no faces, no text (blank TV)",
+"topic": "🌷 הלכות צניעות",
+"caption": "מסך טלוויזיה כבוי",
+"question": "במסבה הכתתית מציעות לראות סרט שיש בו קטעים לא צנועים. מה הבחירה הנכונה?",
+"section": ""
+},
+{
+"id": "hq/tzniut-10/a8/p1",
+"en": "a smartphone standing on a table protected by a glowing transparent golden dome like a shield, its screen plain orange, no people, no mannequins, no hands, no faces (shielded phone)",
+"topic": "🌷 הלכות צניעות",
+"caption": "טלפון מוגן בכיפת זהב",
+"question": "חברה אומרת ליעלי: ״סנון לוקח ממך את הבחירה״. מה התשובה הנכונה?",
+"section": ""
+},
+{
+"id": "hq/tzniut-12/b10",
+"en": "a small bouquet of wildflowers in a glass vase beside a neatly folded headscarf on a sunny windowsill overlooking Jerusalem stone houses, no people, no mannequins, no hands, no faces, no text",
+"topic": "🌷 הלכות צניעות",
+"caption": "",
+"question": "מה ראוי לחשב על נשים שהכסוי שלהן אינו משלם?",
 "section": ""
 },
 {
@@ -784,6 +1792,14 @@
 "section": ""
 },
 {
+"id": "hq/yehoshua-14/a2/p2",
+"en": "an old stone city on a high hill with towers, no people, no text (Jerusalem)",
+"topic": "🏹 ספר יהושע",
+"caption": "בירושלים",
+"question": "באיזה מקום באו בני יהודה אל יהושע?",
+"section": ""
+},
+{
 "id": "hq/yehoshuas-07/a1/p1",
 "en": "H: an ancient man crouching inside a tent beside a hidden bundle, looking over his shoulder, no text (Achan)",
 "topic": "📜 יהושע",
@@ -805,6 +1821,134 @@
 "topic": "📜 ישעיהו",
 "caption": "ארמון זהב",
 "question": "מה ה׳ מבטיח לברא?",
+"section": ""
+},
+{
+"id": "hq/yeshayahu-34/a3/p2",
+"en": "a very tall stone tower reaching toward the clouds, no people, no text (A tall tower)",
+"topic": "📜 ישעיהו",
+"caption": "מגדל גבוה",
+"question": "מה ה׳ מבטיח לברא?",
+"section": ""
+},
+{
+"id": "hq/yeshayahu-34/a4/p0",
+"en": "strangers in ancient robes moving into a new stone house while its builder stands outside looking sad, men only, no text (Strangers)",
+"topic": "📜 ישעיהו",
+"caption": "שכנים זרים",
+"question": "מי ישב בבית שאדם בנה?",
+"section": ""
+},
+{
+"id": "hq/zechut-08/b8",
+"en": "a pilot, a sailor and a soldier, men only, standing shoulder to shoulder and looking together toward a sunny horizon with white clouds, a feeling of unity, no text",
+"topic": "🌱 מדות טובות – דן לכף זכות",
+"caption": "",
+"question": "מה מחבר בין כל החילות בצבא?",
+"section": ""
+},
+{
+"id": "hq/zmanim-01/b2",
+"en": "a dusk sky over the hills of Jerusalem with a big bright sun setting on one side and a small thin crescent moon, a thin curved sliver, on the other side",
+"topic": "📅 ראש חדש, ספירת העמר והצומות › ראש חדש",
+"caption": "",
+"question": "למה היו מקריבים בראש חדש שעיר \"לחטאת לה׳\"?",
+"section": ""
+},
+{
+"id": "hq/zmanim-01/b7",
+"en": "a night sky over the stone rooftops of Jerusalem with a big full moon, a complete bright circle, a man with a kippa holding a siddur on a rooftop",
+"topic": "📅 ראש חדש, ספירת העמר והצומות › ראש חדש",
+"caption": "",
+"question": "עד מתי אפשר לברך על הלבנה?",
+"section": ""
+},
+{
+"id": "hq/zmanim-02/b8",
+"en": "an old stone tomb building among the green hills of the Galilee, a man with a kippa praying from a siddur outside, only the one man in this picture",
+"topic": "📅 ראש חדש, ספירת העמר והצומות › ל״ג בעמר",
+"caption": "",
+"question": "איך נכון להתפלל ליד קבר של צדיק?",
+"section": ""
+},
+{
+"id": "hq/zmanim-03/a3/p0",
+"en": "a sunset over the hills of Jerusalem with an orange sun touching the horizon (sunset)",
+"topic": "📅 ראש חדש, ספירת העמר והצומות › דיני הצומות הקלים",
+"caption": "שקיעה",
+"question": "מתי מתחיל צום קל, כמו י״ז בתמוז?",
+"section": ""
+},
+{
+"id": "hq/zrizut-03/b5",
+"en": "a boy wearing a kippah running with equal energy toward a small task, a glass of water on a table, and toward a big task, a large basket, both in one sunny scene, only the one boy, no text",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "",
+"question": "מהו החדוש של ׳הוי רץ למצוה קלה כחמורה׳?",
+"section": ""
+},
+{
+"id": "hq/zrizut-05/a5/p1",
+"en": "a big city with tall stone buildings and busy streets under the sun, no people, no text (in a big city)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "בעיר גדולה",
+"question": "איפה שרתה השכינה, לפי ברכת נח?",
+"section": ""
+},
+{
+"id": "hq/zrizut-07/a1/p0",
+"en": "a boy wearing a kippah strolling slowly with his hands in his pockets along a street toward a synagogue with a Star of David on its front, only the one boy in this panel, no text (walks slowly)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "הולכים לאט",
+"question": "לפי אביי, מה עושים כשהולכים לבית הכנסת?",
+"section": ""
+},
+{
+"id": "hq/zrizut-07/a1/p1",
+"en": "a boy wearing a kippah running briskly with a bright smile along a street toward a synagogue with a Star of David on its front, only the one boy in this panel, no text (runs)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "רצים",
+"question": "לפי אביי, מה עושים כשהולכים לבית הכנסת?",
+"section": ""
+},
+{
+"id": "hq/zrizut-07/a7/p1",
+"en": "a boy wearing a kippah running with a bright smile and one hand on his chest toward a synagogue, only the one boy in this panel, no text (for my own heart)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "בשביל הלב שלי",
+"question": "בשביל מי רצים למצוה?",
+"section": ""
+},
+{
+"id": "hq/zrizut-10/b5",
+"en": "a boy wearing a kippah yawning widely at a desk late at night with a clock showing midnight, only the one boy in this scene, no letters, no text",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "",
+"question": "מה הגר״א למד מ׳עד מתי עצל תשכב׳?",
+"section": ""
+},
+{
+"id": "hq/zrizut-15/a3/p0",
+"en": "a hilltop old stone town with narrow alleys and blue wooden doors under a clear sky, no people, no text (Safed)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "לצפת",
+"question": "לאן היה צריך התלמיד חכם לנסע להתרפא?",
+"section": ""
+},
+{
+"id": "hq/zrizut-15/a3/p2",
+"en": "a calm blue lake with green hills and a small old stone town on its shore, steam rising from a stone pool, no people, no text (Tiberias)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "לטבריה",
+"question": "לאן היה צריך התלמיד חכם לנסע להתרפא?",
+"section": ""
+},
+{
+"id": "hq/zrizut-16/a1/p2",
+"en": "a boy wearing a kippah with cupped hands to his mouth calling hello to a far friend, two boys only, no text (say hello loudly)",
+"topic": "🌱 מדות טובות – זריזות",
+"caption": "לומר שלום בקול רם",
+"question": "מה פרוש ׳להקדים שלום׳?",
 "section": ""
 },
 {
@@ -907,6 +2051,270 @@
 "id": "og/s-fc8c5278942f37",
 "en": "A man in a kippah standing on a rooftop at night looking up at a sky full of stars with a quiet wondering smile",
 "topic": "",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/fatiya",
+"en": "Warm painterly illustration, wide landscape: A palm-lined bank of the Tigris river in Baghdad at dusk, a kabbalist seen from the side in a long dark robe and fez walking slowly along a stone path with a small boy carrying a lantern, old wooden boats on the water, a sky of sun and clouds. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the pic",
+"topic": "הרב יהודה פתייה",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/hanazir",
+"en": "Warm painterly illustration, wide landscape: A Jerusalem terrace in the 1930s with stone walls and a view of the Judean hills, a scholar seen from behind in a long black coat writing at a small wooden table under an olive tree, papers held down by a stone, late sun and clouds. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the picture calm a",
+"topic": "הרב הנזיר",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/levenstein",
+"en": "Warm painterly illustration, wide landscape: A courtyard in Shanghai in 1941, a mashgiach seen from the side in a long dark coat and black hat sitting by a window with an open book, a few boys reading nearby, laundry hanging on bamboo poles and a grey evening sky with sun and clouds. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the picture",
+"topic": "המשגיח רבי יחזקאל לוינשטיין",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/mazuz",
+"en": "Warm painterly illustration, wide landscape: A whitewashed village street on the island of Djerba, Tunisia, in the 1950s, a man seen from behind in a long dark coat and black hat walking past houses with blue doors, a few boys carrying books, palm trees and a bright sun above clouds. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the picture",
+"topic": "הרב מאיר מאזוז",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/montefiore",
+"en": "Warm painterly illustration, wide landscape: A sunny stone road outside Jerusalem in 1860, a man seen from the side in a dark frock coat and top hat walking with a cane beside a stone windmill on a hill, olive terraces below and a bright sky with clouds. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the picture calm and simple (sky, wall or",
+"topic": "סר משה מונטיפיורי",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/moutzafi",
+"en": "Warm painterly illustration, wide landscape: A caravan road from Baghdad in 1935, a man seen from the side in a long robe and cloth turban riding a donkey beside a camel train, sandy desert and distant hills, a bright sun and clouds above. Only men and boys, no women or girls. No text, no letters, no writing anywhere. Keep the right third of the picture calm and simple (sky, wall or landscape) for",
+"topic": "הרב סלמאן מוצפי",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "oggedolim/rav-nissim-gaon",
+"en": "Warm painterly illustration, wide landscape: A scholar in a long white robe and turban, seen from behind, walks the narrow white-walled streets of Kairouan, Tunisia, around the 11th century, a domed mosque in the distance, men and boys carrying lamps and books. Only men and boys, no women or girls. The sky shows only sun and clouds. No text, no letters, no writing anywhere. Keep the right third of",
+"topic": "רב ניסים גאון",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/mishlei-07",
+"en": "A hedge maze shaped like a heart, a boy guarding its gate with a lamp",
+"topic": "משחקי משלי",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-02-c7",
+"en": "a boy in a kippah smiling in a roller coaster car climbing a track in a sunny amusement park, only the one boy, no text",
+"topic": "ספרי לימוד – אחרי המעשים נמשכים הלבבות",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-04-c6",
+"en": "a tiny green sprout, then a taller plant, then a small tree in three pots in a row on a sunny windowsill, no people, no text",
+"topic": "ספרי לימוד – לשמה – לעשות נחת רוח לה׳",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-05-c6",
+"en": "a tall ancient stone gate opening to a road lined with golden wheat fields under a bright sun, no people, no text",
+"topic": "ספרי לימוד – ארבע פסיעות – כמה שוה מצוה לכבוד שמים",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-06-c7",
+"en": "a faraway stone synagogue with a Star of David at the end of a very long winding dirt path through green hills, a nearby small synagogue behind, no people, no text",
+"topic": "ספרי לימוד – הוי זהיר במצוה קלה כבחמורה",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-08-c5",
+"en": "a wooden chest overflowing with shining gold coins in sunlight, no people, no text",
+"topic": "ספרי לימוד – הנני מוכן ומזמן – לפני, בזמן, אחרי",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/lama-09-c7",
+"en": "a boy wearing a kippah running joyfully along a sunny sidewalk carrying a small plain paper bag toward a house door, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – שכר מצוה מצוה – רכבת המצוות",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-08-c8",
+"en": "a boy wearing a kippah jumping out of bed with arms stretched up and a bright smile, a sunrise with a big sun and clouds visible through the window, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – הרגל מעוררת את הלב",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-09-c2",
+"en": "a close view of a neglected field where tall prickly weeds and thistles have taken over the soil between a few dry stalks, warm afternoon light, no people, no text",
+"topic": "ספרי לימוד – שדה העצל",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-10-c8",
+"en": "a boy wearing a kippah sleeping peacefully in his bed with a gentle smile, the moon and soft stars in the window, a glass of water beside the bed, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – השכמה",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-11-c1",
+"en": "a snowy old stone city at dawn with soft white snow covering the rooftops and the narrow stone stairs like a white sheet, no people, warm morning sun and white clouds, no text",
+"topic": "ספרי לימוד – מצוה שבאה לידך – אפלו בשלג",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-12-c9",
+"en": "a bearded elderly man wearing a kippah holding an umbrella over a smaller boy wearing a kippah, both walking happily in the rain along a stone path, sun and white clouds breaking through the grey sky, no text",
+"topic": "ספרי לימוד – בעצמי, בזריזות – הכרכרה, המכתב וערב פסח",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/zrizut-17-c5",
+"en": "H: a bearded rabbi wearing a kippah and a long coat with snow on his shoulders stepping through a doorway into a warm room and handing a small pouch of money to a man wearing a kippah, two men only, no text",
+"topic": "ספרי לימוד – הלואה בשלג – מקימים בזמן",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/hodaya-02-c8",
+"en": "a boy wearing a kippah standing at an open window at sunrise singing with a smile, a golden light in the room, a small notebook with blank pages on the sill, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – השמש שרה",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/hodaya-08-c6",
+"en": "a tired boy wearing a kippah with a hand on his forehead sitting at a desk by a bright window, a cozy home with a lamp, bread and fruit visible behind him, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – ראו בני על מה מתלוננים",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/hodaya-09-c1",
+"en": "H: a bearded man wearing a kippah walking through a narrow old stone street at midday carrying a heavy clay milk jug, doors closed around him, warm sun and white clouds, only the one man in this scene, no text",
+"topic": "ספרי לימוד – מודים על מה שלא קרה",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/hodaya-13-c8",
+"en": "a boy wearing a kippah waking in bed on a bright morning, sitting up and smiling with a hand on his heart, sun and clouds in the window, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – מודה אני בסיביר",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-03-c3",
+"en": "a wide view of the whole earth at sunrise: mountains, a sea, green fields with animals and a small Israeli village with a synagogue marked with a Star of David, a boy wearing a kippah standing on a hilltop with open arms in wonder, only the one boy in this scene, no text",
+"topic": "ספרי לימוד – מה אדיר שמך – מפי עוללים וינקים",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-06-c1",
+"en": "an ancient Jewish king with a crown and white beard, playing a harp (kinor) on a rooftop of ancient Jerusalem at dusk, hands raised in prayer toward the evening sky, no text",
+"topic": "ספרי לימוד – יענך ה׳ ביום צרה – תפלה בשביל אחר",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-09-c5",
+"en": "a young shepherd boy with a kippah and a staff leading a flock of sheep over green Judean hills toward a stream, no text",
+"topic": "ספרי לימוד – לכו נרננה – בואו נשירה יחד",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-10-c1",
+"en": "a long ancient stone staircase with many wide steps rising toward a hilltop walled city in warm sunlight, no people, no text",
+"topic": "ספרי לימוד – שיר המעלות – השירים שעצרו את התהום",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-10-c7",
+"en": "a group of men wearing kippot walking happily together up a stone road toward an ancient walled city on a hill, sun and clouds, no text",
+"topic": "ספרי לימוד – שיר המעלות – השירים שעצרו את התהום",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "bk/tehilim-10-c8",
+"en": "a warm living room where a father wearing a kippah and his two sons wearing kippot sit together peacefully, soft lamp light, no text",
+"topic": "ספרי לימוד – שיר המעלות – השירים שעצרו את התהום",
+"caption": "",
+"question": "",
+"section": ""
+},
+{
+"id": "sp/ki-tavo-4",
+"en": "A joyful procession of Hebrew farmers and boys walking up a road toward a golden city on a hill, each carrying a basket of fruit on his shoulder, in front an ox with gilded horns and a wreath of olive leaves on its head, a man playing a flute. Only men and boys in the picture.",
+"topic": "ספר דברים › פרשת כי תבוא",
+"caption": "עולים לירושלים",
+"question": "",
+"section": ""
+},
+{
+"id": "sp/nitzavim-3",
+"en": "View from above of four long lines of Hebrew men and boys coming from four different directions and meeting at one crossroads: one line with camels from the desert, one from snowy mountains, one coming off wooden sailing ships at the shore, one from a forest. Only men and boys in the picture.",
+"topic": "ספר דברים › פרשת נצבים",
+"caption": "ה' מקבץ אותנו מכל הארצות",
+"question": "",
+"section": ""
+},
+{
+"id": "tiyul/t101",
+"en": "Painterly illustration of a trip place in northern Israel: ציון התנא רבי יהודה בן בבא",
+"topic": "ארץ ישראל › ציון התנא רבי יהודה בן בבא",
 "caption": "",
 "question": "",
 "section": ""

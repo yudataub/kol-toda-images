@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/bereshit-b-07/a8/p0",
+"title": "מלך עם כתר זהב ומעיל סגול ארוך",
+"tags": [
+"מלך",
+"כתר זהב",
+"מעיל סגול",
+"איש",
+"זקן",
+"עומד",
+"בגד לבן",
+"שליט"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a king in a long robe with a simple gold crown, only this one man, no text (אבימלך)"
+},
+{
+"n": 2,
+"id": "hq/bereshit-b-07/a8/p1",
+"title": "איש יושב על אבן בשער עיר חומה",
+"tags": [
+"שער",
+"עיר",
+"חומה",
+"יושב",
+"איש",
+"זקן",
+"אבן",
+"מחשבה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a man in simple robes sitting at the gate of an ancient city, only this one man, no text (עפרון)"
+},
+{
+"n": 3,
+"id": "hq/bereshit-b-07/a8/p2",
+"title": "איש עומד ליד תיבה עץ ומניח יד עליה",
+"tags": [
+"תיבה",
+"עץ",
+"איש",
+"זקן",
+"כותונת ארוכה",
+"שני אנשים",
+"עומד",
+"ספינה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a man in simple robes standing next to a big wooden ark, only this one man, no text (נח)"
+},
+{
+"n": 4,
+"id": "hq/bereshit-b-08/a1/p0",
+"title": "מלך עם כתר ומעיל סגול על מרפסת עיר",
+"tags": [
+"מלך",
+"כתר",
+"מעיל סגול",
+"איש",
+"זקן",
+"מעקה",
+"עיר",
+"בית"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a king in a long robe with a simple crown, only this one man, no text (את המלך)"
+},
+{
+"n": 5,
+"id": "hq/bereshit-b-08/a1/p1",
+"title": "איש צעיר מוביל גמל בחבל לפני עיר",
+"tags": [
+"גמל",
+"איש",
+"משרת",
+"חבל",
+"עיר",
+"תמרים",
+"הליכה",
+"גלימה אפורה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a servant in simple robes leading a camel with a rope, only this one man, no text (את עבדו)"
+},
+{
+"n": 6,
+"id": "hq/bereshit-b-08/a1/p2",
+"title": "איש עם שק כבד על הכתף בדרך במדבר",
+"tags": [
+"סוחר",
+"שק",
+"איש",
+"זקן",
+"דרך",
+"תמרים",
+"הליכה",
+"גלימה אפורה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a merchant in robes carrying heavy sacks, only this one man, no text (את הסוחר)"
+},
+{
+"n": 7,
+"id": "hq/bereshit-b-08/a2/p0",
+"title": "איש לבן מוביל שלושה גמלים במדבר",
+"tags": [
+"גמלים",
+"איש",
+"מדבר",
+"הליכה",
+"כותונת לבנה",
+"חול",
+"שלושה",
+"שמש"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a line of camels walking in the desert, no people, no text (בגמלים)"
+},
+{
+"n": 8,
+"id": "hq/bereshit-b-08/a2/p1",
+"title": "ספינת עץ גדולה עם מפרשים על הים",
+"tags": [
+"ספינה",
+"מפרש",
+"ים",
+"עץ",
+"גלים",
+"בלי אנשים",
+"רוח",
+"מים כחולים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a large wooden sailing ship on the sea, no people, no text (בספינה גדולה)"
+},
+{
+"n": 9,
+"id": "hq/bereshit-b-08/a2/p2",
+"title": "מרכבת עץ עם שני סוסים במדבר",
+"tags": [
+"מרכבה",
+"סוסים",
+"עץ",
+"גלגלים",
+"בלי אנשים",
+"מדבר",
+"חול",
+"רתמה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a wooden chariot with two horses, no people, no text (במרכבה)"
+},
+{
+"n": 10,
+"id": "hq/bereshit-b-08/a3/p0",
+"title": "גמל אחד עומד לבדו במדבר",
+"tags": [
+"גמל",
+"מדבר",
+"חול",
+"בלי אנשים",
+"בודד",
+"שמש",
+"דיונות",
+"אחד"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "one camel standing alone, no people, no text (אחד)"
+},
+{
+"n": 11,
+"id": "hq/bereshit-b-08/a3/p1",
+"title": "שורה ארוכה של גמלים הולכים במדבר",
+"tags": [
+"גמלים",
+"מדבר",
+"שורה",
+"הליכה",
+"חול",
+"דיונות",
+"בלי אנשים",
+"שמש"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "ten camels walking in a line, no people, no text (עשרה)"
+},
+{
+"n": 12,
+"id": "hq/bereshit-b-08/a3/p2",
+"title": "עדר גדול של גמלים מכסה מישור",
+"tags": [
+"גמלים",
+"עדר",
+"מישור",
+"מדבר",
+"חול",
+"הרבה",
+"בלי אנשים",
+"שמש"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a huge herd of camels covering a wide plain, no people, no text (מאה וחמישים)"
+}
+]

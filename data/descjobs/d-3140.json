@@ -1,0 +1,222 @@
+[
+{
+"n": 1,
+"id": "bk/midot-mentor-4",
+"title": "איש צעיר עם זקן קצר וכיפה שחורה מחייך",
+"tags": [
+"איש",
+"אב",
+"כיפה שחורה",
+"זקן",
+"חולצה לבנה",
+"חיוך",
+"רקע פסטל",
+"פנים"
+],
+"topic": "חידוני המידות – הדמות שגדלה",
+"en": "a warm young father about thirty five with a short neat dark beard, black kippa, white shirt (head-and-shoulders portrait, plain pastel background)"
+},
+{
+"n": 2,
+"id": "bk/midot-mentor-5",
+"title": "מלמד עם משקפיים וזקן חום מחזיק ספר קטן",
+"tags": [
+"מלמד",
+"זקן",
+"משקפיים",
+"כובע שחור",
+"ספר",
+"חולצה לבנה",
+"מעיל כהה",
+"רקע פסטל",
+"פנים"
+],
+"topic": "חידוני המידות – הדמות שגדלה",
+"en": "a friendly melamed teacher about forty five with a full brown beard, black hat, glasses, holding a small book, white shirt and dark jacket (head-and-shoulders portrait, plain pastel background)"
+},
+{
+"n": 3,
+"id": "bk/midot-mentor-6",
+"title": "רב מבוגר עם זקן אפור וכובע שחור מחזיק ספר",
+"tags": [
+"רב",
+"זקן",
+"זקן אפור",
+"כובע שחור",
+"מעיל שחור",
+"ספר",
+"חיוך",
+"רקע בהיר",
+"פנים"
+],
+"topic": "חידוני המידות – הדמות שגדלה",
+"en": "a dignified kind rabbi about sixty with a long grey beard, black hat and black long coat, holding a sefer (head-and-shoulders portrait, plain pastel background)"
+},
+{
+"n": 4,
+"id": "bk/midot-mentor-7",
+"title": "רב מבוגר עם זקן לבן ושטריימל מחייך על רקע זהוב",
+"tags": [
+"רבי",
+"זקן לבן",
+"שטריימל",
+"בקישה שחורה",
+"חיוך",
+"רקע זהוב",
+"פנים",
+"חסיד",
+"זקן"
+],
+"topic": "חידוני המידות – הדמות שגדלה",
+"en": "a very old saintly Hasidic Rebbe with a long flowing white beard, wearing a fur shtreimel and a black silk bekishe, glowing gentle smile, golden warm light behind him (head-and-shoulders portrait, pla"
+},
+{
+"n": 5,
+"id": "bk/tefila-palace-ari-hello",
+"title": "גור אריה מצויר עם חולצה כחולה מנופף לשלום",
+"tags": [
+"אריה",
+"גור אריה",
+"חולצה כחולה",
+"זהב",
+"מנופף",
+"חיוך",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט",
+"חיה"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, waving hello"
+},
+{
+"n": 6,
+"id": "bk/tefila-palace-ari-joy",
+"title": "גור אריה קופץ משמחה עם ידיים מורמות וכוכבים",
+"tags": [
+"אריה",
+"גור אריה",
+"שמחה",
+"קפיצה",
+"כוכבים",
+"חולצה כחולה",
+"זהב",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, jumping with joy, paws up"
+},
+{
+"n": 7,
+"id": "bk/tefila-palace-ari-cheer",
+"title": "גור אריה עם אגודל מורם וחיוך מעודד",
+"tags": [
+"אריה",
+"גור אריה",
+"אגודל",
+"חיוך",
+"חולצה כחולה",
+"זהב",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט",
+"עידוד"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, encouraging smile, thumbs up"
+},
+{
+"n": 8,
+"id": "bk/tefila-palace-ari-proud",
+"title": "גור אריה מוחא כפיים בגאווה ועיניו עצומות",
+"tags": [
+"אריה",
+"גור אריה",
+"מחיאות כפיים",
+"גאווה",
+"חולצה כחולה",
+"זהב",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט",
+"שמחה"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, clapping paws proudly"
+},
+{
+"n": 9,
+"id": "bk/tefila-palace-ari-ok",
+"title": "גור אריה מחייך עם כפות ידיים מחוברות",
+"tags": [
+"אריה",
+"גור אריה",
+"חיוך",
+"כפות ידיים",
+"חולצה כחולה",
+"זהב",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט",
+"שמחה"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, happy smile, paws together"
+},
+{
+"n": 10,
+"id": "bk/tefila-palace-ari-grown",
+"title": "אריה בוגר עם רעמה וכתר זהב קטן",
+"tags": [
+"אריה",
+"אריה בוגר",
+"רעמה",
+"כתר זהב",
+"חולצה כחולה",
+"זהב",
+"בלי אנשים",
+"רקע לבן",
+"מסקוט",
+"מלך"
+],
+"topic": "מסע אל ארמון המלך – ארי גור האריה",
+"en": "Cute cartoon lion cub mascot in royal blue vest with gold trim, white background, grown young lion with full mane and small golden crown"
+},
+{
+"n": 11,
+"id": "bk/kolt-booklet-01",
+"title": "ילד עם כיפה עומד על גבעה בזריחה וזרועותיו פתוחות",
+"tags": [
+"ילד",
+"כיפה",
+"גבעה",
+"זריחה",
+"נוף",
+"עמק",
+"עצי זית",
+"פרחים"
+],
+"topic": "קול תודה – הכוח העצום של החוויה",
+"en": "a boy with a kippah standing on a hilltop at sunrise, eyes wide with wonder, arms slightly open, valley below"
+},
+{
+"n": 12,
+"id": "bk/kolt-booklet-02",
+"title": "ילד עם כיפה צובע גדר בצבע ורוד ברחוב ירושלמי",
+"tags": [
+"ילד",
+"כיפה",
+"צובע",
+"גדר",
+"רחוב",
+"פרחים",
+"סלע",
+"ירושלים",
+"אנשים"
+],
+"topic": "קול תודה – לצבוע את החיים בוורוד",
+"en": "a cheerful Jerusalem street at morning, a boy with a kippah smiling while painting a fence in soft pink colors, flowers around"
+}
+]

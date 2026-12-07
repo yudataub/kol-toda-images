@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/yechezkel-10/a4/p0",
+"title": "ילד הולך אחרי אביו בדרך עפר",
+"tags": [
+"ילד",
+"ילד קטן",
+"אבא",
+"דרך",
+"עפר",
+"הליכה",
+"גבעות",
+"שדה"
+],
+"topic": "📜 יחזקאל",
+"en": "a boy in ancient robes walking behind his father on the same dusty road, no text (Like his father)"
+},
+{
+"n": 2,
+"id": "hq/yechezkel-10/a4/p1",
+"title": "ילד עומד בצומת דרכים ובוחר בדרך אחרת מאביו",
+"tags": [
+"ילד",
+"ילד קטן",
+"צומת",
+"דרך",
+"איש",
+"הליכה",
+"גבעות",
+"בחירה"
+],
+"topic": "📜 יחזקאל",
+"en": "a boy in ancient robes stopping at a fork in the road and choosing the other path while his father walks away on the first path, no text (Saw and did not do)"
+},
+{
+"n": 3,
+"id": "hq/yechezkel-10/a4/p2",
+"title": "ילד עם חבילה על גבו יוצא מבית אבן",
+"tags": [
+"ילד",
+"ילד קטן",
+"חבילה",
+"בית אבן",
+"דלת",
+"יציאה",
+"דרך",
+"תרמיל"
+],
+"topic": "📜 יחזקאל",
+"en": "a boy in ancient robes leaving a stone house with a bundle on his back, no text (Leaves home)"
+},
+{
+"n": 4,
+"id": "hq/yechezkel-10/a5/p0",
+"title": "זקן עם זקן לבן מחזיק זוג סנדלים קטנים בדאגה",
+"tags": [
+"זקן",
+"סנדלים",
+"איש",
+"חצר",
+"בית אבן",
+"דאגה",
+"חלוק כחול",
+"אבא"
+],
+"topic": "📜 יחזקאל",
+"en": "an old man standing in a courtyard holding his young son's small sandals with a worried face, no text (Father judged for son)"
+},
+{
+"n": 5,
+"id": "hq/yechezkel-10/a5/p1",
+"title": "ילד עומד לבדו בחצר ומחזיק מעיל כבד של אביו",
+"tags": [
+"ילד",
+"ילד קטן",
+"מעיל",
+"חצר",
+"בית אבן",
+"לבד",
+"כביסה",
+"אבא"
+],
+"topic": "📜 יחזקאל",
+"en": "a boy standing alone in an empty courtyard holding his father's heavy cloak that he cannot lift, no text (Son judged for father)"
+},
+{
+"n": 6,
+"id": "hq/yechezkel-10/a5/p2",
+"title": "אב ובנו עומדים כל אחד ליד מאזניים עם כלי עבודה",
+"tags": [
+"מאזניים",
+"אב",
+"בן",
+"אנשים",
+"כלים",
+"שוק",
+"משקלות",
+"שני אנשים"
+],
+"topic": "📜 יחזקאל",
+"en": "a father and his grown son each standing before his own wooden balance scale with his own tools, no text (Each by his deeds)"
+},
+{
+"n": 7,
+"id": "hq/yechezkel-10/a6/p0",
+"title": "איש שוטף ידיים באגן אבן בשמש הבוקר ומחייך",
+"tags": [
+"איש",
+"אגן אבן",
+"מים",
+"שוטף ידיים",
+"בוקר",
+"כד",
+"שמש",
+"מחייך"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes washing his hands at a stone basin in the morning sun, smiling, no text (Fresh start)"
+},
+{
+"n": 8,
+"id": "hq/yechezkel-10/a6/p1",
+"title": "איש יושב עם ראש שפוף בחדר אבן חשוך",
+"tags": [
+"איש",
+"יושב",
+"חדר חשוך",
+"אבן",
+"ראש שפוף",
+"כלא",
+"אור",
+"עצוב"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes sitting with his head down in a dim stone room, no text (Punished for the past)"
+},
+{
+"n": 9,
+"id": "hq/yechezkel-10/a6/p2",
+"title": "איש יושב על ספסל אבן ליד שער סגור וסופר אבנים",
+"tags": [
+"איש",
+"ספסל אבן",
+"שער",
+"אבנים",
+"סופר",
+"ימים",
+"המתנה",
+"דלת עץ"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes sitting on a stone bench by a closed gate with a row of many small stones counting the days, no text (Waits many years)"
+},
+{
+"n": 10,
+"id": "hq/yechezkel-10/a7/p0",
+"title": "איש נופל ומועד על שביל סלעי בהרים",
+"tags": [
+"איש",
+"נופל",
+"סלעים",
+"שביל",
+"הרים",
+"מדרון",
+"עפר",
+"הליכה"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes stumbling and falling on a rocky path, no text (Fall)"
+},
+{
+"n": 11,
+"id": "hq/yechezkel-10/a7/p1",
+"title": "אב עומד בפתח בית אבן בשקיעה ומביט לאורך הדרך",
+"tags": [
+"אב",
+"איש",
+"פתח",
+"בית אבן",
+"שקיעה",
+"דרך",
+"המתנה",
+"שמש"
+],
+"topic": "📜 יחזקאל",
+"en": "a father in ancient robes standing at the doorway of a stone house at sunset looking down the road, waiting warmly, no text (Come back and live)"
+},
+{
+"n": 12,
+"id": "hq/yechezkel-10/a7/p2",
+"title": "איש מסתתר מאחורי חומת אבן גדולה",
+"tags": [
+"איש",
+"מסתתר",
+"חומת אבן",
+"אבנים",
+"שקט",
+"קיר",
+"חבוי",
+"מבט"
+],
+"topic": "📜 יחזקאל",
+"en": "a man in ancient robes hiding behind a large stone wall, no text (Hide)"
+}
+]

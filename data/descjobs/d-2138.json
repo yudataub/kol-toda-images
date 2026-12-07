@@ -1,0 +1,202 @@
+[
+{
+"n": 1,
+"id": "hq/yehoshua-11/a8/p1",
+"title": "משכן באוהל גדול בחצר מוקפת יריעות ושני אנשים וילד",
+"tags": [
+"משכן",
+"אוהל",
+"חצר",
+"יריעות",
+"איש",
+"ילד",
+"גבעה",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a tent-like sanctuary courtyard with a curtain fence on a hill, no people, no text (Shiloh)"
+},
+{
+"n": 2,
+"id": "hq/yehoshua-11/a8/p2",
+"title": "עיר עתיקה מוקפת חומה עם דקלים ושלושה אנשים",
+"tags": [
+"עיר",
+"חומה",
+"שער",
+"דקל",
+"בתים",
+"איש",
+"מישור",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an ancient walled city with palm trees in a flat plain, no people, no text (Jericho)"
+},
+{
+"n": 3,
+"id": "hq/yehoshua-12/a1/p0",
+"title": "פתח מערה חשוכה בצלע הר סלעי",
+"tags": [
+"מערה",
+"סלע",
+"הר",
+"שביל",
+"אבן",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a dark cave opening in a rocky hillside with a path leading to it, no people, no text (cave)"
+},
+{
+"n": 4,
+"id": "hq/yehoshua-12/a1/p1",
+"title": "יער עבות עם עצים גבוהים",
+"tags": [
+"יער",
+"עצים",
+"עלים",
+"שביל",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a thick dark forest with tall trees, no people, no text (forest)"
+},
+{
+"n": 5,
+"id": "hq/yehoshua-12/a1/p2",
+"title": "אוהלים במחנה מדברי עם שמיים כחולים",
+"tags": [
+"אוהל",
+"מדבר",
+"מחנה",
+"חול",
+"עננים",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a big tent in a desert camp, no people, no text (big tent)"
+},
+{
+"n": 6,
+"id": "hq/yehoshua-12/a2/p0",
+"title": "ערימת ענפים יבשים לפני פתח מערה",
+"tags": [
+"ענפים",
+"מערה",
+"סלע",
+"איש",
+"ילד",
+"עצים",
+"שביל",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a pile of dry branches in front of a cave, no people, no text (dry branches)"
+},
+{
+"n": 7,
+"id": "hq/yehoshua-12/a2/p1",
+"title": "אבנים עגולות גדולות לפני פתח מערה ושני אנשים",
+"tags": [
+"אבנים",
+"מערה",
+"סלע",
+"איש",
+"ילד",
+"הר",
+"עצים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "big round boulders rolled in front of a cave entrance in a rocky hill, no people, no text (big stones)"
+},
+{
+"n": 8,
+"id": "hq/yehoshua-12/a2/p2",
+"title": "ערמת חול ועפר לפני מערה ואיש עומד לידה",
+"tags": [
+"חול",
+"עפר",
+"מערה",
+"סלע",
+"איש",
+"הר",
+"עצים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a heap of sand and dust in front of a cave, no people, no text (sand)"
+},
+{
+"n": 9,
+"id": "hq/yehoshua-12/a3/p0",
+"title": "עיר עתיקה גדולה על גבעה עם בתי אבן וחומה",
+"tags": [
+"עיר",
+"בתים",
+"חומה",
+"גבעה",
+"אבן",
+"מגדל",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a big ancient hilltop city with stone houses, no people, no text (Gibeon)"
+},
+{
+"n": 10,
+"id": "hq/yehoshua-12/a3/p1",
+"title": "עיירה קטנה מתחת להר סלעי ובו מערה",
+"tags": [
+"עיירה",
+"בתים",
+"מערה",
+"הר",
+"סלע",
+"שביל",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a small ancient town below a rocky hill with a dark cave in it, no people, no text (Makkedah)"
+},
+{
+"n": 11,
+"id": "hq/yehoshua-12/a3/p2",
+"title": "עיר שקטה על מדרון הר עם עצי זית",
+"tags": [
+"עיר",
+"בתים",
+"זית",
+"עצים",
+"מדרון",
+"הר",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a quiet ancient town on a mountain slope with olive trees, no people, no text (Hebron)"
+},
+{
+"n": 12,
+"id": "hq/yehoshua-12/a4/p0",
+"title": "ילד קטן עומד ליד אוהל עם מנורה ומזרנים בלילה",
+"tags": [
+"אוהל",
+"מנורה",
+"מזרן",
+"לילה",
+"כוכבים",
+"ילד",
+"שינה",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "quiet camp with sleeping mats inside a tent at night, no people, no text (rest)"
+}
+]

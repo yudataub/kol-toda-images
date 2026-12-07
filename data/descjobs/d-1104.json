@@ -1,0 +1,199 @@
+[
+{
+"n": 1,
+"id": "hq/noraim-05/a2/p1",
+"title": "ילד עם כיפה אוכל כריך במטבח בצהריים, שעון מראה שתים עשרה",
+"tags": [
+"ילד",
+"כיפה",
+"כריך",
+"מטבח",
+"שעון",
+"צהריים",
+"אוכל",
+"צום",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "a boy with a kippa sitting at a kitchen table at midday eating a sandwich, a wall clock showing twelve (eats at noon)"
+},
+{
+"n": 2,
+"id": "hq/noraim-05/a2/p2",
+"title": "ילד עם כיפה אוכל ארוחת בוקר מוקדם, שעון מראה שבע",
+"tags": [
+"ילד",
+"כיפה",
+"ארוחת בוקר",
+"שעון",
+"בוקר",
+"אוכל",
+"צום",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "a boy with a kippa eating breakfast early in the morning, a wall clock showing seven (eats at seven)"
+},
+{
+"n": 3,
+"id": "hq/noraim-05/a3/p0",
+"title": "ילד עם כיפה שוטף ידיים מלוכלכות בבוץ ליד כיור",
+"tags": [
+"ילד",
+"כיפה",
+"ידיים",
+"בוץ",
+"כיור",
+"שוטף",
+"רחיצה",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "a boy with a kippa washing muddy hands at a sink (washing mud)"
+},
+{
+"n": 4,
+"id": "hq/noraim-05/a3/p1",
+"title": "תא מקלחת עם מים זורמים ומגבת תלויה",
+"tags": [
+"מקלחת",
+"מים",
+"מגבת",
+"רחיצה",
+"אמבטיה",
+"יום הכפורים",
+"בלי אנשים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "a shower stall with running water and a towel hanging nearby, no people (shower)"
+},
+{
+"n": 5,
+"id": "hq/noraim-05/a3/p2",
+"title": "ילד עם כיפה שוטף את פיו במים מכוס ליד כיור",
+"tags": [
+"ילד",
+"כיפה",
+"שוטף פה",
+"כוס",
+"מים",
+"כיור",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "a boy with a kippa rinsing his mouth with water from a cup at a sink (rinsing mouth)"
+},
+{
+"n": 6,
+"id": "hq/noraim-05/a4/p0",
+"title": "מים נשפכים מנטלה על כל כף ידו של איש עד פרק היד",
+"tags": [
+"נטלה",
+"מים",
+"יד",
+"פרק היד",
+"נטילת ידיים",
+"שרוול לבן",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "water poured from a two-handled washing cup over a man's whole hand up to the wrist, the white sleeve of his shirt visible (whole hand)"
+},
+{
+"n": 7,
+"id": "hq/noraim-05/a4/p1",
+"title": "מים נשפכים מנטלה רק על אצבעות היד",
+"tags": [
+"נטלה",
+"מים",
+"אצבעות",
+"יד",
+"נטילת ידיים",
+"שרוול לבן",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "water poured from a two-handled washing cup over only the fingers of a man's hand, the white sleeve of his shirt visible (fingers only)"
+},
+{
+"n": 8,
+"id": "hq/noraim-05/a4/p2",
+"title": "מים נשפכים מנטלה על כל הזרוע עד המרפק",
+"tags": [
+"נטלה",
+"מים",
+"זרוע",
+"מרפק",
+"נטילת ידיים",
+"יד",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › שאר הענויים",
+"en": "water poured from a two-handled washing cup over a man's whole arm up to the elbow (up to elbow)"
+},
+{
+"n": 9,
+"id": "hq/noraim-05/a5/p0",
+"title": "איש בטלית דופק באגרופו על שולחן עץ",
+"tags": [
+"איש",
+"טלית",
+"כיפה",
+"אגרוף",
+"שולחן",
+"דופק",
+"יום הכפורים",
+"וידוי"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › הלכות יום הכפורים",
+"en": "a man with a kippa and tallit banging his fist on a wooden table (on table)"
+},
+{
+"n": 10,
+"id": "hq/noraim-05/a5/p1",
+"title": "איש בטלית מקיש באגרופו על סידור סגור",
+"tags": [
+"איש",
+"טלית",
+"כיפה",
+"אגרוף",
+"סידור",
+"מקיש",
+"יום הכפורים",
+"וידוי"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › הלכות יום הכפורים",
+"en": "a man with a kippa and tallit tapping his fist on a closed prayer book (on book)"
+},
+{
+"n": 11,
+"id": "hq/noraim-05/a5/p2",
+"title": "איש בטלית לבנה מכה קלות על לבו בראש מורכן",
+"tags": [
+"איש",
+"טלית לבנה",
+"כיפה",
+"מכה על החזה",
+"לב",
+"וידוי",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › הלכות יום הכפורים",
+"en": "a man with a kippa and white tallit gently tapping his fist on his chest over his heart, head slightly bowed (on chest)"
+},
+{
+"n": 12,
+"id": "hq/noraim-05/a6/p0",
+"title": "אבא ובן בכיפות לבנות ובבגדים לבנים נקיים",
+"tags": [
+"אבא",
+"בן",
+"כיפה לבנה",
+"בגדים לבנים",
+"חולצה לבנה",
+"יום הכפורים"
+],
+"topic": "🎺 ראש השנה ויום הכפורים › הלכות יום הכפורים",
+"en": "a father and son with white kippot dressed in clean white shirts and white clothes (white)"
+}
+]

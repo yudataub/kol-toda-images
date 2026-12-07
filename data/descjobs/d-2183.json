@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/yehoshuas-13/a6/p1",
+"title": "ארון עץ פתוח מלא מטבעות זהב וקטעי כסף",
+"tags": [
+"זהב",
+"כסף",
+"מטבעות",
+"ארגז",
+"אוצר",
+"עץ",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a chest of gold coins and silver bars, no people, no text (Silver and gold)"
+},
+{
+"n": 2,
+"id": "hq/yehoshuas-13/a6/p2",
+"title": "עדר כבשים גדול על צלע גבעה",
+"tags": [
+"כבשים",
+"עדר",
+"גבעה",
+"צמר",
+"שדה",
+"מרעה",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a big flock of sheep on a hillside, no people, no text (A big flock)"
+},
+{
+"n": 3,
+"id": "hq/yehoshuas-13/a7/p0",
+"title": "שלושה שתילים קטנים בשורה בשדה",
+"tags": [
+"שתיל",
+"צמח",
+"שדה",
+"אדמה",
+"שמש",
+"שורה",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "three small seedlings in a row growing in a field, no people, no text (Thirty years)"
+},
+{
+"n": 4,
+"id": "hq/yehoshuas-13/a7/p1",
+"title": "אלון עתיק עם גזע ענק ועלווה ירוקה",
+"tags": [
+"אלון",
+"גזע",
+"עץ",
+"עלווה",
+"ענף",
+"גבעה",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "an enormous ancient oak tree with a huge trunk, no people, no text (Seventy years)"
+},
+{
+"n": 5,
+"id": "hq/yehoshuas-13/a7/p2",
+"title": "עץ זית בודד עם שורשים עבים על גבעה",
+"tags": [
+"זית",
+"עץ זית",
+"שורשים",
+"עץ",
+"גבעה",
+"עלים",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a mature olive tree with thick roots standing alone on a hill, no people, no text (Forty-five years)"
+},
+{
+"n": 6,
+"id": "hq/yehoshuas-13/a8/p0",
+"title": "הרים עם בתי אבן ומדרגות של זיתים",
+"tags": [
+"בתי אבן",
+"מדרגות",
+"זיתים",
+"הרים",
+"כפר",
+"דרך",
+"עיר",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a hill range with ancient stone houses and olive terraces, the old town of Hebron, no people, no text (The Hebron hills)"
+},
+{
+"n": 7,
+"id": "hq/yehoshuas-13/a8/p1",
+"title": "הר סלעי עם מזבח אבנים וגחלים על הפסגה",
+"tags": [
+"הר",
+"מזבח",
+"אבנים",
+"גחלים",
+"סלע",
+"קרן אור",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a rocky mountain with an altar of stones on its peak, no people, no text (Mount Ebal)"
+},
+{
+"n": 8,
+"id": "hq/yehoshuas-13/a8/p2",
+"title": "צוק ירוק מעל הים עם סלעים",
+"tags": [
+"צוק",
+"ים",
+"הר",
+"סלעים",
+"ירוק",
+"שמיים",
+"בלי אנשים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a green mountain ridge over the sea with cliffs, no people, no text (Mount Carmel)"
+},
+{
+"n": 9,
+"id": "hq/yehoshuas-14/a1/p0",
+"title": "איש עם שלושה ילדים בשדה ליד עיירה על גבעה",
+"tags": [
+"איש",
+"ילדים",
+"שדה",
+"עיר",
+"בתי אבן",
+"גבעות",
+"שמש",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a wide southern land of hills, plains and many stone towns under a warm sun, no people, no text (Judah)"
+},
+{
+"n": 10,
+"id": "hq/yehoshuas-14/a1/p1",
+"title": "איש עם שלושה ילדים ליד אגם בין גבעות ירוקות",
+"tags": [
+"איש",
+"ילדים",
+"אגם",
+"מים",
+"גבעות",
+"שדה",
+"עצים",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "green northern hills and a quiet lake with small farms, no people, no text (Zebulun and Issachar)"
+},
+{
+"n": 11,
+"id": "hq/yehoshuas-14/a1/p2",
+"title": "איש וילדים על שפת ים עם מטעי זיתים",
+"tags": [
+"ים",
+"זיתים",
+"עצים",
+"ילדים",
+"איש",
+"כפר",
+"גבעות",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "a coastal strip of olive groves near the sea with a few villages, no people, no text (Asher and Naphtali)"
+},
+{
+"n": 12,
+"id": "hq/yehoshuas-14/a2/p0",
+"title": "זקן עם זקן לבן ומעיל כחול עומד על הר",
+"tags": [
+"זקן",
+"זקן לבן",
+"הר",
+"גלימה",
+"כחול",
+"עיר",
+"יהושע"
+],
+"topic": "📜 יהושע",
+"en": "an elderly leader with a white beard in ancient robes and a simple head cloth (Joshua) standing on a hill, no text (Joshua)"
+}
+]

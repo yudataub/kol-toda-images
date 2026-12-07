@@ -128,7 +128,11 @@ function search({query = "", kind = "scene", no_women = false, no_text = false, 
 const rec = it => ({id: it.id, title: it.t || it.en.slice(0, 80), tags: it.g, desc: it.d || undefined, topic: it.p || undefined,
                     women: it.w ? true : undefined, has: (it.h && it.h.length) ? it.h : undefined, kind: {s: "scene", p: "panel", t: "triptych"}[it.k]});
 const TOOLS = {search_images: i => search(i || {}), image_info: i => BY[(i || {}).id] ? {...rec(BY[i.id]), english: BY[i.id].en, quiz: BY[i.id].q || undefined} : {error: "אין תמונה כזו"}};
-const READY = fetch("lib.json").then(r => r.json()).then(j => { D = j; j.items.forEach(it => BY[it.id] = it); $("load").textContent = j.items.length.toLocaleString("he") + " תמונות נטענו ✓"; });
+// lib.json + the detailed descriptions (docs/desc/N.json, split off on 7.12.2026 – lib.json alone was near GitHub's 100MB limit)
+const READY = fetch("lib.json").then(r => r.json()).then(j => { D = j; j.items.forEach(it => BY[it.id] = it);
+  return Promise.all(Array.from({length: j.desc_shards || 0}, (_, n) => fetch("desc/" + n + ".json").then(r => r.ok ? r.json() : {}).catch(() => ({}))));
+}).then(shards => { for (const sh of shards) for (const id in sh) { const it = BY[id]; if (it) { it.d = sh[id]; it.x.push(Object.keys(toks(sh[id])).join(" ")); } }
+  $("load").textContent = D.items.length.toLocaleString("he") + " תמונות נטענו ✓"; });
 
 // ---- answers: a little markdown; [title](img:id) becomes a picture card
 function marks(it) { const m = [it.w ? "יש נשים" : "", (it.h || []).includes("text") ? "יש כתב" : "", (it.h || []).includes("statue") ? "פסל" : ""].filter(Boolean);

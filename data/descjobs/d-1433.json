@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/shemot-14/a7/p1",
+"title": "ארץ שטוחה תחת שמיים שחורים עם קווי בתים ואוהלים",
+"tags": [
+"חושך",
+"שמיים שחורים",
+"בתים",
+"אוהלים",
+"בלי אנשים",
+"לילה",
+"ארץ שטוחה",
+"צללית"
+],
+"topic": "🔥 חמש שמות",
+"en": "a flat land under a completely black sky, only faint outlines of houses, no people, no text (darkness)"
+},
+{
+"n": 2,
+"id": "hq/shemot-14/a7/p2",
+"title": "אבני ברד לבנות שוכבות על שדה ירוק",
+"tags": [
+"ברד",
+"אבני ברד",
+"שדה ירוק",
+"בלי אנשים",
+"עשב",
+"לבן",
+"גבעות",
+"שמיים"
+],
+"topic": "🔥 חמש שמות",
+"en": "white hailstones lying on green fields, no people, no text (hail)"
+},
+{
+"n": 3,
+"id": "hq/shemot-14/a8/p0",
+"title": "צפרדעים ירוקות יושבות על מיטת עץ בתוך חדר אבן",
+"tags": [
+"צפרדעים",
+"מיטה",
+"שמיכה",
+"חדר אבן",
+"חלון",
+"איש",
+"כיסא עץ",
+"בית"
+],
+"topic": "🔥 חמש שמות",
+"en": "green frogs sitting on a simple wooden bed with a blanket in an ancient bedroom, no people, no text (frogs on the bed)"
+},
+{
+"n": 4,
+"id": "hq/shemot-14/a8/p1",
+"title": "צפרדעים ירוקות יושבות על צוקי הר סלעי",
+"tags": [
+"צפרדעים",
+"הר",
+"סלעים",
+"בלי אנשים",
+"צמחייה",
+"שמיים",
+"אבן",
+"טיפוס"
+],
+"topic": "🔥 חמש שמות",
+"en": "green frogs sitting on a rocky mountain top, no people, no text (mountain)"
+},
+{
+"n": 5,
+"id": "hq/shemot-14/a8/p2",
+"title": "גלי ים מתנפצים על חוף חולי בלי צפרדעים",
+"tags": [
+"ים",
+"גלים",
+"חוף",
+"חול",
+"בלי אנשים",
+"מים",
+"אבנים",
+"שמיים"
+],
+"topic": "🔥 חמש שמות",
+"en": "waves of the sea at the shore with no frogs, no people, no text (sea)"
+},
+{
+"n": 6,
+"id": "hq/shemot-15/a1/p0",
+"title": "שני סוסים חומים מושכים מרכבה עם ילד עומד לידם",
+"tags": [
+"סוסים",
+"מרכבה",
+"ילד קטן",
+"ילד",
+"רתמה",
+"ארגז",
+"חום",
+"מסע"
+],
+"topic": "🔥 חמש שמות",
+"en": "brown horses pulling an ancient chariot, no people, no text (horses and chariots)"
+},
+{
+"n": 7,
+"id": "hq/shemot-15/a1/p1",
+"title": "בגדי צמר מקופלים בצבעים פשוטים על שולחן עץ ליד איש עם זקן",
+"tags": [
+"בגדים",
+"צמר",
+"שולחן עץ",
+"מטפחות",
+"איש",
+"זקן",
+"בדים",
+"צבעים"
+],
+"topic": "🔥 חמש שמות",
+"en": "folded woolen garments in plain colors stacked on a wooden table, no people, no text (wool clothes)"
+},
+{
+"n": 8,
+"id": "hq/shemot-15/a1/p2",
+"title": "כוסות כסף וקערות זהב נוצצות על שולחן עץ ליד איש עם זקן",
+"tags": [
+"כלי כסף",
+"כלי זהב",
+"כוסות",
+"קערות",
+"שולחן עץ",
+"איש",
+"זקן",
+"נוצץ"
+],
+"topic": "🔥 חמש שמות",
+"en": "silver cups and golden bowls shining on a wooden table, no people, no text (silver and gold vessels)"
+},
+{
+"n": 9,
+"id": "hq/shemot-15/a2/p0",
+"title": "שמש זורחת מעל ארץ שטוחה עם עצי תמר",
+"tags": [
+"בוקר",
+"שמש",
+"שקיעה",
+"עצי תמר",
+"שדה",
+"שמיים",
+"זריחה",
+"בלי אנשים"
+],
+"topic": "🔥 חמש שמות",
+"en": "a bright sunrise over a flat land with palm trees, no people, no text (morning)"
+},
+{
+"n": 10,
+"id": "hq/shemot-15/a2/p1",
+"title": "שמש בהירה בצהריים מעל מדבר בשמיים בהירים",
+"tags": [
+"צהריים",
+"שמש",
+"מדבר",
+"חול",
+"דיונות",
+"איש",
+"שמיים",
+"חם"
+],
+"topic": "🔥 חמש שמות",
+"en": "a bright midday sun high in a cloudless sky over a desert, no people, no text (noon)"
+},
+{
+"n": 11,
+"id": "hq/shemot-15/a2/p2",
+"title": "ירח מלא מאיר בלילה מעל כפר בתים שטוחים",
+"tags": [
+"לילה",
+"ירח",
+"חצות",
+"כפר",
+"בתים שטוחים",
+"איש",
+"שמיים כהים",
+"כוכבים"
+],
+"topic": "🔥 חמש שמות",
+"en": "a dark night sky with a bright full moon high above an ancient village of flat-roofed houses, no people, no text (midnight)"
+},
+{
+"n": 12,
+"id": "hq/shemot-15/a3/p0",
+"title": "כלב חום ולבן עומד בחוץ ונובח בקול רם",
+"tags": [
+"כלב",
+"נביחה",
+"מדבר",
+"גבעות",
+"בלי אנשים",
+"פה פתוח",
+"חוץ",
+"שמיים"
+],
+"topic": "🔥 חמש שמות",
+"en": "a dog standing outdoors barking loudly with its mouth wide open, no people, no text (barking dog)"
+}
+]

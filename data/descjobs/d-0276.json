@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/bereshit-b-12/a8/p0",
+"title": "איש מזוקן וילד ליד צלחת עם בשר ולחם",
+"tags": [
+"צלחת",
+"בשר",
+"לחם",
+"אוכל",
+"איש",
+"ילד",
+"בראשית",
+"אוהל"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a plate of tasty roasted meat and bread, no people, no text (אוכל טעים)"
+},
+{
+"n": 2,
+"id": "hq/bereshit-b-12/a8/p1",
+"title": "שני נערים ליד ערימת אבנים גדולות בשדה",
+"tags": [
+"אבנים",
+"אבן גדולה",
+"סלע",
+"ילד",
+"ילדים",
+"בראשית",
+"שדה",
+"ערימה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a pile of big grey stones, no people, no text (אבנים גדולות)"
+},
+{
+"n": 3,
+"id": "hq/bereshit-b-12/a8/p2",
+"title": "איש מזוקן בגלימה ירוקה ליד ענף עלים",
+"tags": [
+"עלים",
+"ענף",
+"איש",
+"גלימה",
+"זקן",
+"בראשית",
+"שדה",
+"ירוק"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a handful of green leaves, no people, no text (עלים)"
+},
+{
+"n": 4,
+"id": "hq/bereshit-b-13/a1/p0",
+"title": "כר לבן רך על הקרקע במדבר בין סלעים",
+"tags": [
+"כר",
+"כרית",
+"סלעים",
+"מדבר",
+"הרים",
+"בראשית",
+"בלי אנשים",
+"שיח"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a soft white pillow on the ground, no people, no text (כר רך)"
+},
+{
+"n": 5,
+"id": "hq/bereshit-b-13/a1/p1",
+"title": "אבן שטוחה וסדין מקופל על הקרקע במדבר",
+"tags": [
+"אבן",
+"שמיכה",
+"סדין",
+"שיח",
+"מדבר",
+"הרים",
+"בראשית",
+"בלי אנשים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a flat grey stone used as a pillow, a blanket beside it, no people, no text (אבן)"
+},
+{
+"n": 6,
+"id": "hq/bereshit-b-13/a1/p2",
+"title": "תרמיל עור חום עם שמיכה מגולגלת על הקרקע",
+"tags": [
+"תרמיל",
+"תרמיל עור",
+"שמיכה מגולגלת",
+"מדבר",
+"הרים",
+"בראשית",
+"בלי אנשים",
+"שיח"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a traveler's leather backpack on the ground, no people, no text (תרמיל)"
+},
+{
+"n": 7,
+"id": "hq/bereshit-b-13/a2/p0",
+"title": "גשר אבן מקשת מעל נחל זורם",
+"tags": [
+"גשר",
+"גשר אבן",
+"נהר",
+"מים",
+"נחל",
+"דשא",
+"בראשית",
+"בלי אנשים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a stone bridge over a river, no people, no text (גשר אבן)"
+},
+{
+"n": 8,
+"id": "hq/bereshit-b-13/a2/p1",
+"title": "חבל תלוי מענף של עץ גדול",
+"tags": [
+"חבל",
+"עץ",
+"עלווה",
+"ענפים",
+"עץ גדול",
+"בראשית",
+"בלי אנשים",
+"שדה"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a long rope hanging from a tree, no people, no text (חבל)"
+},
+{
+"n": 9,
+"id": "hq/bereshit-b-13/a2/p2",
+"title": "סולם עץ עומד על הארץ ומגיע אל ענני אור",
+"tags": [
+"סולם",
+"עננים",
+"שמים",
+"אור",
+"מדבר",
+"בראשית",
+"בלי אנשים",
+"שמיים בהירים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "a tall wooden ladder standing on the ground and reaching up into glowing white clouds, no people, no text (סלם)"
+},
+{
+"n": 10,
+"id": "hq/bereshit-b-13/a3/p0",
+"title": "ראש סולם נעלם בין ענני אור זהובים",
+"tags": [
+"סולם",
+"ענן",
+"שמים",
+"אור",
+"בהיר",
+"בראשית",
+"בלי אנשים",
+"צבע זהב"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "the top of a tall ladder disappearing into bright sky and clouds, no people, no text (לשמים)"
+},
+{
+"n": 11,
+"id": "hq/bereshit-b-13/a3/p1",
+"title": "סולם מונח על גג שטוח של בית אבן",
+"tags": [
+"סולם",
+"גג",
+"גג שטוח",
+"בית",
+"בית אבן",
+"חלון",
+"בראשית",
+"בלי אנשים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "the top of a ladder leaning on a flat house roof, no people, no text (לגג של הבית)"
+},
+{
+"n": 12,
+"id": "hq/bereshit-b-13/a3/p2",
+"title": "סולם מונח על צוק סלע בהר",
+"tags": [
+"סולם",
+"הר",
+"סלע",
+"צוק",
+"הר סלע",
+"בראשית",
+"מדבר",
+"בלי אנשים"
+],
+"topic": "⛺ בראשית – כתה ב׳",
+"en": "the top of a ladder leaning on a rocky mountain peak, no people, no text (להר)"
+}
+]

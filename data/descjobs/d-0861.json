@@ -1,0 +1,184 @@
+[
+{
+"n": 1,
+"id": "hq/kotel-06/a9/p1",
+"title": "איש מפהק במבט משועמם",
+"tags": [
+"איש",
+"פיהוק",
+"מבט עייף",
+"הבעה",
+"רגש",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a bored man yawning, only the one man, no text (bored)"
+},
+{
+"n": 2,
+"id": "hq/kotel-06/a9/p2",
+"title": "איש זועף עם ידיים שלובות על החזה",
+"tags": [
+"איש",
+"זעף",
+"ידיים שלובות",
+"מבט קשה",
+"הבעה",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "an angry man frowning with arms crossed, only the one man, no text (angry)"
+},
+{
+"n": 3,
+"id": "hq/kotel-06/a10/p0",
+"title": "איש מורכן בראש ויד על החזה",
+"tags": [
+"איש",
+"ראש מורכן",
+"יד על החזה",
+"הבעה",
+"רגש",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a man bowing his head apologetically with a hand on his chest, only the one man, no text (sorry)"
+},
+{
+"n": 4,
+"id": "hq/kotel-06/a10/p1",
+"title": "ילד מחייך עם כיפה ויד על הלב",
+"tags": [
+"ילד",
+"כיפה",
+"חיוך",
+"יד על הלב",
+"רגש",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a grateful smiling boy with a kippah with a hand on his heart, only the one boy, no text (thank you)"
+},
+{
+"n": 5,
+"id": "hq/kotel-06/a10/p2",
+"title": "איש מפהק עם כרית",
+"tags": [
+"איש",
+"כרית",
+"פיהוק",
+"שינה",
+"לילה",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a man yawning with a pillow, only the one man, no text (good night)"
+},
+{
+"n": 6,
+"id": "hq/kotel-07/a1/p0",
+"title": "קיר לבן וטרי בבית עם ריבוע קטן של טיח אפור חשוף",
+"tags": [
+"קיר לבן",
+"צבע טרי",
+"טיח אפור",
+"ריבוע חשוף",
+"בית",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a freshly painted white wall of a home with one small bare grey plaster square in the middle, no people, no text (bare square)"
+},
+{
+"n": 7,
+"id": "hq/kotel-07/a1/p1",
+"title": "קיר לבן וטרי עם חלון גדול ומואר",
+"tags": [
+"קיר לבן",
+"צבע טרי",
+"חלון",
+"אור",
+"בית",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a freshly painted white wall with a large bright window, no people, no text (window)"
+},
+{
+"n": 8,
+"id": "hq/kotel-07/a1/p2",
+"title": "מסדרון לבן וטרי עם דלת עץ חדשה",
+"tags": [
+"מסדרון",
+"דלת עץ",
+"צבע טרי",
+"בית",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a freshly painted white hallway with a brand new wooden door, no people, no text (door)"
+},
+{
+"n": 9,
+"id": "hq/kotel-07/a2/p0",
+"title": "ריבוע חשוף ענק התופס את רוב הקיר הלבן",
+"tags": [
+"ריבוע חשוף",
+"קיר לבן",
+"טיח",
+"גודל",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a huge bare square taking up most of a white wall, no people, no text (too big)"
+},
+{
+"n": 10,
+"id": "hq/kotel-07/a2/p1",
+"title": "ריבוע חשוף על קיר לבן וזרוע של ילד מודדת לידו",
+"tags": [
+"ריבוע חשוף",
+"קיר לבן",
+"זרוע",
+"מדידה",
+"טיח",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a bare square on a white wall about the size of a boy's forearm length, a boy's arm measured next to it, only the arm, no text (forearm square)"
+},
+{
+"n": 11,
+"id": "hq/kotel-07/a2/p2",
+"title": "ריבוע חשוף קטן על קיר לבן בגודל כף יד",
+"tags": [
+"ריבוע חשוף",
+"קיר לבן",
+"כף יד",
+"קטן",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a tiny bare square on a white wall the size of a small palm, no people, no text (too small)"
+},
+{
+"n": 12,
+"id": "hq/kotel-07/a3/p0",
+"title": "חדר עם ארון עץ גבוה העומד על הקיר ומסתיר אותו",
+"tags": [
+"ארון עץ",
+"חדר",
+"קיר",
+"ארון גבוה",
+"בלי אנשים",
+"כתל ההודיות"
+],
+"topic": "🧱 כתל ההודיות",
+"en": "a room with a tall wooden cupboard standing against the wall, hiding the wall behind it, no people, no text (behind cupboard)"
+}
+]

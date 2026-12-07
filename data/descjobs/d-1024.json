@@ -1,0 +1,230 @@
+[
+{
+"n": 1,
+"id": "hq/melachim2-16/a1/p2",
+"title": "שדה שקט וריק עם דרך שמובילה הרחק מעיר",
+"tags": [
+"שדה",
+"דרך",
+"עיר",
+"גבעה",
+"ירוק",
+"שמיים",
+"בתים",
+"שביל",
+"מלכים ב׳",
+"בלי אנשים"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a quiet empty field with a road leading away from a city, no people, no text (Left)"
+},
+{
+"n": 2,
+"id": "hq/melachim2-16/a2/p0",
+"title": "עיר נווה מדבר עם תמרים רבים וכפר לאורך נהר",
+"tags": [
+"נווה מדבר",
+"תמרים",
+"עיר",
+"נהר",
+"מים",
+"בתים",
+"עצים",
+"צמחייה",
+"מדבר",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "an oasis town with many date palms near a river, no people, no text (Jericho)"
+},
+{
+"n": 3,
+"id": "hq/melachim2-16/a2/p1",
+"title": "מבצר חזק עם חומות ומגדלים על גבעה",
+"tags": [
+"מבצר",
+"חומה",
+"מגדלים",
+"גבעה",
+"אבן",
+"הר",
+"שמיים",
+"מדבר",
+"מלכים ב׳",
+"בלי אנשים"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a strong walled fortress on a hill, no people, no text (Lachish)"
+},
+{
+"n": 4,
+"id": "hq/melachim2-16/a2/p2",
+"title": "נמל על הים עם סירות עץ והרים מדבריים",
+"tags": [
+"נמל",
+"ים",
+"סירות",
+"סירות עץ",
+"הרים",
+"מים כחולים",
+"חוף",
+"מדבר",
+"שמיים",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a harbor on the red sea with wooden boats and desert mountains, no people, no text (Eilat)"
+},
+{
+"n": 5,
+"id": "hq/melachim2-16/a3/p0",
+"title": "שני אנשים עם זקן עומדים ליד שולחן עם מטילי כסף וכוסות זהב",
+"tags": [
+"שני אנשים",
+"איש עם זקן",
+"שולחן",
+"מטילי כסף",
+"כוסות זהב",
+"כסף",
+"זהב",
+"אוצר",
+"בית",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a pile of silver bars and gold cups on a table, no people, no text (Silver and gold)"
+},
+{
+"n": 6,
+"id": "hq/melachim2-16/a3/p1",
+"title": "שני ילדים עומדים בשדה ירוק ליד כבשים",
+"tags": [
+"ילדים",
+"ילד קטן",
+"כבשים",
+"צאן",
+"שדה",
+"עשב",
+"גבעות",
+"רועה",
+"ירוק",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a field with sheep, no people, no text (Sheep)"
+},
+{
+"n": 7,
+"id": "hq/melachim2-16/a3/p2",
+"title": "איש עם זקן בגלימה חומה עומד ליד ערימת אבנים גדולה",
+"tags": [
+"איש עם זקן",
+"איש",
+"גלימה",
+"כיסוי ראש",
+"ערימת אבנים",
+"אבנים",
+"שדה",
+"עשב",
+"סנדלים",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a pile of stones, no people, no text (Stones)"
+},
+{
+"n": 8,
+"id": "hq/melachim2-16/a4/p0",
+"title": "מגדל מדרגות גבוה מלבנים עומד ליד נהר רחב",
+"tags": [
+"מגדל",
+"מדרגות",
+"לבנים",
+"נהר",
+"מים",
+"בבל",
+"חוף",
+"אדמה",
+"שמיים",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a tall stepped mud-brick tower beside a wide river, no people, no text (Babylon)"
+},
+{
+"n": 9,
+"id": "hq/melachim2-16/a4/p1",
+"title": "עיר נמל על אי סלעי עם ספינות ומפרשים בים",
+"tags": [
+"נמל",
+"עיר",
+"ספינות",
+"מפרשים",
+"סלעים",
+"ים",
+"בתים",
+"צור",
+"חוף",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a rocky island harbor town with ships, no people, no text (Tyre)"
+},
+{
+"n": 10,
+"id": "hq/melachim2-16/a4/p2",
+"title": "עיר חומה עתיקה בנווה מדבר עם תמרים ונהר",
+"tags": [
+"עיר",
+"חומה",
+"נווה מדבר",
+"תמרים",
+"נהר",
+"מים",
+"מדבר",
+"בתים",
+"מגדלים",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "an old walled oasis city with date palms and a river in a desert, no people, no text (Damascus)"
+},
+{
+"n": 11,
+"id": "hq/melachim2-16/a5/p0",
+"title": "מגדל אבן גבוה עם גג חרוטי על גבעה",
+"tags": [
+"מגדל",
+"אבן",
+"גג חרוטי",
+"גבעה",
+"חלונות",
+"הר",
+"שמיים",
+"ירוק",
+"שמירה",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a tall stone watchtower, no people, no text (Tower)"
+},
+{
+"n": 12,
+"id": "hq/melachim2-16/a5/p1",
+"title": "גשר קשת של אבן מעל נהר שזורם בין ירק",
+"tags": [
+"גשר",
+"קשת",
+"אבן",
+"נהר",
+"מים",
+"ירוק",
+"צמחייה",
+"שביל",
+"חוף",
+"מלכים ב׳"
+],
+"topic": "🔥 מלכים ב׳",
+"en": "a stone bridge over a river, no people, no text (Bridge)"
+}
+]

@@ -1,0 +1,194 @@
+[
+{
+"n": 1,
+"id": "hq/shirot-01/a2/p0",
+"title": "הר סלעי גבוה עם פסגה שטוחה ועננים סביבו",
+"tags": [
+"הר סיני",
+"הר",
+"סלע",
+"עננים",
+"בלי אנשים",
+"נוף",
+"פסגה"
+],
+"topic": "🎶 עשר השירות",
+"en": "a tall rocky mountain with a flat peak and a few clouds around it, no people, no text (Mount Sinai)"
+},
+{
+"n": 2,
+"id": "hq/shirot-01/a2/p1",
+"title": "הים נבקע לשניים עם חומות מים ושביל יבש ביניהן",
+"tags": [
+"ים",
+"נבקע",
+"חומות מים",
+"שביל יבש",
+"חול",
+"בלי אנשים",
+"נס"
+],
+"topic": "🎶 עשר השירות",
+"en": "the sea split in two with tall walls of water on both sides and a dry sandy path between them, no people, sunny sky with clouds, no text (sea)"
+},
+{
+"n": 3,
+"id": "hq/shirot-01/a2/p2",
+"title": "מצרים בלילה, מבני בוץ עם חלונות מוארים וסהר ירח",
+"tags": [
+"מצרים",
+"לילה",
+"סהר ירח",
+"כוכבים",
+"פירמידות",
+"בלי אנשים",
+"מבני בוץ"
+],
+"topic": "🎶 עשר השירות",
+"en": "ancient Egypt at night, flat-roofed mud-brick houses with warmly lit windows, a crescent moon and stars, pyramids far in the distance, no people, no text (Egypt)"
+},
+{
+"n": 4,
+"id": "hq/shirot-01/a3/p0",
+"title": "איש זקן עם כיפה עומד בשלווה ליד כבשן אש בוער",
+"tags": [
+"איש זקן",
+"כיפה",
+"כבשן",
+"להבות",
+"הקלה",
+"ביטחון",
+"אחד"
+],
+"topic": "🎶 עשר השירות",
+"en": "a bearded man wearing a kippah standing calmly and safely beside a huge stone furnace with bright flames, relieved expression, only the one man in this panel, no text (furnace)"
+},
+{
+"n": 5,
+"id": "hq/shirot-01/a3/p1",
+"title": "תיבת עץ גדולה צפה על ים סוער תחת עננים כהים",
+"tags": [
+"תיבה",
+"ים סוער",
+"עננים כהים",
+"מבול",
+"עץ",
+"בלי אנשים",
+"מים"
+],
+"topic": "🎶 עשר השירות",
+"en": "a large wooden ark floating on a stormy flooded sea under dark clouds, no people, no text (flood)"
+},
+{
+"n": 6,
+"id": "hq/shirot-01/a3/p2",
+"title": "סירה קטנה מוטלטלת בגלים גבוהים בסערה",
+"tags": [
+"סירה",
+"גלים",
+"סערה",
+"ים",
+"בלי אנשים",
+"מים",
+"רוח"
+],
+"topic": "🎶 עשר השירות",
+"en": "a small boat tossed by huge waves in a storm, no people, no text (storm)"
+},
+{
+"n": 7,
+"id": "hq/shirot-01/a4/p0",
+"title": "כפר קטן בלילה עם סהר ירח בהיר וכוכבים רבים וחלונות מוארים",
+"tags": [
+"כפר",
+"לילה",
+"סהר ירח",
+"כוכבים",
+"חלונות מוארים",
+"בלי אנשים",
+"שמיים"
+],
+"topic": "🎶 עשר השירות",
+"en": "a small village at night with a bright crescent moon and many stars, houses with warm lit windows, no people, no text (night)"
+},
+{
+"n": 8,
+"id": "hq/shirot-01/a4/p1",
+"title": "כפר קטן בזריחה עם שמיים כתומים רכים",
+"tags": [
+"כפר",
+"בוקר",
+"זריחה",
+"שמיים כתומים",
+"בלי אנשים",
+"שמיים",
+"נוף"
+],
+"topic": "🎶 עשר השירות",
+"en": "a small village at sunrise with a soft orange sky, no people, no text (morning)"
+},
+{
+"n": 9,
+"id": "hq/shirot-01/a4/p2",
+"title": "כפר קטן תחת שמש צהריים בהירה ושמיים כחולים",
+"tags": [
+"כפר",
+"צהריים",
+"שמש",
+"שמיים כחולים",
+"בלי אנשים",
+"נוף",
+"אור"
+],
+"topic": "🎶 עשר השירות",
+"en": "a small village under the bright midday sun with a clear blue sky, no people, no text (noon)"
+},
+{
+"n": 10,
+"id": "hq/shirot-01/a5/p0",
+"title": "גברים וילדים בכיפות יוצאים בהקלה דרך שער עיר עתיקה",
+"tags": [
+"גברים",
+"ילדים",
+"כיפות",
+"שער עיר",
+"יציאה",
+"הקלה",
+"עיר עתיקה"
+],
+"topic": "🎶 עשר השירות",
+"en": "a group of men and boys wearing kippot walking out through an ancient city gate with relieved faces, no women, no text (after leaving)"
+},
+{
+"n": 11,
+"id": "hq/shirot-01/a5/p1",
+"title": "גברים וילדים בכיפות הולכים במדבר פתוח עם חבילות",
+"tags": [
+"גברים",
+"ילדים",
+"כיפות",
+"מדבר",
+"חבילות",
+"הליכה",
+"מסע"
+],
+"topic": "🎶 עשר השירות",
+"en": "a group of men and boys wearing kippot walking through the open desert with bundles, no women, no text (desert walk)"
+},
+{
+"n": 12,
+"id": "hq/shirot-01/a5/p2",
+"title": "אב ובניו בכיפות שרים יחד לשולחן בלילה לאור מנורת שמן",
+"tags": [
+"אב",
+"בנים",
+"כיפות",
+"שולחן",
+"לילה",
+"מנורת שמן",
+"שירה"
+],
+"topic": "🎶 עשר השירות",
+"en": "a father and his sons wearing kippot sitting together at a table inside a house at night, singing joyfully with eyes lifted, a lit oil lamp on the table, no women, no text (before leaving)"
+}
+]

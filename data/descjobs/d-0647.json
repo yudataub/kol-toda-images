@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/geula-19/a4/p2",
+"title": "עשרה ילדים עם כיפות עומדים בשורה ליד שער עיר",
+"tags": [
+"ילדים",
+"כיפות",
+"שורה",
+"שער עיר",
+"עיר עתיקה",
+"עשרה",
+"גאולה",
+"קיבוץ"
+],
+"topic": "🌅 הגאלה",
+"en": "ten boys wearing kippot standing in a row in front of an old stone city gate, no text (ten)"
+},
+{
+"n": 2,
+"id": "hq/geula-19/a5/p0",
+"title": "רופא עם כיפה ומעיל לבן ותיק רפואה",
+"tags": [
+"רופא",
+"כיפה",
+"מעיל לבן",
+"תיק רפואה",
+"אדם",
+"גאולה",
+"שובו בנים",
+"רפואה"
+],
+"topic": "🌅 הגאלה",
+"en": "a man wearing a kippah and a white coat with a doctor's bag, only the one man, no text (doctor)"
+},
+{
+"n": 3,
+"id": "hq/geula-19/a5/p1",
+"title": "אבא עם כיפה עומד בפתח הבית וקורא בחום לדרך",
+"tags": [
+"אבא",
+"כיפה",
+"פתח הבית",
+"בית",
+"קריאה",
+"דרך",
+"גאולה",
+"שובו בנים"
+],
+"topic": "🌅 הגאלה",
+"en": "a father wearing a kippah standing at the open door of his home calling warmly with open arms toward the road, only the one man, no text (father)"
+},
+{
+"n": 4,
+"id": "hq/geula-19/a5/p2",
+"title": "שכן עם כיפה נשען על גדר גן בחביבות",
+"tags": [
+"שכן",
+"כיפה",
+"גדר",
+"גן",
+"חביבות",
+"אדם",
+"גאולה",
+"שובו בנים"
+],
+"topic": "🌅 הגאלה",
+"en": "a neighbor man wearing a kippah leaning on a garden fence, friendly, only the one man, no text (neighbor)"
+},
+{
+"n": 5,
+"id": "hq/geula-19/a6/p0",
+"title": "דרך אחת מגיעה מצד אחד אל עיר אבן על גבעה",
+"tags": [
+"דרך",
+"עיר",
+"גבעה",
+"כיוון",
+"אבן",
+"בלי אנשים",
+"גאולה",
+"קיבוץ גלויות"
+],
+"topic": "🌅 הגאלה",
+"en": "one road coming from one side only toward a stone city on a hill, no people, no text (one side)"
+},
+{
+"n": 6,
+"id": "hq/geula-19/a6/p1",
+"title": "שלוש דרכים מגיעות משלושה כיוונים אל עיר אבן על גבעה",
+"tags": [
+"שלוש דרכים",
+"עיר",
+"גבעה",
+"כיוונים",
+"אבן",
+"בלי אנשים",
+"גאולה",
+"קיבוץ גלויות"
+],
+"topic": "🌅 הגאלה",
+"en": "three roads coming from three different sides toward a stone city on a hill, no people, no text (three sides)"
+},
+{
+"n": 7,
+"id": "hq/geula-19/a6/p2",
+"title": "ארבע דרכים מכל הכיוונים נפגשות בעיר אבן על גבעה",
+"tags": [
+"ארבע דרכים",
+"עיר",
+"גבעה",
+"מבט מלמעלה",
+"כיוונים",
+"בלי אנשים",
+"גאולה",
+"קיבוץ גלויות"
+],
+"topic": "🌅 הגאלה",
+"en": "four roads coming from four different directions meeting at a stone city on a hill, seen from above, no people, no text (four sides)"
+},
+{
+"n": 8,
+"id": "hq/geula-19/a7/p0",
+"title": "עיר עתיקה מאבן על גבעה בזריחה באור זהוב",
+"tags": [
+"ציון",
+"עיר עתיקה",
+"אבן",
+"גבעה",
+"זריחה",
+"בלי אנשים",
+"ירושלים",
+"גאולה"
+],
+"topic": "🌅 הגאלה",
+"en": "an ancient stone city on a hill at sunrise with golden light, no people, no text (Zion)"
+},
+{
+"n": 9,
+"id": "hq/geula-19/a7/p1",
+"title": "עמק רחב מלא פרחים פורחים",
+"tags": [
+"עמק",
+"פרחים",
+"שדה",
+"פריחה",
+"טבע",
+"בלי אנשים",
+"נוף",
+"גאולה"
+],
+"topic": "🌅 הגאלה",
+"en": "a wide valley with many blooming flowers, no people, no text (valley)"
+},
+{
+"n": 10,
+"id": "hq/geula-19/a7/p2",
+"title": "יער צפוף של עצים גבוהים ואפלים",
+"tags": [
+"יער",
+"עצים",
+"טבע",
+"צל",
+"בלי אנשים",
+"נוף",
+"גאולה",
+"מסתורין"
+],
+"topic": "🌅 הגאלה",
+"en": "a dense dark forest of tall trees, no people, no text (forest)"
+},
+{
+"n": 11,
+"id": "hq/geula-19/a8/p0",
+"title": "שביל רחב ואבקתי עובר בשדה",
+"tags": [
+"שביל",
+"שדה",
+"אבק",
+"דרך",
+"בלי אנשים",
+"טבע",
+"גאולה",
+"מסע"
+],
+"topic": "🌅 הגאלה",
+"en": "a wide dusty path through a field, no people, no text (path)"
+},
+{
+"n": 12,
+"id": "hq/geula-19/a8/p1",
+"title": "ים שנבקע לשניים ושביל יבש עובר באמצעו",
+"tags": [
+"ים",
+"קריעת ים",
+"שביל יבש",
+"מים",
+"יציאת מצרים",
+"בלי אנשים",
+"נס",
+"גאולה"
+],
+"topic": "🌅 הגאלה",
+"en": "a sea split in two with a dry path in the middle and high walls of water, no people, no text (sea)"
+}
+]

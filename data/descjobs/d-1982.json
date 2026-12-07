@@ -1,0 +1,208 @@
+[
+{
+"n": 1,
+"id": "hq/vayikra-03/a6/p0",
+"title": "כבש אפור ומבוגר שוכב על האדמה",
+"tags": [
+"כבש",
+"צמר",
+"שכיבה",
+"אפור",
+"שדה",
+"בלי אנשים",
+"חיה",
+"הר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a very old gray sheep with wrinkled face resting on the ground, no people, no text (זקן)"
+},
+{
+"n": 2,
+"id": "hq/vayikra-03/a6/p1",
+"title": "כבש לבן חזק עומד בשדה ירוק מלא פרחים",
+"tags": [
+"כבש",
+"לבן",
+"שדה",
+"פרחים",
+"דשא",
+"בלי אנשים",
+"חיה",
+"הר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a healthy strong white lamb standing proudly in a green meadow, no people, no text (תמים)"
+},
+{
+"n": 3,
+"id": "hq/vayikra-03/a6/p2",
+"title": "כבש קטן מאוד שוכב ישן על קש בעזובה",
+"tags": [
+"כבש קטן",
+"קש",
+"שינה",
+"לבן",
+"בלי אנשים",
+"חיה",
+"אסם",
+"עץ"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a tiny newborn lamb curled up on straw, no people, no text (קטן מאוד)"
+},
+{
+"n": 4,
+"id": "hq/vayikra-03/a7/p0",
+"title": "אוהל מועד עם וילונות כחולים ולבנים וגדר מסביב",
+"tags": [
+"אוהל מועד",
+"אוהל",
+"וילונות",
+"כחול",
+"מזבח",
+"גדר",
+"מדבר",
+"חצר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "the Tent of Meeting, a large tent with blue and white curtains inside a fenced courtyard with a stone altar in front, no people, no text (לפני אוהל מועד)"
+},
+{
+"n": 5,
+"id": "hq/vayikra-03/a7/p1",
+"title": "מדבר ריק עם גבעות חול וסלע בודד",
+"tags": [
+"מדבר",
+"חול",
+"סלע",
+"בלי אנשים",
+"הרים",
+"שמש",
+"שממה",
+"רחוק"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a far-away empty desert with sand dunes and one lonely rock, no people, no text (בתוך המדבר הרחוק)"
+},
+{
+"n": 6,
+"id": "hq/vayikra-03/a7/p2",
+"title": "בית אבן פשוט עם גג שטוח ודלת עץ",
+"tags": [
+"בית",
+"בית אבן",
+"דלת עץ",
+"גג",
+"בלי אנשים",
+"שמש",
+"חלון",
+"הר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a simple stone house with a flat roof and a wooden door, no people, no text (בבית)"
+},
+{
+"n": 7,
+"id": "hq/vayikra-03/a8/p0",
+"title": "בית אבן קטן בודד על גבעה",
+"tags": [
+"בית",
+"בית אבן",
+"גבעה",
+"בודד",
+"בלי אנשים",
+"הר",
+"חלון",
+"דלת"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a single small stone house on a hill, no people, no text (רק בבית אחד)"
+},
+{
+"n": 8,
+"id": "hq/vayikra-03/a8/p1",
+"title": "עיר עתיקה מוקפת חומה על גבעה",
+"tags": [
+"עיר",
+"חומה",
+"גבעה",
+"בתים",
+"בלי אנשים",
+"הר",
+"שער",
+"אבן"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a single walled ancient city on a hill, no people, no text (רק בעיר)"
+},
+{
+"n": 9,
+"id": "hq/vayikra-03/a8/p2",
+"title": "נוף רחב של כפרים ואוהלים על גבעות ירוקות",
+"tags": [
+"כפר",
+"בתים",
+"אוהלים",
+"גבעות",
+"עמק",
+"בלי אנשים",
+"ירוק",
+"הר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a wide view of many villages, houses and tents spread over green hills and valleys, no people, no text (בכל מקום)"
+},
+{
+"n": 10,
+"id": "hq/vayikra-04/a1/p0",
+"title": "הר סלעי גבוה מתנשא מעל העננים במדבר",
+"tags": [
+"הר",
+"סלע",
+"עננים",
+"מדבר",
+"פסגה",
+"שמיים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a high rocky mountain peak above the clouds in the desert, no people, no text (mountain peak)"
+},
+{
+"n": 11,
+"id": "hq/vayikra-04/a1/p1",
+"title": "נהר רגוע עם גדות ירוקות ותמרים",
+"tags": [
+"נהר",
+"מים",
+"גדות",
+"תמרים",
+"צמחייה",
+"נוף",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a calm river with green banks and palm trees, no people, no text (river bank)"
+},
+{
+"n": 12,
+"id": "hq/vayikra-04/a1/p2",
+"title": "פתח חצר המשכן עם יריעות לבנות ומזבח נחושת ואש",
+"tags": [
+"משכן",
+"חצר",
+"יריעות",
+"מזבח",
+"אש",
+"עשן",
+"שער",
+"בלי אנשים",
+"חמש ויקרא",
+"מדבר"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "the entrance of the ancient tabernacle courtyard with white linen curtains and a wooden gate, a bronze altar with a small fire and smoke inside, no people, no text (tabernacle entrance)"
+}
+]

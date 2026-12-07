@@ -13,6 +13,7 @@ from hebrew import tokens  # noqa: E402
 
 DATA, DOCS = os.path.join(HERE, "data"), os.path.join(HERE, "docs")
 BASE = "https://yudataub.github.io/kol-toda-images/"
+DESC_SHARDS = 8   # 7.12.2026: docs/desc/0..7.json
 BASE2 = "https://yudataub.github.io/kol-toda-images-2/"
 F2 = os.path.join(os.path.dirname(HERE), "image-library-2", "f")
 
@@ -33,7 +34,7 @@ def main():
     os.makedirs(F2, exist_ok=True)
     hp = os.path.join(DATA, "hold.txt")
     hold = {l.strip() for l in open(hp, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(hp) else set()
-    out, made = [], 0
+    out, made, descs = [], 0, {}
     for it in items:
         if it["source"] in hold:
             continue
@@ -71,15 +72,24 @@ def main():
                "u": fbase + "f/" + fn if need_full else it["files"]["web_url"], "th": "t/" + fn,
                "q": it.get("quiz_page", ""),
                # 7.12.2026: תיאור מפורט וסימונים (לבוט ולחלון התמונה) – women: יש נשים; has: text/statue/other
-               "d": t.get("he_desc") or "", "w": 1 if t.get("women") else 0, "h": t.get("has") or [],
+               "w": 1 if t.get("women") else 0, "h": t.get("has") or [],
                # מילים מנורמלות לחיפוש (כולל גרסאות בלי תחיליות/רבים), לפי משקל
                "x": [" ".join(sorted(tokens(" ".join(t.get("he_tags") or [])))), " ".join(sorted(tokens(t.get("he_title", "")))),
                      " ".join(sorted(tokens(c.get("caption", "") + " " + " ".join(c.get("captions", []))))),
-                     " ".join(sorted(tokens(" ".join(it.get("topic", []))))), " ".join(sorted(tokens(ctx))),
-                     " ".join(sorted(tokens(t.get("he_desc") or "")))]}
+                     " ".join(sorted(tokens(" ".join(it.get("topic", []))))), " ".join(sorted(tokens(ctx)))]}
+        if t.get("he_desc"):
+            descs[it["id"]] = t["he_desc"]
         out.append(rec)
-    json.dump({"items": out, "lex": lex}, open(os.path.join(DOCS, "lib.json"), "w", encoding="utf-8"),
+    json.dump({"items": out, "lex": lex, "desc_shards": DESC_SHARDS}, open(os.path.join(DOCS, "lib.json"), "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))
+    # 7.12.2026: התיאורים המפורטים בקבצים נפרדים (lib.json היה עובר את מגבלת 100MB של GitHub). docs/desc/N.json = {id: he_desc}
+    import zlib
+    os.makedirs(os.path.join(DOCS, "desc"), exist_ok=True)
+    shards = [dict() for _ in range(DESC_SHARDS)]
+    for i, d in descs.items():
+        shards[zlib.crc32(i.encode("utf-8")) % DESC_SHARDS][i] = d
+    for n, sh in enumerate(shards):
+        json.dump(sh, open(os.path.join(DOCS, "desc", "%d.json" % n), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(DOCS, ".nojekyll"), "w").close()
     print(len(out), "items in the gallery,", made, "new pictures ->", DOCS)
 

@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/yehoshua-14/a4/p1",
+"title": "איש עייף יושב על סלע ומניח את ראשו על ידו",
+"tags": [
+"איש",
+"יושב",
+"סלע",
+"עייף",
+"מדבר",
+"גלימה",
+"הרים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a tired man sitting on a rock resting his head in his hand, only one man, no women, no text (tired)"
+},
+{
+"n": 2,
+"id": "hq/yehoshua-14/a4/p2",
+"title": "איש חולה שוכב על מצע מכוסה בשמיכה בתוך בית",
+"tags": [
+"איש",
+"שוכב",
+"מצע",
+"שמיכה",
+"כד חרס",
+"בית",
+"חדר",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a man lying on a simple mat covered with a blanket, only one man, no women, no text (sick)"
+},
+{
+"n": 3,
+"id": "hq/yehoshua-14/a5/p0",
+"title": "ים כחול עם גלים עדינים וחוף חולי",
+"tags": [
+"ים",
+"גלים",
+"חוף",
+"חול",
+"מים",
+"בלי אנשים",
+"שמיים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a blue sea with gentle waves and a sandy shore, no people, no text (the sea)"
+},
+{
+"n": 4,
+"id": "hq/yehoshua-14/a5/p1",
+"title": "הר ירוק גבוה ועיר אבן על מדרונו ליד איש וילדים",
+"tags": [
+"הר",
+"עיר על הר",
+"ירוק",
+"איש",
+"ילדים",
+"שמיים",
+"עמק",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a tall green mountain with an old stone city on its slope, no people, no text (this mountain)"
+},
+{
+"n": 5,
+"id": "hq/yehoshua-14/a5/p2",
+"title": "איש וילד ליד עיר חומה עם תמרים",
+"tags": [
+"איש",
+"ילד",
+"עיר",
+"חומה",
+"תמרים",
+"שער",
+"מדבר",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an old mud-brick walled city among palm trees, no people, no text (Jericho)"
+},
+{
+"n": 6,
+"id": "hq/yehoshua-14/a6/p0",
+"title": "זקן מרים ידיים לברכה מעל זקן שמשפיל את ראשו",
+"tags": [
+"זקנים",
+"ברכה",
+"ידיים מורמות",
+"שני אנשים",
+"שיער לבן",
+"קיר",
+"בית",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an old man raising his open hands in blessing over another old man who bows his head slightly, only men, no women, no text (blessed him)"
+},
+{
+"n": 7,
+"id": "hq/yehoshua-14/a6/p1",
+"title": "איש עם ידיים שלובות ופנים זועפות עומד בפתח",
+"tags": [
+"איש",
+"כועס",
+"ידיים שלובות",
+"מבט זועם",
+"בית",
+"קיר",
+"גלימה כחולה",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a man with a frown and crossed arms looking stern, only one man, no women, no text (got angry)"
+},
+{
+"n": 8,
+"id": "hq/yehoshua-14/a6/p2",
+"title": "שני אנשים הולכים בדרך ואחד מצביע לעבר האופק",
+"tags": [
+"שני אנשים",
+"מצביע",
+"דרך",
+"שקים",
+"הולכים",
+"גבעות",
+"שדה",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a man pointing down a long road, telling another man to leave, only men, no women, no text (sent him home)"
+},
+{
+"n": 9,
+"id": "hq/yehoshua-14/a7/p0",
+"title": "עיר אבן שוכנת בעמק בין שני הרים",
+"tags": [
+"עיר",
+"הרים",
+"עמק",
+"בתים",
+"בלי אנשים",
+"שמיים",
+"דרך",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a stone city lying in a valley between two mountains, no people, no text (Shechem)"
+},
+{
+"n": 10,
+"id": "hq/yehoshua-14/a7/p1",
+"title": "עיר אבן על גבעה בתוך מישור ירוק רחב",
+"tags": [
+"עיר",
+"גבעה",
+"שדה",
+"ירוק",
+"בתים",
+"בלי אנשים",
+"שמיים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "a stone city on a hill in a wide green plain, no people, no text (Beit Shean)"
+},
+{
+"n": 11,
+"id": "hq/yehoshua-14/a7/p2",
+"title": "עיר עתיקה מאבן על הרים סלעיים עם עצי זית",
+"tags": [
+"עיר",
+"הר",
+"סלע",
+"זיתים",
+"דרך",
+"בתים",
+"בלי אנשים",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an ancient stone city on rocky hills with flat roofs and olive groves, no people, no text (Hebron)"
+},
+{
+"n": 12,
+"id": "hq/yehoshua-14/a8/p0",
+"title": "פרעה במלבוש מלכותי עם פסים עומד לפני שער מצרי",
+"tags": [
+"פרעה",
+"מלך",
+"מצרים",
+"איש",
+"עמוד",
+"מבנה",
+"בגד לבן",
+"ספר יהושע"
+],
+"topic": "🏹 ספר יהושע",
+"en": "an Egyptian king in a striped royal headdress, only one man, no women, no text (Pharaoh)"
+}
+]

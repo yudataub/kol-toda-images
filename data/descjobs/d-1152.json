@@ -1,0 +1,206 @@
+[
+{
+"n": 1,
+"id": "hq/orchim-10/a1/p1",
+"title": "אוהל מדבר פשוט עם דופן פתוחה בלי אנשים",
+"tags": [
+"אוהל",
+"מדבר",
+"דופן פתוחה",
+"בלי אנשים",
+"מחנה",
+"לינה",
+"פשטות",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a plain desert tent with a flap open, no people, no text (a tent)"
+},
+{
+"n": 2,
+"id": "hq/orchim-10/a1/p2",
+"title": "מגדל אבן גבוה על גבעה במדבר",
+"tags": [
+"מגדל אבן",
+"גבעה",
+"מדבר",
+"בלי אנשים",
+"גובה",
+"מבנה",
+"שמיים",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a tall stone tower on a desert hill, no people, no text (a tower)"
+},
+{
+"n": 3,
+"id": "hq/orchim-10/a2/p0",
+"title": "שולחן עם לחם וקנקן מים ושביל היוצא מהבית",
+"tags": [
+"שולחן",
+"לחם",
+"קנקן מים",
+"שביל",
+"בית",
+"בלי אנשים",
+"ליווי",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a table with bread, a jug of water and a path leading away from a house, no people, no text (eating, drinking, escorting)"
+},
+{
+"n": 4,
+"id": "hq/orchim-10/a2/p1",
+"title": "מדורה ושמש בהירה ואבן בצורת לב על גבעה",
+"tags": [
+"מדורה",
+"שמש",
+"אבן בצורת לב",
+"גבעה",
+"בלי אנשים",
+"אש",
+"טבע",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a campfire, a bright sun and a heart-shaped stone on a hill, no people, no text (fire, sun, heart)"
+},
+{
+"n": 5,
+"id": "hq/orchim-10/a2/p2",
+"title": "ארון עץ, שולחן ולוח אבן מוטה אל הקיר",
+"tags": [
+"ארון עץ",
+"שולחן",
+"לוח אבן",
+"קיר",
+"בלי אנשים",
+"חדר",
+"רהיטים",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a wooden chest, a table and a stone tablet leaning against a wall, no people, no text (chest, table, tablet)"
+},
+{
+"n": 6,
+"id": "hq/orchim-10/a3/p0",
+"title": "מיטת אורחים מסודרת עם כרית ושמיכה בחדר בהיר",
+"tags": [
+"מיטה",
+"כרית",
+"שמיכה",
+"חדר בהיר",
+"בלי אנשים",
+"לינה",
+"סידור",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a neatly made guest bed with a pillow and blanket in a small bright room, no people, no text (prepare a place to sleep)"
+},
+{
+"n": 7,
+"id": "hq/orchim-10/a3/p1",
+"title": "סיר מאדה על כיריים עם ירקות",
+"tags": [
+"סיר",
+"כיריים",
+"ירקות",
+"אדים",
+"בלי אנשים",
+"בישול",
+"מטבח",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a cooking pot steaming on a stove with vegetables, no people, no text (cook a meal)"
+},
+{
+"n": 8,
+"id": "hq/orchim-10/a3/p2",
+"title": "מנורת שמן ישנה זוהרת על שולחן עץ",
+"tags": [
+"מנורת שמן",
+"שולחן עץ",
+"אור",
+"בלי אנשים",
+"נר",
+"תאורה",
+"בית",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "an old oil lamp glowing on a wooden table, no people, no text (light a lamp)"
+},
+{
+"n": 9,
+"id": "hq/orchim-10/a4/p0",
+"title": "ילד עם כיפה מלווה אורח עם כיפה בשביל מחוץ לבית",
+"tags": [
+"ילד",
+"כיפה",
+"אורח",
+"שביל",
+"ליווי",
+"בית",
+"הליכה",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a boy wearing a kippah walking a guest wearing a kippah down the front path outside a house, two people only, no text (walk a few steps with him)"
+},
+{
+"n": 10,
+"id": "hq/orchim-10/a4/p1",
+"title": "ילד עם כיפה מנופף מפתח הבית בזמן שאורח עם כיפה הולך",
+"tags": [
+"ילד",
+"כיפה",
+"אורח",
+"פתח",
+"הנפת יד",
+"פרידה",
+"הליכה",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a boy wearing a kippah waving from the doorway while a guest wearing a kippah walks away, two people only, no text (say goodbye from the door)"
+},
+{
+"n": 11,
+"id": "hq/orchim-10/a4/p2",
+"title": "ילד עם כיפה מושיט שק אוכל לאורח עם כיפה בפתח",
+"tags": [
+"ילד",
+"כיפה",
+"אורח",
+"שק אוכל",
+"פתח",
+"מתנה",
+"נתינה",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a boy wearing a kippah handing a sack of food to a guest wearing a kippah at the door, two people only, no text (give him a sack of food)"
+},
+{
+"n": 12,
+"id": "hq/orchim-10/a5/p0",
+"title": "ילד עם כיפה ואורח עם כיפה הולכים יחד בשביל מחוץ לשער",
+"tags": [
+"ילד",
+"כיפה",
+"אורח",
+"שביל",
+"שער",
+"הליכה משותפת",
+"ליווי",
+"הכנסת אורחים"
+],
+"topic": "🌱 מדות טובות – הכנסת אורחים",
+"en": "a boy wearing a kippah and a guest wearing a kippah walking together on a path outside a gate, two people only, no text (escorting)"
+}
+]

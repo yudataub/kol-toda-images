@@ -109,7 +109,11 @@ $("kinds").onclick=function(e){var b=e.target.closest("button");if(!b)return;KIN
 var tmr;$("q").oninput=function(){clearTimeout(tmr);tmr=setTimeout(run,200)};
 $("bcopy").onclick=function(){copy('python pick.py '+SEL.join(" ")+' --to "<תיקיית הספר>\\img"')};
 $("bclear").onclick=function(){SEL=[];basket();run()};
-fetch("lib.json").then(function(r){return r.json()}).then(function(j){D=j;var h=location.hash.slice(1);if(h)$("q").value=decodeURIComponent(h);run();});
+fetch("lib.json").then(function(r){return r.json()}).then(function(j){D=j;var h=location.hash.slice(1);if(h)$("q").value=decodeURIComponent(h);run();
+  // 7.12.2026: התיאורים המפורטים (docs/desc/N.json) – נטענים אחר כך, ונכנסים לחיפוש ולחלון התמונה
+  var BY={};j.items.forEach(function(it){BY[it.id]=it});
+  for(var n=0;n<(j.desc_shards||0);n++)fetch("desc/"+n+".json").then(function(r){return r.ok?r.json():{}}).then(function(sh){
+    Object.keys(sh).forEach(function(id){var it=BY[id];if(it){it.d=sh[id];it.x.push(Object.keys(toks(sh[id])).join(" "));it._x=null;}});}).catch(function(){});});
 </script>
 </body>
 </html>

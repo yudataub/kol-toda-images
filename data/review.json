@@ -7460,10 +7460,12 @@
 "by": "claude-vision"
 },
 "hq/kashrut-05/b15": {
-"status": "ok",
-"flags": [],
-"note": "eye-checked 5.11",
-"by": "claude-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבעד לחלון הגדול בחדר, מבנה עם כיפה עגולה ברקע מעל הגגות, בצד ימין של החלון",
+"by": "agent-desc"
 },
 "hq/kashrut-05/b16": {
 "status": "ok",
@@ -7868,10 +7870,12 @@
 "by": "claude-vision"
 },
 "hq/mishpacha-02/a5/p0": {
-"status": "ok",
-"flags": [],
-"note": "eye-checked 5.11",
-"by": "claude-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה לבנה ומעוגלת על הגבעה ברקע, מעל הרחוב ומאחורי שני השומרים בלבוש כחול",
+"by": "agent-desc"
 },
 "hq/mishpacha-02/a5/p1": {
 "status": "ok",
@@ -8810,10 +8814,12 @@
 "by": "claude-vision"
 },
 "hq/mishpacha-05/b1": {
-"status": "ok",
-"flags": [],
-"note": "eye-checked 5.11",
-"by": "claude-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור קטן על הקיר בפינה הימנית העליונה: עיר עם כיפה זהובה, כנראה כיפת הסלע",
+"by": "agent-desc"
 },
 "hq/mishpacha-05/b2": {
 "status": "ok",
@@ -8978,10 +8984,12 @@
 "by": "claude-vision"
 },
 "hq/noraim-05/b13": {
-"status": "ok",
-"flags": [],
-"note": "eye-checked 5.11",
-"by": "claude-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה בהירה על בניין מרוחק מבעד לחלון, מימין לאב (לבדיקה)",
+"by": "agent-desc"
 },
 "hq/noraim-05/b14": {
 "status": "ok",
@@ -9746,10 +9754,12 @@
 "by": "agent-vision"
 },
 "bk/mishlei-07": {
-"status": "ok",
-"flags": [],
-"note": "נבדק בעין 8.11.2026 (משחקי משלי, 7 יוצרו מחדש)",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "נראה מבנה עם כיפה קטנה ברקע, בפינה הימנית העליונה מעל הגדר",
+"by": "agent-desc"
 },
 "bk/mishlei-08": {
 "status": "ok",
@@ -14321,8 +14331,12 @@
 "note": "seder-parasha: נבדק בעין בגיליון, 18.11.2026"
 },
 "sp/ki-tavo-4": {
-"status": "ok",
-"note": "seder-parasha: נבדק בעין בגיליון, 18.11.2026"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנים עם כיפות ומגדלים בעיר הזהובה שעל הגבעה, ברקע מעל התהלוכה",
+"by": "agent-desc"
 },
 "sp/ki-tavo-5": {
 "status": "ok",
@@ -14341,8 +14355,12 @@
 "note": "seder-parasha: נבדק בעין בגיליון, 18.11.2026"
 },
 "sp/nitzavim-3": {
-"status": "ok",
-"note": "seder-parasha: נבדק בעין בגיליון, 18.11.2026"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפות בחלק העליון של התמונה, ליד השער במרכז למעלה",
+"by": "agent-desc"
 },
 "sp/nitzavim-4": {
 "status": "ok",
@@ -40794,10 +40812,12 @@
 "by": "agent-vision"
 },
 "hq/eretz-19/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה בין הבתים בצד ימין של הכפר, על החוף ברקע - לבדוק אם בית כנסת (מגן דוד) או מסגד",
+"by": "agent-desc"
 },
 "hq/eretz-20/b1": {
 "status": "ok",
@@ -43332,10 +43352,12 @@
 "by": "agent-vision"
 },
 "hq/kibud-08/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור במסגרת על הקיר בפינה ימנית למעלה: נראית עיר עם מבנים שנראים ככיפות (דומה לירושלים). לא נכתב תיאור",
+"by": "agent-desc"
 },
 "hq/kibud-09/b1": {
 "status": "ok",
@@ -43344,10 +43366,12 @@
 "by": "agent-vision"
 },
 "hq/kibud-10/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בחלון הקשת נראית עיר עם מבנים עגולים שנראים ככיפות (לא בטוח). לא נכתב תיאור",
+"by": "agent-desc"
 },
 "hq/lashon-01/b1": {
 "status": "ok",
@@ -43356,10 +43380,12 @@
 "by": "agent-vision"
 },
 "hq/lashon-02/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה לבנה של בניין בעיר ברקע, מבעד לקשתות ההיכל, מעל קו הבתים בצד ימין",
+"by": "agent-desc"
 },
 "hq/lashon-03/b1": {
 "status": "ok",
@@ -43698,10 +43724,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-02/a3/p1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דק ברקע בפינה הימנית העליונה מעל החומה, לא ברור אם צריח מסגד או מגדל פעמונים – לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/melachim1-02/a3/p2": {
 "status": "ok",
@@ -45192,10 +45220,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-12/a6/p0": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מגדל דק וגבוה עם ראש מחודד מעל העיר שעל הגבעה, אולי צריח מסגד - לבדוק ידנית",
+"by": "agent-desc"
 },
 "hq/melachim1-12/a6/p1": {
 "status": "ok",
@@ -50634,10 +50664,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-20/a5/p1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה בתוך העיר על חוף הים, עם כיפה קטנה בצבע זהוב-חום בצד ימין למעלה, ליד המגדלים",
+"by": "agent-desc"
 },
 "hq/melachim2-20/a5/p2": {
 "status": "ok",
@@ -51684,10 +51716,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-06/b2": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם גג עגול דמוי כיפה קטנה בצד שמאל התמונה, על הגבעה לפני הכפר. לא בטוח אם זו כיפה או גג שטוח, כדאי לבדוק",
+"by": "agent-desc"
 },
 "hq/melachim2-06/b3": {
 "status": "ok",
@@ -52254,10 +52288,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-17/b7": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה לבן עם כיפה קטנה ברקע, משמאל למעלה",
+"by": "agent-desc"
 },
 "hq/melachim2-17/b8": {
 "status": "ok",
@@ -53044,10 +53080,12 @@
 "by": "agent-vision"
 },
 "hq/oneg-10/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה לבן עם צריח או כיפה באמצע הכפר שברקע, מעל הנחלים",
+"by": "agent-desc"
 },
 "hq/orchim-02/a1/p0": {
 "status": "ok",
@@ -53200,10 +53238,12 @@
 "by": "agent-vision"
 },
 "hq/orchim-02/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה מעוגלת על הגג בגבעה שמימין ברקע",
+"by": "agent-desc"
 },
 "hq/orchim-03/b1": {
 "status": "ok",
@@ -53514,10 +53554,12 @@
 "by": "agent-vision"
 },
 "hq/shalom-04/b1": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה אבן קטן עם כיפה מעוגלת בצד ימין של התמונה, מעבר לאוהל ומתחת לעץ הזית",
+"by": "agent-desc"
 },
 "hq/shalom-05/b1": {
 "status": "ok",
@@ -62058,10 +62100,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-12/b8": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה מעוגלת על גג בית בכפר ברקע, בצד ימין",
+"by": "agent-desc"
 },
 "hq/shemot-13/b1": {
 "status": "ok",
@@ -79099,10 +79143,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-02/b2": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "תמונה קטנה במסגרת על הקיר במרכז החדר, שנראה בה מבנה עם כיפות כחולות וזהובות - לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/simcha-02/b3": {
 "status": "ok",
@@ -79165,10 +79211,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-03/b5": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה אבן על ראש הגבעה בצורה מעוגלת שנראה כמו כיפה, עם מגן דוד - לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/simcha-03/b6": {
 "status": "ok",
@@ -79305,10 +79353,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-06/b4": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בנוף שמבעד לחלון שמאלה נראים מבנים שאולי יש להם כיפות - לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/simcha-06/b5": {
 "status": "ok",
@@ -80447,10 +80497,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-30/b2": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה קטן עם גג מעוגל מימין, על הגבעה ליד השביל - לבדוק אם זו כיפה",
+"by": "agent-desc"
 },
 "hq/simcha-30/b3": {
 "status": "ok",
@@ -91351,10 +91403,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshua-14/a2/p2": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דק וגבוה בצד ימין של העיר, עם ראש מחודד, דמוי צריח מסגד. בשמאל העיר מגדל מרובע על חומה",
+"by": "agent-desc"
 },
 "hq/yehoshua-14/a3/p0": {
 "status": "ok",
@@ -95545,10 +95599,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-12/a2/p0": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם גג מעוגל במרכז הארמון, מעל החומה. נראה כמו כיפה, לבדיקה",
+"by": "agent-desc"
 },
 "hq/tehillim-12/a2/p1": {
 "status": "ok",
@@ -107858,16 +107914,20 @@
 "by": "agent-vision"
 },
 "hq/yeshayahu-34/a3/p2": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מגדל אבן גבוה עם חלונות קשתיים בחלקו העליון, נראה כצריח מסגד - לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/yeshayahu-34/a4/p0": {
-"status": "ok",
-"flags": [],
-"note": "",
-"by": "agent-vision"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "עיר על גבעה בצד ימין, יש בה בתים עם גגות מעוגלים שייתכן שאלה כיפות - לבדיקה ידנית",
+"by": "agent-desc"
 },
 "hq/yeshayahu-34/a4/p1": {
 "status": "ok",
@@ -107998,7 +108058,12 @@
 "status": "ok"
 },
 "bk/lama-02-c7": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות עגולות של בניינים באופק ברקע, מעבר לגן השעשועים, בחלק העליון של הציור",
+"by": "agent-desc"
 },
 "bk/lama-02-c8": {
 "status": "ok"
@@ -108043,7 +108108,12 @@
 "status": "ok"
 },
 "bk/lama-04-c6": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה באמצע הנוף שמבעד לחלון, מאחורי העציצים",
+"by": "agent-desc"
 },
 "bk/lama-04-c7": {
 "status": "ok"
@@ -108067,7 +108137,12 @@
 "status": "ok"
 },
 "bk/lama-05-c6": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה באופק מימין, מעבר לשדות החיטה, ליד השער",
+"by": "agent-desc"
 },
 "bk/lama-05-c7": {
 "status": "ok"
@@ -108094,7 +108169,12 @@
 "status": "ok"
 },
 "bk/lama-06-c7": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה גדולה על הגבעה משמאל, ליד דרך העפר המתפתלת, ומבנה קטן נוסף במרכז הנוף",
+"by": "agent-desc"
 },
 "bk/lama-06-c8": {
 "status": "ok"
@@ -108136,7 +108216,12 @@
 "status": "ok"
 },
 "bk/lama-08-c5": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות מעוגלות של מבנים בפינה השמאלית העליונה, ליד הארגז המלא מטבעות; מבנה אבן עם מגן דוד בצד ימין",
+"by": "agent-desc"
 },
 "bk/lama-08-c6": {
 "status": "ok"
@@ -108166,7 +108251,12 @@
 "status": "ok"
 },
 "bk/lama-09-c7": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה מעוגלת ברקע משמאל, מעבר לחומת האבן ולעצי הזית (לבדוק אם יש עליו מגן דוד)",
+"by": "agent-desc"
 },
 "bk/lama-09-c8": {
 "status": "ok"
@@ -108388,13 +108478,23 @@
 "status": "ok"
 },
 "bk/zrizut-08-c8": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים עם כיפות קטנות בנוף שמבעד לחלון, בזריחה, בפינה ימנית למטה (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-09-c1": {
 "status": "ok"
 },
 "bk/zrizut-09-c2": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה קטן עם כיפה לבנה באופק, בצד ימין למעלה, מעל השדה המוזנח (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-09-c3": {
 "status": "ok"
@@ -108436,10 +108536,20 @@
 "status": "ok"
 },
 "bk/zrizut-10-c8": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניינים עם כיפה ברקע, מבעד לחלון הלילה, בתחתית החלון (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-11-c1": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות של בתים רבים בעיר העתיקה המושלגת, לאורך כל התמונה (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-11-c2": {
 "status": "ok"
@@ -108490,7 +108600,12 @@
 "status": "ok"
 },
 "bk/zrizut-12-c9": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה עגולה של בניין ברקע מימין, מעל הדרך ליד הקשת והעצים (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-13-c1": {
 "status": "ok"
@@ -108610,7 +108725,12 @@
 "status": "ok"
 },
 "bk/zrizut-17-c5": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם גג עגול ברקע מימין, ליד האוהל השחור והאנשים בשלג (לבדיקה)",
+"by": "agent-desc"
 },
 "bk/zrizut-17-c6": {
 "status": "ok"
@@ -108751,7 +108871,12 @@
 "status": "ok"
 },
 "bk/hodaya-02-c8": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם כיפה עגולה בעיר שמבעד לחלון הפתוח, ברקע משמאל",
+"by": "agent-desc"
 },
 "bk/hodaya-03-c1": {
 "status": "ok"
@@ -108895,7 +109020,12 @@
 "status": "ok"
 },
 "bk/hodaya-08-c6": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניינים עם כיפות עגולות בעיר שמבעד לחלון, ברקע משמאל",
+"by": "agent-desc"
 },
 "bk/hodaya-08-c7": {
 "status": "ok"
@@ -108904,7 +109034,12 @@
 "status": "ok"
 },
 "bk/hodaya-09-c1": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גגות מעוגלים של בתי אבן ברחוב, כולל כיפה עגולה בבית ברקע משמאל ומימין",
+"by": "agent-desc"
 },
 "bk/hodaya-09-c2": {
 "status": "ok"
@@ -109021,7 +109156,12 @@
 "status": "ok"
 },
 "bk/hodaya-13-c8": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור בתוך מסגרת מעל המיטה, נוף עיר עם כיפות קטנות",
+"by": "agent-desc"
 },
 "bk/hodaya-14-c1": {
 "status": "ok"
@@ -109249,7 +109389,12 @@
 "status": "ok"
 },
 "bk/tehilim-03-c3": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה בצד ימין התמונה, ברקע הכפר בלילה. לא ברור אם יש מגן דוד על המבנה, לכן לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-03-c4": {
 "status": "ok"
@@ -109318,7 +109463,12 @@
 "status": "ok"
 },
 "bk/tehilim-06-c1": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות רבות של בתים ומה שנראה כצריח דק בצד ימין בתמונת הרקע מעל ירושלים הישנה. לא ברור אם זה מסגד, לכן לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-06-c2": {
 "status": "ok"
@@ -109408,7 +109558,12 @@
 "status": "ok"
 },
 "bk/tehilim-09-c5": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם כיפה מעוגלת בין הבתים בכפר שברקע מימין. לא ברור אם זה מבנה דתי, לכן לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-09-c6": {
 "status": "ok"
@@ -109423,7 +109578,12 @@
 "status": "ok"
 },
 "bk/tehilim-10-c1": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה או גג מעוגל בראש העיר החומה שעל הגבעה, בין הבניינים הגבוהים. לא ברור אם זה מבנה דתי, לכן לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-10-c2": {
 "status": "ok"
@@ -109441,10 +109601,20 @@
 "status": "ok"
 },
 "bk/tehilim-10-c7": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "הרבה כיפות וגגות מעוגלים בבתי העיר החומה שברקע, על הגבעה. לא ברור אם יש שם מסגד או מבנה דתי אחר, לכן לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-10-c8": {
-"status": "ok"
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור במסגרת על הקיר בראש החדר, ובו עיר עם כיפה זהובה. בחלון משמאל נראים גם בתים. לא נכתב תיאור",
+"by": "agent-desc"
 },
 "bk/tehilim-10-c9": {
 "status": "ok"
@@ -167126,5 +167296,1015 @@
 "flags": [],
 "note": "",
 "by": "agent-vision"
+},
+"hq/emunah-04/a1/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בעיר שברקע יש מגדלים דקים שייתכן שהם צריחים, לבדוק לפני פרסום",
+"by": "agent-desc"
+},
+"hq/emunah-06/a7/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה זהובה של מבנה ברקע מימין, מעבר לחומת הגן ומתחת לשמיים",
+"by": "agent-desc"
+},
+"hq/eretz-05/a1/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ארמון מדברי עם כיפות בצורת בצל בצבע זהוב וצבע חום חם, מגדלים דקים וצריחים מעל חול המדבר, ברקע שמיים כחולים",
+"by": "agent-desc"
+},
+"hq/eretz-11/a8/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "עיר זהובה על הגבעה ברקע, עם כיפה מעוגלת מעל החומה ומגדלים, מעבר לשיירת החמורים",
+"by": "agent-desc"
+},
+"hq/eretz-12/a6/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גג כיפתי מעוגל קטן על אחד הבתים משמאל ברחוב האבן",
+"by": "agent-desc"
+},
+"hq/eretz-12/a8/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "עיר חומות עם כיפות ומגדלים על הגבעה ברקע, מעבר לאיש עם החבילה בדרך",
+"by": "agent-desc"
+},
+"hq/eretz-14/a2/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "עיר על גבעה עם בתי אבן וכיפות מעוגלות בין הגגות, ולידם ילד קטן עם כיפה בחולצה לבנה בפינה",
+"by": "agent-desc"
+},
+"hq/eretz-16/a7/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה בצבע זהוב-חום של מבנה רחוק מבעד לסורגי הברזל בחלון, ברקע משמאל",
+"by": "agent-desc"
+},
+"hq/eretz-17/a3/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בראש הגבעה ברקע, מעל היישוב עם הקרוואנים, מבנה עם צורה עגולה דמוי כיפה או צריח, קטן ומרוחק",
+"by": "agent-desc"
+},
+"hq/eretz-17/a4/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בבניינים של הכפר שעל הגבעה ברקע, מעל הגגות, נראים כיפות או צורות עגולות דמויות כיפה",
+"by": "agent-desc"
+},
+"hq/geula-20/a9/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים ברקע בעיר בשחר, בצד שמאל למעלה נראים צריח או כיפות קטנות מעל הגגות, לבדוק לפני פרסום",
+"by": "agent-desc"
+},
+"hq/geula-37/a3/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנים עם כיפות מעוגלות בתוך העיר הזהובה על הגבעה, במרכז התמונה, בזריחה (לא בבירור)",
+"by": "agent-desc"
+},
+"hq/hodaya-16/a6/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנים עם כיפות כחולות ומגדל צר עם צריח מעל החומה, בתוך העיר שמאחורי החומה",
+"by": "agent-desc"
+},
+"hq/irkodesh-04/a8/p1": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "דגל כחול עם סמל צהוב שנראה כמו צלב, תלוי על הקיר בצד ימין של הרחוב",
+"by": "agent-desc"
+},
+"hq/irkodesh-05/a1/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עגול כיפתי קטן בתוך העיר שעל ההר, בחלק השמאלי של המגדלים",
+"by": "agent-desc"
+},
+"hq/irkodesh-08/a3/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה צהובה-זהובה ליד מרכז העיר ומגדל צר עם חוד בצד ימין, ברקע הלוח",
+"by": "agent-desc"
+},
+"hq/lama-01/a7/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה ארמון גדול על גבעה, ובמרכזו כיפה גדולה ובולטת בצבע בז', מוקף בקשתות ומגדלים",
+"by": "agent-desc"
+},
+"hq/lashon-11/a2/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה מעוגלת של מבנה בתוך העיר החומה שעל הגבעה, ברקע התמונה למעלה",
+"by": "agent-desc"
+},
+"hq/lashon-12/a3/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה ועל הקצה הימני של העיר ברקע צריח דק, העיר על הגבעה בזריחה, בתוך התמונה",
+"by": "agent-desc"
+},
+"hq/lashon-12/a9/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות רבות על בתי העיר שעל הגבעה, תחת ענני גשם כהים, מעל החומה",
+"by": "agent-desc"
+},
+"hq/lashon-12/a9/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות בתי העיר ברקע מתחת לסהר ולכוכבים בשמי הלילה",
+"by": "agent-desc"
+},
+"hq/lashon-12/a9/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות זהובות רבות ומגדלים של העיר על הגבעה בזריחה, בתחתית הפרחים",
+"by": "agent-desc"
+},
+"hq/lashon-13/a2/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות זהב רבות ומבנים בעיר הימנית על הגבעה הירוקה, מבריקים מאוד",
+"by": "agent-desc"
+},
+"hq/lashon-13/a2/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות כחולות רבות על בתי העיר שעל הגבעה הירוקה, בלי פרטים נוספים בתמונה",
+"by": "agent-desc"
+},
+"hq/lashon-13/a6/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בבועת הדיבור עיר על גבעה ירוקה עם בתים שמעליהם כיפות קטנות",
+"by": "agent-desc"
+},
+"hq/lashon-13/a8/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות רבות בעיר שעל הגבעה ברקע משמאל, מאחורי הילד עם המדליה",
+"by": "agent-desc"
+},
+"hq/lashon-13/a9/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דק וגבוה בקצה הימני העליון של העיר שעל הגבעה, ברקע התמונה",
+"by": "agent-desc"
+},
+"hq/lashon-14/a1/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות רבות של העיר הזהובה שעל הגבעה ברקע, מימין ומאחורי הזקן",
+"by": "agent-desc"
+},
+"hq/lashon-14/a7/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפת הסלע הזהובה נראית ברקע מימין, מעל גגות ירושלים בשקיעה",
+"by": "agent-desc"
+},
+"hq/lashon-16/a5/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפת הסלע הזהובה נראית ברקע מימין, מעל חומת העיר העתיקה בירושלים",
+"by": "agent-desc"
+},
+"hq/nefesh-03/a1/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים עם כיפות אבן קטנות בכפר שברקע, מתחת לשמש ענקית עם פנים מחייכות",
+"by": "agent-desc"
+},
+"hq/noraim-01/a3/p0": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "בניין אבן בהיר עם קשתות חלונות וצלב על הגג, ברקע אנשים הולכים על המדרכה",
+"by": "agent-desc"
+},
+"hq/noraim-01/a3/p2": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "בניין עם חלונות מוארים וצלב על הגג, ברקע שביל אבן וגברים הולכים בלילה",
+"by": "agent-desc"
+},
+"hq/noraim-04/a1/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור על הקיר מעל מיטת הילד: נוף של עיר עם כיפה זהובה, נראה כמו ירושלים. לבדוק אם זו כיפת הסלע",
+"by": "agent-desc"
+},
+"hq/oneg-09/a2/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בראש הציור מימין מבנה לבן על גבעה עם כיפה או צריח קטן, לא ברור אם כנסייה או מסגד - לבדוק; לא נכתב תיאור",
+"by": "agent-desc"
+},
+"hq/shabbat-01/a8/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דמוי מסגד בקצה ימין ברקע, וגגות כיפתיים של הבתים בעיר",
+"by": "agent-desc"
+},
+"hq/shabbat-01/a8/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דמוי מסגד בקצה ימין ברקע, וגגות כיפתיים של הבתים בעיר",
+"by": "agent-desc"
+},
+"hq/shabbat-01/a8/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דמוי מסגד בקצה ימין ברקע, וגגות כיפתיים של הבתים בעיר",
+"by": "agent-desc"
+},
+"hq/shabbat-11/a8/p0": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב שנראה על גג בניין לבן עם צריח, כנסייה, בצד שמאל למעלה ברקע",
+"by": "agent-desc"
+},
+"hq/shalom-03/a1/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בחלון משמאל ברקע נראים בנייני עיר עם צורה מעוגלת שייתכן שהיא כיפה או צריח מסגד - לבדיקה ידנית. בתמונה יש גם ספר עם כתב עברי על הכריכה (text)",
+"by": "agent-desc"
+},
+"hq/shema-05/a6/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ארמון או מסגד עם כיפות זהובות ברקע, קבוצת גברים מרחוק מנופפת בידיים לעבר הארמון, וילד בפינה בתחתית הפאנל",
+"by": "agent-desc"
+},
+"hq/shirot-01/a4/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה כחולה על בניין לבן ברקע, מעל הבתים במרכז התמונה, בכפר בזריחה",
+"by": "agent-desc"
+},
+"hq/shirot-08/a8/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בפינה השמאלית העליונה ברקע יש מבנה מעוגל שנראה ככיפה או צריח, לבדיקה ידנית",
+"by": "agent-desc"
+},
+"hq/shirot-09/a6/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בציור של ירושלים ברקע מימין יש כמה גגות בצורת כיפה על בניינים, יתכן מסגד; לבדיקה ידנית",
+"by": "agent-desc"
+},
+"hq/siddur-07/a6/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה זהובה ומגדלים בעיר שעל הגבעה ברקע, בין הבתים בחלק העליון של התמונה",
+"by": "agent-desc"
+},
+"hq/tamuz-06/a5/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים עם גגות מכיפה ומגדל צר בצד שמאל, מעל גבעות ירושלים – לא ברור אם יש מסגד או כיפה נוספת",
+"by": "agent-desc"
+},
+"hq/tefila-03/a6/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם כיפה עגולה ברקע, מימין למעלה, מעל הדלת הגדולה של הבניין",
+"by": "agent-desc"
+},
+"hq/tefila-06/a6/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בחלון מימין נראים בניינים ומבנים עם כיפות זהובות וצריחים, ברקע עיר",
+"by": "agent-desc"
+},
+"hq/tehilim-03/a8/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח גבוה ומחודד מעל הבתים באמצע התמונה, נראה כמו צריח מסגד",
+"by": "agent-desc"
+},
+"hq/torah-05/a6/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה אפורה מעוגלת מעל בניין האבן בחלק העליון של התמונה, ליד חלון הקשת",
+"by": "agent-desc"
+},
+"hq/torah-08/a2/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות אבן מעוגלות על גגות הבניינים ברקע, משמאל ובאמצע התמונה",
+"by": "agent-desc"
+},
+"hq/torah-08/a8/p2": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "בניין בהיר עם כיפה ומגדל ברקע מימין, ועל הגג צלב קטן, בתוך נוף של שקיעה. האיש הזקן הולך לבית הכנסת בצד שמאל.",
+"by": "agent-desc"
+},
+"hq/tzniut-10/a6/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור במסגרת על הקיר מעל הטלוויזיה, מציג מבנה עם כיפה זהובה וחומות עיר",
+"by": "agent-desc"
+},
+"hq/tzniut-10/a8/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה שקופה וזוהרת בצבע זהב מעל הטלפון על השולחן, בצורת כיפת מגן",
+"by": "agent-desc"
+},
+"hq/zmanim-03/a3/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה מעוגלת ברקע מימין, בתוך העיר, ככל הנראה מעל מבנה; בחזית גברים וילדים עם כיפות מביטים לשקיעה",
+"by": "agent-desc"
+},
+"hq/zrizut-05/a5/p1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח או בניין עם חלק עליון מעוגל בקצה הימני למעלה, ייתכן כיפה, בתוך נוף עיר",
+"by": "agent-desc"
+},
+"hq/zrizut-07/a1/p0": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב על גג הבניין שבקצה הרחוב מימין, לצד מגן דוד על חזית הבית",
+"by": "agent-desc"
+},
+"hq/zrizut-07/a1/p1": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב על גג הבניין בקצה הימני למעלה, לצד מגן דוד על חזית הבית",
+"by": "agent-desc"
+},
+"hq/zrizut-07/a7/p1": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב קטן על גג הבניין מאחורי הילד, ורוזטה עם מגן דוד על החזית",
+"by": "agent-desc"
+},
+"hq/zrizut-15/a3/p0": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח עם קצה מעוגל מעל בתי העיר העתיקה בצד ימין למעלה, אולי צריח מסגד - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/zrizut-15/a3/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דק עם ראש מחודד בצד ימין של העיר על שפת האגם, אולי צריח מסגד - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/zrizut-16/a1/p2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם צריח או כיפה ברקע באמצע התמונה, למעלה - לא בטוח אם צריח מסגד - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/ahava-03/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ילד עם כוס מים על מרפסת. ברקע בניין לבן עם מה שנראה כמו כיפה קטנה במרכז, מעל גגות אדומים. לא בטוח, לבדוק",
+"by": "agent-desc"
+},
+"hq/ahava-06/b1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם צורה מעוגלת לבנה, אולי כיפה, בנוף מבעד לחלון מאחורי הילד. לא בטוח, לבדוק",
+"by": "agent-desc"
+},
+"hq/ahava-07/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה כחולה-אפורה של בניין ברקע, מעל הגינה במרכז התמונה. לבדוק",
+"by": "agent-desc"
+},
+"hq/chanukaor-02/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין לבן קטן עם כיפה עגולה בכפר ברקע, בצד ימין של התמונה",
+"by": "agent-desc"
+},
+"hq/chanukaor-03/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור על הקיר מאחורי הספה מראה עיר עם כיפה זהובה, בפינה העליונה של הציור",
+"by": "agent-desc"
+},
+"hq/emet-01/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה לבנה על בניין ברקע מימין, מעל הגגות",
+"by": "agent-desc"
+},
+"hq/emet-05/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור קטן במסגרת על הקיר משמאל, בניין עם כיפה או צריח, לא ברור",
+"by": "agent-desc"
+},
+"hq/eretz-17/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה בהירה על גבעה בקצה הכפר, ברקע מעבר לכביש בצד ימין למעלה - לבדוק",
+"by": "agent-desc"
+},
+"hq/hodaya-16/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה זהובה של מבנה בתחתית התמונה, באמצע העיר",
+"by": "agent-desc"
+},
+"hq/hodaya-18/b3": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה עגולה נראה מבעד לחלון הפתוח, בתוך נוף של הרים ובתים",
+"by": "agent-desc"
+},
+"hq/irkodesh-04/b3": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גגות כיפתיים של בתי העיר ברקע, מעל החומה ולצד השער",
+"by": "agent-desc"
+},
+"hq/irkodesh-07/b2": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב קטן על גג מבנה אבן ברקע, בחלק העליון של התמונה, באמצע בין הבתים",
+"by": "agent-desc"
+},
+"hq/kashrut-01/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה אבן עם כיפה עגולה בצד ימין של התמונה, ברקע מעבר לגבעות הירוקות, ליד הדרך",
+"by": "agent-desc"
+},
+"hq/kashrut-03/b9": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבעד לחלון מעל הכיור ברקע, מבנה עם כיפה עגולה בין הבתים, בחלק העליון של החלון",
+"by": "agent-desc"
+},
+"hq/kashrut-06/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ייתכן כיפה או צריח של עיר מבעד לחלון הקשת השמאלי העליון, לא בטוח, לבדיקה",
+"by": "agent-desc"
+},
+"hq/kavod-05/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בכפר ברקע, מימין למרכז התמונה, בניין עם כיפה זהובה בולטת בלילה",
+"by": "agent-desc"
+},
+"hq/kavod-05/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבעד לחלון השמאלי העליון נראית כיפה זהובה בעיר ברקע, לבדיקה",
+"by": "agent-desc"
+},
+"hq/kibud-10/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בראש הגבעה, באופק המואר, נראה מבנה שנראה עם כיפה (לא בטוח). לא נכתב תיאור",
+"by": "agent-desc"
+},
+"hq/kotel-01/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "במרחק, בתוך העיר המוארת מאחורי החומה, נראים מבנים שאולי כוללים כיפה (לא בטוח, כדאי לבדוק בעין). לא נכתב תיאור",
+"by": "agent-desc"
+},
+"hq/lama-04/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה או גג כיפה בעיר שברקע, בצד ימין למטה - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/lama-07/b1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח או כיפה של מבנה בעיר שברקע, באמצע למעלה ובצד ימין - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/lama-07/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה או צריח בחלון הרקע, בצד ימין - לבדוק ידנית",
+"by": "agent-desc"
+},
+"hq/lashon-05/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות בניינים בהירות בעיר ברקע, מבעד לחלון הפתוח, באמצע הנוף",
+"by": "agent-desc"
+},
+"hq/lashon-13/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גגות כיפתיים לבנים של בתי אבן בצד ימין ברקע, לא ברור אם יש מסגד - לבדיקה",
+"by": "agent-desc"
+},
+"hq/lashon-13/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גגות כיפתיים לבנים של בתי אבן בצד ימין ברקע, לא ברור אם יש מסגד - לבדיקה",
+"by": "agent-desc"
+},
+"hq/lashon-14/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפת זהב גדולה עם קשתות מעל גגות האבן בצד ימין ברקע, דומה לכיפת הסלע - לבדיקה",
+"by": "agent-desc"
+},
+"hq/lashon-16/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור על הקיר בפינה ימנית למעלה, וחלון עם נוף עיר בשקיעה - נראים כמו כיפה ברקע, לבדיקה",
+"by": "agent-desc"
+},
+"hq/oneg-04/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה או מבנה עגול ברקע מבעד לחלון, מחוץ לוילון (לבדיקה)",
+"by": "agent-desc"
+},
+"hq/oneg-05/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "ציור על הקיר עם מבנה שיש בו כיפות (לבדיקה)",
+"by": "agent-desc"
+},
+"hq/oneg-06/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה בכפר הרחוק בצד ימין, בתוך הנוף (לבדיקה)",
+"by": "agent-desc"
+},
+"hq/oneg-07/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה מעוגלת בצד ימין, ברקע השדה (לבדיקה)",
+"by": "agent-desc"
+},
+"hq/oneg-09/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה מעוגלת על הגג בכפר שמימין, ברקע הגבעה",
+"by": "agent-desc"
+},
+"hq/orchim-02/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות מעוגלות על גגות בתים ברקע, בצד שמאל ולמעלה",
+"by": "agent-desc"
+},
+"hq/orchim-04/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים ברקע עם גגות כיפה, בצד ימין למעלה ליד השמש",
+"by": "agent-desc"
+},
+"hq/ratzon-10/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה אדום-חום עם גג מעוגל כמו כיפה, ברקע משמאל על הגבעה (לבדוק אם זו כיפה)",
+"by": "agent-desc"
+},
+"hq/shalom-07/b7": {
+"status": "bad",
+"flags": [
+"dome",
+"text"
+],
+"note": "מבעד לחלון החדר, בין בתי העיר, נראה מבנה עם כיפה מעוגלת; על הקיר מסגרת עם כתב עברי לצד תמונה של ירושלים",
+"by": "agent-desc"
+},
+"hq/shalom-08/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין אבן עם גג מעוגל כמו כיפה, ברקע מימין מעבר לגדר החצר",
+"by": "agent-desc"
+},
+"hq/shavuot-05/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח לבן ודק בין הבתים ברקע מימין, לא ברור אם זה צריח מסגד",
+"by": "agent-desc"
+},
+"hq/shirot-07/b1": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה עם כיפה מעוגלת ברקע בצד שמאל, מעל הגגות של העיר, ליד המלך על הגג",
+"by": "agent-desc"
+},
+"hq/shirot-08/b3": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בניין עם גג מעוגל כמו כיפה בצד שמאל של הכיכר, ליד חומת העיר ושער האבן",
+"by": "agent-desc"
+},
+"hq/shirot-09/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "גגות מעוגלים כמו כיפות של בתי העיר ברקע, מעל החומה בצד שמאל",
+"by": "agent-desc"
+},
+"hq/siddur-04/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "צריח דק ומחודד בחלון הקשתי ברקע, בצד ימין למעלה, נראה כצריח מסגד - לבדיקה",
+"by": "agent-desc"
+},
+"hq/siddur-08/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנים עם כיפות זהב ומגדל מסגד בנוף העיר העתיקה, מעל החומה הזהובה ברקע",
+"by": "agent-desc"
+},
+"hq/tefila-02/b5": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה כחולה גדולה של מבנה ברקע, מעל הגגות, מאחורי ראשו של הילד עם הקומקום וכלי הגינון",
+"by": "agent-desc"
+},
+"hq/tehilim-01/b3": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה מעוגלת על מבנה ברקע מימין למטה, ליד המגדל במרכז התמונה",
+"by": "agent-desc"
+},
+"hq/tehilim-03/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה כחולה-אפורה על בניין ברקע מימין, בין בתי האבן של הכפר",
+"by": "agent-desc"
+},
+"hq/tehilim-05/b6": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות מעוגלות על בתים ברקע, מבעד לחלון משמאל",
+"by": "agent-desc"
+},
+"hq/tehilim-06/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "בתים עם גגות מעוגלים ברקע מימין, אולי כיפות של מסגד - לבדיקה",
+"by": "agent-desc"
+},
+"hq/torah-02/b4": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מודל בניין קטן עם כיפה על מדף הספרים בצד העליון מאחורי הכיתה - לבדיקה",
+"by": "agent-desc"
+},
+"hq/tzniut-12/b10": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות מעוגלות בהירות בין הבתים בנוף ירושלים שמבעד לחלון, ברקע מעל הבתים; לבדוק אם זו כיפה של מסגד או של בניין רגיל",
+"by": "agent-desc"
+},
+"hq/zechut-08/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה זהובה של בניין קטן ברקע, בצד ימין, מעל השדה הירוק",
+"by": "agent-desc"
+},
+"hq/zmanim-01/b2": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות ומגדל על בתים בצד שמאל של העיר ברקע, מעל הגבעות",
+"by": "agent-desc"
+},
+"hq/zmanim-01/b7": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות אבן ומגדל על גגות ירושלים ברקע, בצד שמאל של התמונה",
+"by": "agent-desc"
+},
+"hq/zmanim-02/b8": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה אבן קטן עם כיפה ודלת קשת, מעל גבעה ירוקה בגליל, ברקע ימין הרים ונוף",
+"by": "agent-desc"
+},
+"hq/zrizut-03/b5": {
+"status": "bad",
+"flags": [
+"church"
+],
+"note": "צלב על גג בניין בפינה הימנית העליונה, ליד בניין עם מגן דוד",
+"by": "agent-desc"
+},
+"hq/zrizut-10/b5": {
+"status": "bad",
+"flags": [
+"dome",
+"text"
+],
+"note": "כיפות מוארות של בניינים או מסגד בחלון משמאל בלילה, ליד השולחן. על השולחן ספר פתוח עם שורות כתב",
+"by": "agent-desc"
+},
+"oggedolim/fatiya": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה כחולה עם צריח מבנה ברקע, מעבר למים, בצד ימין של הסצנה מול השקיעה",
+"by": "agent-desc"
+},
+"oggedolim/hanazir": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה לבנה קטנה בין בתי העיר ברקע, מעל החומה, בצד שמאל למעלה - לא בטוח, לבדיקה",
+"by": "agent-desc"
+},
+"oggedolim/levenstein": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה גדולה של בניין או מסגד ברקע, מעל גגות הבתים, בצד ימין למעלה של התמונה",
+"by": "agent-desc"
+},
+"oggedolim/mazuz": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "מבנה לבן עם כיפה או גג עגול ברקע, מימין, מעל הגג ליד עץ התמר",
+"by": "agent-desc"
+},
+"oggedolim/montefiore": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה של מבנה ברקע, מעבר לחומת העיר ליד העצים, בצד ימין של התמונה",
+"by": "agent-desc"
+},
+"oggedolim/moutzafi": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפות ומגדל של עיר ברקע, בצד שמאל למעלה, מעבר לנהר ולעצי התמר",
+"by": "agent-desc"
+},
+"oggedolim/rav-nissim-gaon": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "כיפה לבנה גדולה של מסגד במרכז הרחוב, ברקע, מעל הגגות הלבנים",
+"by": "agent-desc"
+},
+"tiyul/t101": {
+"status": "bad",
+"flags": [
+"dome"
+],
+"note": "שתי כיפות כחולות על מבנה לבן של ציון התנא רבי יהודה בן בבא, עם פרגולה כחולה וקשת כניסה, בין עצי זית",
+"by": "agent-desc"
 }
 }

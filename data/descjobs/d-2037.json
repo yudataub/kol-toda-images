@@ -1,0 +1,200 @@
+[
+{
+"n": 1,
+"id": "hq/vayikra-30/a2/p1",
+"title": "משכן זהב עם חצר מוקפת יריעות ומזבח אבן שעולה ממנו עשן",
+"tags": [
+"משכן",
+"מזבח",
+"חצר",
+"עשן",
+"זהב",
+"יריעות",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "the golden tent sanctuary with a courtyard and a stone altar with a little smoke, no people, no text (the Tabernacle)"
+},
+{
+"n": 2,
+"id": "hq/vayikra-30/a2/p2",
+"title": "ספינת מפרש עץ עתיקה על ים שקט",
+"tags": [
+"ספינה",
+"מפרש",
+"ים",
+"גלים",
+"עץ",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "an old wooden sailing ship on calm blue sea, no people, no text (ship)"
+},
+{
+"n": 3,
+"id": "hq/vayikra-30/a3/p0",
+"title": "מזבח אבן עם כד חרס ומצקת ליד הדשא",
+"tags": [
+"כד",
+"מצקת",
+"מים",
+"אבן",
+"מזבח",
+"שדה",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a clay jar of water standing beside a stone altar, no people, no text (jar of water)"
+},
+{
+"n": 4,
+"id": "hq/vayikra-30/a3/p1",
+"title": "מזבח אבן עם אגרטל פרחים צבעוניים בשדה",
+"tags": [
+"פרחים",
+"אגרטל",
+"אבן",
+"מזבח",
+"שדה",
+"שמיים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a vase of colorful flowers beside a stone altar, no people, no text (flowers)"
+},
+{
+"n": 5,
+"id": "hq/vayikra-30/a3/p2",
+"title": "מזבח אבן עם אש גדולה ועשן עולה וכבש לבן לידו",
+"tags": [
+"אש",
+"עשן",
+"מזבח",
+"אבן",
+"כבש",
+"שמיים",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a stone altar with a bright fire and a column of smoke rising and a plain white lamb nearby, no blood, no people, no text (fire offerings)"
+},
+{
+"n": 6,
+"id": "hq/vayikra-30/a4/p0",
+"title": "איש עם תיק נסיעה מחזיק כיכר לחם ליד שולחן ערוך",
+"tags": [
+"איש",
+"תיק",
+"כיכר לחם",
+"לחם",
+"שולחן",
+"פירות",
+"אורח",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a guest man with a travel bag holding a loaf at a long table with bread and fruit, only one man, no text (the guest)"
+},
+{
+"n": 7,
+"id": "hq/vayikra-30/a4/p1",
+"title": "כהן בבגדי פשתן לבנים ומצנפת מרים כוס ומברך",
+"tags": [
+"כהן",
+"כוס",
+"מצנפת",
+"שולחן",
+"לחם",
+"איש",
+"מברך",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a priest man in white linen robes and a white turban at the head of a long table raising a cup to bless, only one man, no text (the priest)"
+},
+{
+"n": 8,
+"id": "hq/vayikra-30/a4/p2",
+"title": "ילד קטן יושב ליד שולחן עם לחם ופירות",
+"tags": [
+"ילד קטן",
+"שולחן",
+"לחם",
+"פירות",
+"כוס",
+"אוכל",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a small boy in simple robes sitting at a long table with bread and fruit, only one boy, no text (the little boy)"
+},
+{
+"n": 9,
+"id": "hq/vayikra-30/a5/p0",
+"title": "איש בלבן מוזג חול מקערה על ראשו ושני ילדים לצדו",
+"tags": [
+"איש",
+"ילדים",
+"חול",
+"קערה",
+"מדבר",
+"שפיכה",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a man in white linen robes with desert sand being poured over his head from a bowl, only one man, no text (desert sand)"
+},
+{
+"n": 10,
+"id": "hq/vayikra-30/a5/p1",
+"title": "איש בבגדי לבן שופך מים קרים מכד על ראשו",
+"tags": [
+"איש",
+"מים",
+"כד",
+"שופך",
+"רחצה",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "a man in white linen robes with cold water being poured over his head from a jug, only one man, no text (cold water)"
+},
+{
+"n": 11,
+"id": "hq/vayikra-30/a5/p2",
+"title": "איש בלבן עם מצנפת ושמן זהוב נשפך עליו מקרן",
+"tags": [
+"איש",
+"קרן שמן",
+"שמן",
+"מצנפת",
+"משחה",
+"שופך",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "golden anointing oil being poured from a horn over the head of a man in white linen robes with a turban, only one man, no text (anointing oil)"
+},
+{
+"n": 12,
+"id": "hq/vayikra-30/a6/p0",
+"title": "בית מקדש זהב עם חצר ומזבח אבן בשמש",
+"tags": [
+"בית המקדש",
+"מזבח",
+"חצר",
+"עמודים",
+"אבן",
+"זהב",
+"בלי אנשים",
+"חמש ויקרא"
+],
+"topic": "🕯️ חמש ויקרא",
+"en": "the golden Temple building with a wide courtyard and an altar, warm light, no people, no text (the Temple)"
+}
+]
