@@ -15,7 +15,7 @@ DATA = os.path.join(HERE, "data")
 SHEETS = os.path.join(HERE, "sheets")
 EN_WORD = re.compile(r"[a-z]+")
 # משקל לכל שדה
-W = {"tags": 3.0, "title": 2.5, "caption": 2.0, "topic": 1.5, "en": 1.5, "ctx": 0.7}
+W = {"tags": 3.0, "title": 2.5, "desc": 1.2, "caption": 2.0, "topic": 1.5, "en": 1.5, "ctx": 0.7}
 
 
 def load(name, default):
@@ -26,7 +26,7 @@ def load(name, default):
 def fields(it, tag):
     c = it.get("he_ctx") or {}
     ctx = " ".join(str(v) if not isinstance(v, list) else " ".join(map(str, v)) for k, v in c.items() if k != "caption")
-    return {"tags": " ".join(tag.get("he_tags", [])), "title": tag.get("he_title", ""),
+    return {"tags": " ".join(tag.get("he_tags", [])), "title": tag.get("he_title", ""), "desc": tag.get("he_desc", ""),
             "caption": c.get("caption", "") + " " + " ".join(c.get("captions", []) if it["kind"] != "panel" else []),
             "topic": " ".join(it.get("topic", [])), "en": it.get("en", ""), "ctx": ctx}
 
@@ -45,7 +45,8 @@ def expand(q, lex):
     return qt, he_extra - qt, en
 
 
-def search(q, n=12, kind="scene", sources=None, lex=None, items=None, tags=None, review=None):
+def search(q, n=12, kind="scene", sources=None, lex=None, items=None, tags=None, review=None, women=False):
+    """women=False (ברירת מחדל): בלי תמונות שיש בהן נשים (tags.json "women": true) – לאתרים אסור. --women מציג גם אותן."""
     lex = lex if lex is not None else load("lexicon.json", {})
     items = items if items is not None else load("items.json", [])
     tags = tags if tags is not None else load("tags.json", {})
@@ -61,6 +62,8 @@ def search(q, n=12, kind="scene", sources=None, lex=None, items=None, tags=None,
         if (review.get(it["id"], {}).get("status") == "bad") or (not it.get("reviewed") and review.get(it["id"], {}).get("status") != "ok"):
             continue
         tag = tags.get(it["id"], {})
+        if tag.get("women") and not women:
+            continue
         f = fields(it, tag)
         s = 0.0
         for name, txt in f.items():
@@ -138,6 +141,7 @@ def main():
     ap.add_argument("--source", default="")
     ap.add_argument("--text", default="", help="קובץ טקסט/HTML: מחפשים לפי מושגי המילון שמופיעים בו")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--women", action="store_true", help="להציג גם תמונות שיש בהן נשים (לא לאתרים)")
     a = ap.parse_args()
     q = a.query
     if a.text:
@@ -146,7 +150,7 @@ def main():
         hits = [k for k, v in lex.items() if any(" " + norm(s) + " " in " " + t + " " for s in [k] + v["he"] if len(norm(s)) >= 3)]
         q = (q + " " + " ".join(hits)).strip()
         print("מושגים מהטקסט:", ", ".join(hits) or "-")
-    found = search(q, a.n, a.kind, set(a.source.split(",")) if a.source else None)
+    found = search(q, a.n, a.kind, set(a.source.split(",")) if a.source else None, women=a.women)
     if a.json:
         print(json.dumps([{"n": k + 1, "score": s, "id": it["id"], "en": it["en"], "topic": it.get("topic"),
                            "master": it["files"]["master"]} for k, (s, it) in enumerate(found)], ensure_ascii=False, indent=1))

@@ -336,12 +336,12 @@
 "by": "agent-vision"
 },
 "og/coll-f_hallel": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברקע שתי דמויות בלי כובע עם שיער אפור ופנים עדינים (משמאל למרכז ובימין) – עלולות להיראות כנשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/coll-f_main": {
 "status": "ok",
@@ -422,12 +422,12 @@
 "by": "agent-vision"
 },
 "og/coll-l_barmitzva": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "משמאל ילד קטן עם תלתלים בהירים ארוכים בלי כיפה נראית – עלול להיראות כילדה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/coll-l_brit": {
 "status": "ok",
@@ -898,12 +898,12 @@
 "by": "agent-vision"
 },
 "og/m-0fea5ba8fb4b68": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "על הרצפה ליד הכיסא זוג נעלי אישה עם פפיון (הכותרת 'יום בנעליים שלה') – רמז ברור לאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/m-0ffdbaf4c3ed33": {
 "status": "bad",
@@ -2656,12 +2656,12 @@
 "by": "agent-vision"
 },
 "og/m-ee5f69696941d7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפאזל קהל קטן בלבן עם כיסויי ראש לבנים – ייתכן שיש נשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/m-ee82c7b8e78761": {
 "status": "bad",
@@ -3576,12 +3576,12 @@
 "by": "agent-vision"
 },
 "og/s-508f2ec5440f38": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות אישה קטנה ליד הבאר בדגם",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-51bea98fd4e643": {
 "status": "ok",
@@ -3896,12 +3896,12 @@
 "by": "agent-vision"
 },
 "og/s-6fd89876782e07": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שיירה של דמויות קטנות עם כיסויי ראש לבנים ביציאת מצרים, חלקן עלולות להיראות כנשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-6ffe9254b6529d": {
 "status": "ok",
@@ -3940,12 +3940,12 @@
 "by": "agent-vision"
 },
 "og/s-723fa2a68a4864": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בכרטיסים דמות מגבה עם כיסוי ראש ושיער ארוך, עלולה להיראות כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-734c6eee550e45": {
 "status": "ok",
@@ -4140,12 +4140,12 @@
 "by": "agent-vision"
 },
 "og/s-8a1a390a3cdf4f": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "המגיש עטוף בכיסוי ראש וגלימה ארוכה ופניו מוסתרים – עלול להיראות כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-8a9e10d71a1171": {
 "status": "ok",
@@ -4376,12 +4376,12 @@
 "by": "agent-vision"
 },
 "og/s-9aa0e1761fd815": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות מאחור עם כיסוי ראש, צעיף ארוך וגלימה ארוכה – עלולה להיראות כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-9aa983dc632652": {
 "status": "ok",
@@ -4648,12 +4648,12 @@
 "by": "agent-vision"
 },
 "og/s-b0bc64ef776aa7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדובר מאחור עם כיסוי ראש וגלימה ארוכה – עלול להיראות כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-b202b3132468d7": {
 "status": "ok",
@@ -4686,12 +4686,12 @@
 "by": "agent-vision"
 },
 "og/s-b7b9dd79adbb3e": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתמונות שעל השולחן קהל בני ישראל בגלימות וכיסויי ראש – עלולות להיות בו נשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-b7bf45aa7a9901": {
 "status": "ok",
@@ -5026,12 +5026,12 @@
 "by": "agent-vision"
 },
 "og/s-de9b077746f669": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לילדים פאות ארוכות מסולסלות ופנים עדינים מאוד - עלולים להיראות כבנות",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-decc1a561befd7": {
 "status": "ok",
@@ -5202,12 +5202,12 @@
 "by": "agent-vision"
 },
 "og/s-f3341b38e91e50": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "המון אנשים קטנים בגלימות ובכיסויי ראש עוברים בים - עלולים להיות ביניהם נשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-f444a5573031c1": {
 "status": "ok",
@@ -5696,12 +5696,12 @@
 "by": "agent-vision"
 },
 "tn/313-00": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "המון אנשים קטנים ברקע הרחוק בדרך למקדש - אי אפשר לשלול נשים ביניהם",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "tn/313-01": {
 "status": "ok",
@@ -5908,12 +5908,12 @@
 "by": "agent-vision"
 },
 "tn/155-01": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות רבות בדרך שבמרכז-ימין הרקע, לא ניתן לשלול נשים ביניהן",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "tn/155-02": {
 "status": "ok",
@@ -14691,12 +14691,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-02/a7/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות באמצע מאחור בגלימה אפורה, שיער כהה עד הכתף. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-02/a7/p2": {
 "status": "ok",
@@ -15609,12 +15609,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-09/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות כורעת בגלימה לבנה עם שיער ארוך עד הכתפיים, ייתכן אישה – לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-09/a1/p1": {
 "status": "ok",
@@ -15665,12 +15665,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-09/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות מאחור עם שיער ארוך יורד על הכתפיים, בגלימה אפורה (שיער ארוך)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-09/a4/p1": {
 "status": "ok",
@@ -16689,20 +16689,20 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-16/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון ליד האוהל יש נשים: אישה בשמלה כתומה עם כיסוי ראש ארוך, ואישה בכחול עם שיער ארוך בחזית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-16/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון במחנה יש נשים: דמות בשמלה סגולה עם מטפחת אדומה במרכז ודמויות נשיות נוספות ברקע",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-16/a4/p1": {
 "status": "ok",
@@ -16759,20 +16759,20 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-16/a7/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בטיפוס בהרים רואים אישה: דמות בכחול עם כיסוי לבן ארוך במרכז, ודמות נוספת עם כיסוי ירוק וגלימה אפורה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-16/a7/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אנשים ישנים על מחצלות במחנה, ובשמאל שתי דמויות עם כיסוי ראש ושיער גלוי מסביב לפנים, ייתכן נשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-16/a8/p0": {
 "status": "ok",
@@ -16793,12 +16793,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-17/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בסוף השורה הארוכה של ההולכים יש דמויות בשמלות ארוכות עם כיסוי ראש, ייתכן נשים; גם בחזית הקו דמות בשמלה אדומה עם כיסוי לבן",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-17/a1/p1": {
 "status": "ok",
@@ -17359,12 +17359,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-20/a6/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קדמית משמאל עם צעיף כחול ופנים עדינות, נראית אולי אישה. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-20/a6/p2": {
 "status": "ok",
@@ -17555,12 +17555,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-21/a8/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "כמה דמויות יושבות בחזית מימין ומשמאל, אחת מהן בצבע ירוק עם כיסוי ראש, לא ברור אם ילד קטן או אישה; לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-21/a8/p1": {
 "status": "ok",
@@ -19379,12 +19379,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-34/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתחתית ליד האוהל השמאלי דמות עם כיסוי ראש ובגד ארוך, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-34/a4/p1": {
 "status": "ok",
@@ -19819,12 +19819,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-37/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות בקהל ברקע, לא ברור אם יש נשים. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-37/a2/p1": {
 "status": "ok",
@@ -19833,12 +19833,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-37/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות בקהל ברקע, לא ברור אם יש נשים. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-37/a3/p0": {
 "status": "ok",
@@ -19901,12 +19901,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-37/a6/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בבגד לבן וכהה לפני המלך, בין האנשים משמאל, נראית אולי כאישה. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-37/a6/p2": {
 "status": "ok",
@@ -20407,12 +20407,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-41/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות בהמון; נראית דמות בשמלה ורודה במרכז-ימין (לא ודאי). לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-41/a1/p2": {
 "status": "ok",
@@ -22265,12 +22265,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-53/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בחלק המרכזי של הסוכה דמות עם גלימה אפורה וכיסוי לבן על הראש, לא ברור אם זה גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-53/a2/p2": {
 "status": "ok",
@@ -23523,12 +23523,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-61/a6/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות קטנות ורחוקות ליד הגשר בצד שמאל, לא ברור אם אחת מהן אישה. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-61/a6/p1": {
 "status": "ok",
@@ -23979,12 +23979,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-01/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אישה בלבוש לבן ארוך וכיסוי ראש עם ילד קטן, ליד האוהלים במרכז-שמאל התמונה. לא בטוח אם זו אישה, אבל נראה כך",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-01/b5": {
 "status": "ok",
@@ -24765,12 +24765,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-18/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות כהה ברקע בצד ימין, לא ברור אם אישה, כיסוי ראש",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-18/b6": {
 "status": "ok",
@@ -25127,12 +25127,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-26/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בשמלה כחולה וכיסוי ראש בפתח הבית השמאלי, ליד ילד. לא מתייגים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-26/b5": {
 "status": "ok",
@@ -25488,12 +25488,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-34/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "כנראה אישה עם כד על הכתף ברקע החצר (בצד ימין) – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-34/b7": {
 "status": "ok",
@@ -26004,12 +26004,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-46/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ליד הבאר לא ברורה אם אישה או ילד גדול - לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-46/b7": {
 "status": "ok",
@@ -26468,12 +26468,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-57/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפינה השמאלית למטה הולכת אישה בשמלה אדומה עם כיסוי ראש ליד ילד",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-57/b4": {
 "status": "ok",
@@ -26524,12 +26524,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-58/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "על ספסל משמאל יושבת אישה עם כיסוי ראש ליד הילד",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-58/b7": {
 "status": "ok",
@@ -26648,12 +26648,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbar-61/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "במרכז, מאחורי האבן הלבנה, נראית דמות עם כיסוי ראש ליד הגברים, לא ברור אם אישה - לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbar-61/b4": {
 "status": "ok",
@@ -28964,12 +28964,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-a-16/a3/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות בחזית עם כיסוי ראש לבן ובגדים כחולים וחומים, לא ברור אם גברים או נשים – לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-a-16/a3/p1": {
 "status": "ok",
@@ -29092,12 +29092,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-a-17/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בכרם יש דמות בשמלה סגולה ארוכה עם כיסוי ראש, ליד הגפנים בצד ימין (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-a-17/a2/p1": {
 "status": "ok",
@@ -31278,12 +31278,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-a-08/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד ימין, על קיר האבן ליד השער, יושבות שתי דמויות מבוגרות; האחת בלבוש לבן עם כיסוי ראש (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-a-08/b7": {
 "status": "ok",
@@ -31512,12 +31512,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-a-14/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בבגד אדום ליד האוהל מימין, לא ברור אם זו אישה. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-a-14/b5": {
 "status": "ok",
@@ -33108,12 +33108,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-07/a5/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות מבוגרות וילדים מתחת לשמונה מטבעות; הדמות השלישית (מבוגרת, עם כיסוי ראש לבן ושמלה כתומה) נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-07/a5/p1": {
 "status": "ok",
@@ -34784,12 +34784,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-18/a8/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה ליד הבאר ברקע, לא ברור אם ילד או אישה – לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-18/a8/p2": {
 "status": "ok",
@@ -35526,12 +35526,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-24/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בדרך לרגלי ההר, בין ההולכים, דמות במרכז-ימין עם כיסוי ראש וגלימה בהירה. לא ברור אם גבר או אישה, ולכן לא מתייגים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-24/a2/p2": {
 "status": "ok",
@@ -38122,12 +38122,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-41/a7/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אולי דמות עם כיסוי ראש בקבוצה השמאלית (ליד האיש הראשון משמאל), לא ברור, לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-41/a7/p2": {
 "status": "ok",
@@ -38714,12 +38714,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-06/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ימנית ליד האש עם כיסוי ראש לבן ובגד ארוך, לא ברור אם גבר או אישה. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-06/b8": {
 "status": "ok",
@@ -40378,12 +40378,12 @@
 "by": "agent-vision"
 },
 "hq/bereshit-b-43/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברקע, דרך הפתח, דמות עם כיסוי ראש חום ליד הגברים – נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshit-b-43/b8": {
 "status": "ok",
@@ -45624,12 +45624,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-15/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בימין התמונה, ליד הבאר, דמות בבגד סגול-ורוד שנראית כאישה - לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-15/a5/p2": {
 "status": "ok",
@@ -46926,12 +46926,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-05/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "זקנה עם כיסוי ראש ושמלה ארוכה ליד האוהל מימין, בין הילדים (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-05/b5": {
 "status": "ok",
@@ -46970,12 +46970,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-06/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש ושמלה ארוכה משמאל, ליד הדלת העץ (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-06/b4": {
 "status": "ok",
@@ -47042,12 +47042,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-07/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד שמאל דמות עם כיסוי ראש וגלימה ארוכה, נראית כאישה (לבדוק בעין)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-07/b7": {
 "status": "ok",
@@ -47098,12 +47098,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-08/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "משמאל, ליד הכדים, דמות יושבת עם כיסוי כהה וגלימה ארוכה, נראית כאישה (לבדוק בעין)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-08/b8": {
 "status": "bad",
@@ -47254,12 +47254,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-11/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתוך השיירה בדרך, במרכז-ימין, דמות בגלימה שחורה ארוכה עם כיסוי לבן, נראית כאישה (לבדוק בעין)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-12/b1": {
 "status": "ok",
@@ -47674,12 +47674,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-20/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה בדרך באמצע, בגלימה כחולה ארוכה עם כיסוי ראש, מחזיקה ילד (נראית אישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-21/b1": {
 "status": "ok",
@@ -47706,12 +47706,12 @@
 "by": "agent-vision"
 },
 "hq/melachim1-21/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ברקע מימין (ליד אוהל), בשמלה כחולה ארוכה עם כיסוי לבן על הראש (נראית אישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim1-21/b6": {
 "status": "ok",
@@ -51442,12 +51442,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-01/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות קטנות ברקע ליד השער נראות כנשים (לבוש ארוך וכיסוי ראש). לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-01/b4": {
 "status": "ok",
@@ -51492,20 +51492,20 @@
 "by": "agent-vision"
 },
 "hq/melachim2-02/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות ליד השער ובאמצע הרחוב נראות כנשים (לבוש ארוך וכיסוי ראש). לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-02/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "קהל הנושאים את הארון בין שני מים, לא ברור אם יש נשים או נערות (לבוש ארוך וכיסוי ראש). לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-02/b5": {
 "status": "ok",
@@ -51580,12 +51580,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-04/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשמאל למטה דמות בשמלה משובצת עם כיסוי לבן על הראש (נראית כאישה); גם דמות כזו ברקע במרכז",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-04/b2": {
 "status": "ok",
@@ -51948,12 +51948,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-11/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "קהל קטן בחצר של שלושה שערים, יש דמויות בשמלה ארוכה וכיסוי ראש שנראות כנשים (למשל בשמאל למטה), לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-11/b6": {
 "status": "ok",
@@ -52506,12 +52506,12 @@
 "by": "agent-vision"
 },
 "hq/melachim2-23/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות צעירה במרכז עם כתר וכיסוי ראש לבן ומעיל ארוך, נראית כנערה או אישה, לא ברור שזה גבר. להעביר לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachim2-23/b2": {
 "status": "ok",
@@ -52770,12 +52770,12 @@
 "by": "agent-vision"
 },
 "ogmain/neviim-games": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון הנשען על ההר ברקע דמויות עם שיער ארוך, אולי נשים (מרכז התמונה ובצד ימין)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "ogmain/notebooklm-library": {
 "status": "bad",
@@ -53838,12 +53838,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-02/a8/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות קטנות בחצר, אחת מהן אולי נערה עם שיער ארוך או לבוש צבעוני. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-03/a1/p0": {
 "status": "ok",
@@ -54518,12 +54518,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-06/a10/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפינה הימנית התחתונה של הפאנל דמות בצעיף לבן ושמלה כחולה – ייתכן שנראית כאישה, לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-06/a10/p2": {
 "status": "ok",
@@ -58876,12 +58876,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-34/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הנוסע עם החבילה על הכתף נראה כאישה: כיסוי ראש לבן מכסה את הפנים ודמות עדינה, בניגוד לתיאור 'רק גברים'",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-34/a3/p0": {
 "status": "ok",
@@ -58890,12 +58890,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-34/a3/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתמונת הרקע, ליד הנהר, דמות בשמלה כחולה ארוכה נושאת סל על הראש: נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-34/a3/p2": {
 "status": "ok",
@@ -60706,12 +60706,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-45/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בחלק השמאלי של המעגל דמות בשמלה אדומה ארוכה עם כיסוי ראש לבן – נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-45/a2/p1": {
 "status": "ok",
@@ -61816,12 +61816,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-07/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בין הקהל מימין לעמודים: דמות עם שיער כהה ובגד בהיר, לא ברור אם נערה או ילד",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-07/b5": {
 "status": "ok",
@@ -62190,12 +62190,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-15/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בימין, ליד האוהל: דמות עם שמלה ארוכה וכיסוי ראש לבן, נראית אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-16/b1": {
 "status": "ok",
@@ -62414,12 +62414,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-21/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בימין התמונה, ליד הילדים: דמות עם גלימה ארוכה וכיסוי ראש לבן, נראית אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-21/b2": {
 "status": "ok",
@@ -62518,12 +62518,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-23/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה ליד האוהל השחור בימין, עם כיסוי ראש ושמלה ארוכה – נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-23/b6": {
 "status": "ok",
@@ -62592,12 +62592,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-25/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות כפופה ליד האוהל מימין למטה, עם כיסוי ראש ובגד בהיר – נראית כאישה. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-25/b2": {
 "status": "ok",
@@ -62744,12 +62744,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-28/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות ליד האוהלים בשמאל ובמרכז, חלקן עם כיסוי ראש – לא ברור אם יש אישה. לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-28/b4": {
 "status": "ok",
@@ -62980,12 +62980,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-33/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות צעירה משמאל עם כיסוי ראש כחול, לא ברור אם ילד או נערה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-34/b1": {
 "status": "ok",
@@ -63162,12 +63162,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-37/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש כחול בשורה הקדמית משמאל, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-37/b7": {
 "status": "ok",
@@ -63622,12 +63622,12 @@
 "by": "agent-vision"
 },
 "hq/shemot-47/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "משמאל לדרך, ליד מוט החסימה, דמות בשמלה ארוכה עם כיסוי ראש שאולי אישה – לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-47/b5": {
 "status": "ok",
@@ -63743,20 +63743,20 @@
 "by": "agent-vision"
 },
 "hq/shemot-49/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש לבן ושמלה ארוכה בשמאל התמונה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemot-49/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אותה דמות עם כיסוי ראש לבן ושמלה ארוכה בשמאל התמונה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-01/a1/p0": {
 "status": "ok",
@@ -65017,12 +65017,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-08/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בפינה הימנית למעלה עם כיסוי ראש לבן ובגד בהיר – לא ברור אם גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-08/a7/p0": {
 "status": "ok",
@@ -67845,12 +67845,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-26/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "רועה צעיר עם מטפחת על הראש ובגד חום, בשדה ירוק – מין לא ברור מהתמונה, לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-26/a7/p0": {
 "status": "ok",
@@ -68009,12 +68009,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-28/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה בימין למטה עם כיסוי ראש טורקיז ושיער – לא ברור אם ילד או ילדה; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-28/a7/p0": {
 "status": "ok",
@@ -69025,12 +69025,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-36/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתוך הקבוצה ההולכת בדרך יש דמות עם כיסוי ראש ושמלה ארוכה, נראית כאישה (בערך באמצע השמאלי)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-36/a2/p1": {
 "status": "ok",
@@ -69539,12 +69539,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-03/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות שמאלית בשמלה כהה עם כיסוי ראש, ייתכן אישה – לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-03/b2": {
 "status": "ok",
@@ -70369,12 +70369,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-20/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות בחלק השמאלי בגלימה חומה עם כיסוי ראש, לא ברור אם גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-20/b7": {
 "status": "ok",
@@ -70395,12 +70395,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-21/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות קטנה בכחול על הגדה הימנית, עם מה שנראה ככיסוי ראש, לא ברור אם גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-21/b4": {
 "status": "ok",
@@ -70523,12 +70523,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-24/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: כמה דמויות קטנות ליד האש והאוהלים, לא ברור אם יש ביניהן אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-24/b4": {
 "status": "ok",
@@ -70555,12 +70555,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel1-25/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אישה עם כד ליד הבאר בצד ימין, בשמלה כחולה וכיסוי ראש",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel1-25/b2": {
 "status": "ok",
@@ -73621,12 +73621,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel2-09/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות יושבת ברקע משמאל, נראית כאישה מבוגרת עם צעיף. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel2-09/b5": {
 "status": "ok",
@@ -73635,12 +73635,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel2-09/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "קהל קטן ברחוב, לא ברור מהתמונה אם כולם גברים. לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel2-09/b7": {
 "status": "ok",
@@ -77131,12 +77131,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-19/a7/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בציור שבידי הילד יש דמות עם שיער ארוך ושמלה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/simcha-19/a8/p0": {
 "status": "ok",
@@ -77157,12 +77157,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-19/a9/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בציור שבידי הילד יש דמות במרכז עם שיער ארוך ושמלה, צריך לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/simcha-19/a9/p1": {
 "status": "ok",
@@ -77709,12 +77709,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-23/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות במרכז הקדמי עם שיער ארוך עד הכתפיים ושער מאוסף, נראית כילדה גדולה מעל גיל 9",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/simcha-23/a1/p2": {
 "status": "ok",
@@ -77795,12 +77795,12 @@
 "by": "agent-vision"
 },
 "hq/simcha-23/a6/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות השמאלית בחולצה כחולה עם שיער ארוך אסוף, נראית כילדה גדולה מעל גיל 9",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/simcha-23/a6/p1": {
 "status": "ok",
@@ -84209,12 +84209,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-23/a6/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד שמאל למטה דמות עם כיסוי ראש לבן ושמלה ארוכה שמחזיקה לבנים, נראית כנערה או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-23/a6/p2": {
 "status": "ok",
@@ -84289,12 +84289,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-24/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד ימין דמות בירוק עם שיער חום ארוך עד הכתפיים, נראית כנערה או ילדה, לא ברור. הילד בכחול מוגדר כבן",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-24/a3/p0": {
 "status": "ok",
@@ -87471,12 +87471,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-01/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות יושבת ליד האוהל מימין נראית כאישה עם כיסוי ראש ושמלה כחולה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-01/b4": {
 "status": "ok",
@@ -88205,12 +88205,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-18/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בכיסוי ראש עם שיער ארוך שמשתלשל, נראית כנערה, ליד שולחן",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-18/b5": {
 "status": "ok",
@@ -88643,12 +88643,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-28/b2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות במרכז-שמאל ליד הבוצרים עם כיסוי ראש לבן, פנים בלי זקן ולבוש ארוך כחול – אולי אישה. לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-28/b3": {
 "status": "ok",
@@ -88837,12 +88837,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-32/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות קטנות ליד האוהל השחור במרכז-שמאל (נושאות סל או חבילה) – אולי נשים. לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-32/b6": {
 "status": "ok",
@@ -89075,12 +89075,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-37/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש ליד האוהל במרכז-שמאל (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-37/b6": {
 "status": "ok",
@@ -89275,12 +89275,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-41/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה בלבוש אדום בתחתית התמונה, ליד האוהל הימני, לא ברור אם נערה או ילד; לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-42/b1": {
 "status": "ok",
@@ -89343,12 +89343,12 @@
 "by": "agent-vision"
 },
 "hq/vayikra-43/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה בבגד בהיר ארוך עם כיסוי ראש ליד האוהל השמאלי בתמונה, אולי אישה; לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikra-43/b5": {
 "status": "ok",
@@ -89441,12 +89441,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshua-01/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בסירה דמות בבגד כתום-ורוד בהיר ליד החותר, אולי אישה; לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshua-01/a2/p1": {
 "status": "ok",
@@ -89467,12 +89467,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshua-01/a3/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בבגד אדום-כתום ליד עמוד האוהל מימין, אולי אישה או נערה; לבדיקה בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshua-01/a3/p2": {
 "status": "ok",
@@ -92883,12 +92883,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshua-08/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בלבוש ירוק עם כיסוי ראש ברקע, ליד החמור בימין התחתון, נראית כאישה. לא בטוח",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshua-08/b7": {
 "status": "ok",
@@ -94405,12 +94405,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-04/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה עם כיסוי לבן בראש התמונה מאחורי הדוכן, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-04/a4/p0": {
 "status": "ok",
@@ -94769,12 +94769,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-06/a7/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות ברקע משמאל ומימין: אחת נראית כאישה עם כיסוי ראש (לא ברור לגמרי). לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-06/a8/p0": {
 "status": "ok",
@@ -95011,12 +95011,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-08/a5/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "קהל גדול עם סוסים ומרכבות, בתוך ההמון דמויות שלא ברור אם יש נשית (אולי עם שיער או מטפחת). לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-08/a5/p1": {
 "status": "ok",
@@ -96879,12 +96879,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-21/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "מאחורי הילדים, בצד הקבוצה ליד הפתח: דמות עם צעיף לבן ושמלה בהירה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-21/a4/p0": {
 "status": "ok",
@@ -97343,12 +97343,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-24/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתוך הקהל הגדול, במרכז-ימין: דמות עם צעיף תכלת על הראש ושמלה אדומה ופסים, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-24/a5/p2": {
 "status": "ok",
@@ -98009,12 +98009,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-29/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "באולם, במרכז-ימין, דמות קטנה בשמלה סגולה עם שיער כהה ארוך, נראית כילדה גדולה או אישה. שאר הדמויות גברים עם זקן וכתרים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-29/a2/p1": {
 "status": "ok",
@@ -98047,12 +98047,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-29/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשביל ברקע, דמות קטנה בבגד כחול ארוך עם כיסוי ראש לבן, נראית כאישה. לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-29/a4/p1": {
 "status": "ok",
@@ -98163,12 +98163,12 @@
 "by": "agent-vision"
 },
 "hq/tehillim-30/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שני צדי הלוח: דמות נערית בכחול עם כיסוי ראש לבן ליד הזקן בצד שמאל. נראית כנער, לבדיקה ידנית (ייתכן ילדה גדולה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tehillim-30/a2/p2": {
 "status": "ok",
@@ -100737,12 +100737,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-08/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפאנל 2 בשורה האחורית, במרכז: אישה עם שיער ארוך וכיסוי ראש בבגד בז׳, מחייכת ומוחאת כפיים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-08/a1/p2": {
 "status": "ok",
@@ -100793,20 +100793,20 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-08/a4/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפאנל 11, בפתח הבית בשורה האחורית: דמות ארוכת שמלה כחולה עם כיסוי לבן על הראש (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-08/a4/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפאנל 12, בשמאל למטה: דמות עם כיסוי לבן גדול על הראש וגב מופנה (אולי אישה), בין הקבוצה ליד המגילה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-08/a5/p0": {
 "status": "ok",
@@ -101151,12 +101151,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-10/a8/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשמאל הקבוצה: דמויות עם שיער ארוך וגלימות (נראות כנשים), בין המטיילים עם חבילות ושקים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-10/a8/p1": {
 "status": "ok",
@@ -101591,12 +101591,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-13/a8/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "באמצע הרחוב ברקע יש דמות לבושה בלבן עם כיסוי ראש, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-13/a8/p1": {
 "status": "ok",
@@ -101611,20 +101611,20 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-14/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד שמאל בתחתית, דמות בכחול עם כד על הראש, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-14/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה יושבת בצד ימין ברקע, לבושה בחום עם כיסוי ראש, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-14/a1/p2": {
 "status": "ok",
@@ -101725,12 +101725,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-14/a7/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשוק, מימין, דמות עם כיסוי ראש ובגד בהיר, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-14/a7/p1": {
 "status": "ok",
@@ -102107,12 +102107,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-17/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "במרכז התמונה ברקע יש דמות עם כיסוי ראש ובגד ארוך, שנראית כאישה (לא בטוח)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-17/a4/p0": {
 "status": "ok",
@@ -102501,12 +102501,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-20/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אישה עם צעיף כהה ושמלה כחולה, מימין, בדרך שבגבעות (וגם ילדה עם חבילה בשורה הקדמית)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-20/a1/p2": {
 "status": "ok",
@@ -103163,12 +103163,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-24/a5/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות ברקע עם כיסוי ראש לבן ושמלה כחולה ארוכה ליד הדוכן, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-24/a6/p0": {
 "status": "ok",
@@ -103285,12 +103285,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-25/a4/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: בקבוצה שליד השולחן, בצד ימין למעלה, דמות עם כיסוי ראש תכלת ופנים בלי זקן, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-25/a4/p2": {
 "status": "ok",
@@ -103317,12 +103317,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-25/a6/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: שתי דמויות עם כיסוי ראש לבן ושמלה ארוכה, אחת ליד החומה באמצע-שמאל ואחת למעלה בימין עם סל על הראש",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-25/a6/p1": {
 "status": "ok",
@@ -103331,12 +103331,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-25/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות עם כיסוי ראש כהה ושמלה ארוכה באמצע התמונה ליד הדרך, וגם דמות עם כיסוי ראש כחול למעלה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-25/a7/p0": {
 "status": "ok",
@@ -103363,12 +103363,12 @@
 "by": "agent-vision"
 },
 "hq/yechezkel-25/a8/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות קטנה ליד הפתח המואר במרכז, בלבוש בהיר עם כיסוי ראש, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yechezkel-25/a8/p2": {
 "status": "ok",
@@ -103401,12 +103401,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-01/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: הדמות השמאלית בחזית, עם כיסוי ראש לבן, פנים עגולות מחייכות בלי זקן ושכמייה אדומה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-01/a2/p2": {
 "status": "ok",
@@ -103493,12 +103493,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-01/a7/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: בקצה הימין, ליד הילד בכחול, דמות עם כיסוי ראש לבן ופנים בהירות בלי זקן, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-01/a7/p2": {
 "status": "ok",
@@ -103513,12 +103513,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-01/a8/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: בחזית שמאל, דמות בשמלה ארוכה אדומה-חומה עם כיסוי ראש לבן ופנים מוסתרות, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-01/a8/p2": {
 "status": "ok",
@@ -103677,12 +103677,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-03/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: דמות יושבת ליד האוהל השמאלי עם כיסוי ראש לבן ובגד ארוך בהיר, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-03/a1/p2": {
 "status": "ok",
@@ -103943,12 +103943,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-04/a8/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: בחזית שמאל, דמות עם כיסוי ראש לבן ובגד צהוב ארוך ליד ערמת האבנים, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-04/a8/p1": {
 "status": "ok",
@@ -104023,12 +104023,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-05/a4/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: בשורה השמאלית העליונה, ליד האוהל, דמות בכחול עם כיסוי ראש לבן ופנים לא ברורות, אולי אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-05/a4/p2": {
 "status": "ok",
@@ -104049,12 +104049,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-05/a5/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדיקה: מאחורי השולחן במרכז, דמות עם כיסוי ראש כחול ושמלה כחולה בהירה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-05/a6/p0": {
 "status": "ok",
@@ -104332,12 +104332,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-07/a5/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "במרכז התמונה דמות בבגד אפור ארוך ליד ילד – לא ברור אם זו אישה; לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-07/a5/p1": {
 "status": "ok",
@@ -104430,12 +104430,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-08/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשורה במרכז, ליד ילד בלבן, נראית דמות בלבוש לבן עם כיסוי ראש – כנראה אישה; המחנה הרחב עם אנשים רבים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-08/a2/p2": {
 "status": "ok",
@@ -104474,12 +104474,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-08/a4/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברקע השמאלי יש קבוצה גדולה של דמויות בלבוש בהיר – לא ברור אם יש בהם נשים (כיסוי ראש לבן); לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-08/a5/p0": {
 "status": "ok",
@@ -104644,12 +104644,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-09/a6/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון על המדרון, בצד שמאל ובמרכז, יש דמויות שנראות כנשים עם כיסוי ראש ובגדים ארוכים לצד הילדים; לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-09/a6/p1": {
 "status": "ok",
@@ -105042,12 +105042,12 @@
 "by": "agent-vision"
 },
 "hq/yehoshuas-12/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשביל העולה בהר, בשורה השנייה, דמות בכחול ארוך עם כיסוי לבן על הראש – לא ברור אם זו אישה; לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yehoshuas-12/a4/p1": {
 "status": "ok",
@@ -106304,12 +106304,12 @@
 "by": "agent-vision"
 },
 "hq/yeshayahu-23/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כד או סל על הראש במרכז הפאנל, בשמלה כחולה - נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yeshayahu-23/a7/p0": {
 "status": "ok",
@@ -107152,12 +107152,12 @@
 "by": "agent-vision"
 },
 "hq/yeshayahu-29/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש בלי זקן, לא ברור אם גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yeshayahu-29/a5/p2": {
 "status": "bad",
@@ -107706,20 +107706,20 @@
 "by": "agent-vision"
 },
 "hq/yeshayahu-33/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם כיסוי ראש לבן ומעיל חום, נראית כאישה - לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yeshayahu-33/a4/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות מימין עם כיסוי ראש אפור, נראית כאישה - לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yeshayahu-33/a4/p1": {
 "status": "ok",
@@ -107824,12 +107824,12 @@
 "by": "agent-vision"
 },
 "hq/yeshayahu-34/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה ליד הדלת דמות עם כיסוי ראש וסל, נראית כאישה - לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/yeshayahu-34/a2/p1": {
 "status": "ok",
@@ -111554,12 +111554,12 @@
 "by": "agent-vision"
 },
 "hq/avot-10/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לא ברור: תמונות במסגרות על הקיר בפינה ימנית למעלה. לבדוק אם יש בהן נשים או ילדות גדולות. אם לא – להחליף לתיוג רגיל",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/avot-10/b5": {
 "status": "ok",
@@ -112764,12 +112764,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-06/a6/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לא ברור: דמות עם שיער ארוך או בגד בהיר בחלק התחתון באמצע ליד הזרם – יתכן שזו אישה; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-06/a6/p2": {
 "status": "ok",
@@ -113162,12 +113162,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-08/a4/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשדה, ליד הילד בבגד כחול, דמות עם כיסוי ראש לבן ובגד ארוך כחול - נראית כאישה. לבדוק ולהסיר את הדגל אם זה גבר",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-08/a4/p2": {
 "status": "ok",
@@ -113284,12 +113284,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-08/a11/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות השמאלית ביותר עם טלית על הראש - לא ברור אם גבר או אישה. לבדוק; אם גבר - להסיר flag ולתייג",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-08/a11/p1": {
 "status": "ok",
@@ -113538,12 +113538,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-10/a3/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "קהל גדול עם נשים וילדות גדולות בלבוש שמלות, בצד ימין ליד החומה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-10/a3/p1": {
 "status": "ok",
@@ -113582,12 +113582,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-10/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל למטה מימין נראית דמות עם כיסוי ראש לבן ובגדים נשיים (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-10/a5/p2": {
 "status": "ok",
@@ -113692,12 +113692,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-10/a11/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתוך ההמון ברחוב, בצד שמאל למרכז, נראות דמויות בשמלות ארוכות וכיסוי ראש (נראות כנשים)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-10/a11/p2": {
 "status": "ok",
@@ -113768,12 +113768,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-01/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון למטה, מתחת לגבעה, נראות דמויות עם כיסויי ראש ובגדים ארוכים (נראות כנשים)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-01/b9": {
 "status": "ok",
@@ -113800,12 +113800,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-02/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשדה החיטה, בצד שמאל למטה, דמות כורעת עם כיסוי ראש ובגדי צבע ליד סל הפירות (נראית כאישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-02/b4": {
 "status": "ok",
@@ -113874,12 +113874,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-03/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "באוהל שבצד ימין, דמות עם כיסוי ראש ובגדים ארוכים (נראית כאישה), לא ברור לגמרי בתמונה קטנה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-03/b6": {
 "status": "ok",
@@ -114126,12 +114126,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-07/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות באדום עם כיסוי ראש ושמלה ארוכה במרכז-שמאל, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-07/b8": {
 "status": "ok",
@@ -114208,12 +114208,12 @@
 "by": "agent-vision"
 },
 "hq/bamidbars-08/b10": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בחיבוק משמאל עם כיסוי ראש ובגד ארוך, לא בטוח אם זה בן או אישה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bamidbars-09/b1": {
 "status": "ok",
@@ -115896,12 +115896,12 @@
 "by": "agent-vision"
 },
 "hq/beitknesset-10/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "המון גדול ברחוב; בתוך ההמון וברקע יש דמויות עם שיער ארוך ושמלות כהות, כולל דמות קטנה בשמלה במרכז",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/beitknesset-10/a7/p0": {
 "status": "ok",
@@ -116156,12 +116156,12 @@
 "by": "agent-vision"
 },
 "hq/beitknesset-05/b2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברקע, ברחוב משמאל, דמות בשמלה ארוכה וכיסוי ראש",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/beitknesset-05/b3": {
 "status": "ok",
@@ -116506,12 +116506,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-01/a5/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ימנית בגלימה כחולה עם שיער ארוך נראה לאורך הכתפיים – לא ברור אם גבר או אישה, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-01/a5/p1": {
 "status": "ok",
@@ -116700,12 +116700,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-02/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה משמאל יש דמות צעירה שנראית כמו נערה (שיער ארוך, בגד לבן עם חגורה אדומה) – לא ברור, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-02/a4/p0": {
 "status": "ok",
@@ -116804,12 +116804,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-02/a9/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "כמה דמויות קטנות ברקע ליד המגדל – לא ברור אם יש בהן נשים, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-02/a9/p2": {
 "status": "ok",
@@ -116836,20 +116836,20 @@
 "by": "agent-vision"
 },
 "hq/bereshits-02/a11/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "רוכב על הגמל בראש התמונה בבגד כחול וכיסוי ראש – לא ברור אם גבר או אישה, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-02/a11/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "רוכב על הגמל בבגד כחול עם כיסוי ראש – לא ברור אם גבר או אישה, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-02/a11/p2": {
 "status": "ok",
@@ -117496,12 +117496,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-05/a12/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם שיער ארוך ושמלה כחולה ליד הנר, מימין לתמונה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-05/a12/p2": {
 "status": "ok",
@@ -118696,12 +118696,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-11/a6/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות במרכז עם שיער ארוך כמו אישה, מתחבקת עם נער מתלתל",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-11/a7/p0": {
 "status": "ok",
@@ -118794,12 +118794,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-11/a12/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות במרכז עם שיער כהה עד הכתפיים סביב הפנים, נראית כמו אישה – לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-11/a12/p1": {
 "status": "ok",
@@ -119058,12 +119058,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-01/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ברקע ליד הבית בשמלה ארוכה וכיסוי ראש, נראית כמו אישה – לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-01/b6": {
 "status": "ok",
@@ -119496,12 +119496,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-08/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות ברקע בבגדים ארוכים, לא ברור אם יש נשים. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-08/b9": {
 "status": "ok",
@@ -119510,12 +119510,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-08/b10": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות ליד האוהל ובשדה בבגדים ארוכים, לא ברור אם יש אישה. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-09/b1": {
 "status": "ok",
@@ -119600,12 +119600,12 @@
 "by": "agent-vision"
 },
 "hq/bereshits-10/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברחוב עם קהל רב ובמרכז ליד המרכבה דמויות לבנות ברקע, לא ברור אם יש אישה בין הקהל. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/bereshits-10/b5": {
 "status": "ok",
@@ -122130,12 +122130,12 @@
 "by": "agent-vision"
 },
 "hq/chanukashana-02/a4/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות עם שיער ארוך בשני צדדים שנראה כמו שתי צמות, בלי כיפה ברורה. לא ברור אם ילד עם פיאות או ילדה גדולה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/chanukashana-02/a5/p0": {
 "status": "ok",
@@ -123706,12 +123706,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-01/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות מלפנים עם צעיף לבן על הראש, הפנים מוסתרים, שיער כהה מתחת לצעיף – לא ברור אם גבר או אישה, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-01/a1/p1": {
 "status": "ok",
@@ -124032,12 +124032,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-02/a7/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בפאנל 7, בצד ימין, דמות עם כיסוי ראש אדום ושיער ארוך – נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-02/a7/p1": {
 "status": "ok",
@@ -124124,12 +124124,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-02/a12/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בהמון, במרכז-שמאל: אישה עם כיסוי ראש לבן. בקדמה ובצד ימין: נערות בשמלות כחולה וירוקה ושיער ארוך",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-02/a12/p1": {
 "status": "ok",
@@ -124980,12 +124980,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-06/a10/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות כפופה בשדה בפינה השמאלית התחתונה עם כיסוי ראש ושמלה כחולה ארוכה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-06/a11/p0": {
 "status": "ok",
@@ -125160,12 +125160,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-07/a8/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה הגדולה למטה ולמעלה יש דמויות עם שיער ארוך ושמלה, וגם דמות בשמלה כחולה עם כיסוי ראש ליד קבוצת הגברים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-07/a8/p2": {
 "status": "ok",
@@ -125454,12 +125454,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-09/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "באמצע ההמון יש דמות עם שיער ארוך וחלוק צהוב או שמלה, נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-09/a1/p2": {
 "status": "ok",
@@ -126338,12 +126338,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-04/b8": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ברקע ליד החמור עם ילד, נראית כמו אישה בשמלה ארוכה, לא ברור",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-04/b9": {
 "status": "ok",
@@ -126548,12 +126548,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-08/b2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בשמאל למטה בגלימה כחולה וכיסוי לבן, נראית כאישה, לא ברור",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-08/b3": {
 "status": "bad",
@@ -126784,12 +126784,12 @@
 "by": "agent-vision"
 },
 "hq/devarims-11/b9": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ברקע משמאל עם כיסוי ראש לבן וילד קטן ביד – לא ברור אם אישה, לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/devarims-11/b10": {
 "status": "ok",
@@ -126980,12 +126980,12 @@
 "by": "agent-vision"
 },
 "hq/dmuyot-02/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות בחזית – הדמות השמאלית נראית כילדה עם שיער ארוך וקשור, לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/dmuyot-02/a2/p1": {
 "status": "ok",
@@ -128028,12 +128028,12 @@
 "by": "agent-vision"
 },
 "hq/dmuyot-08/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "אישה עם כיסוי ראש ובגדים ארוכים ברקע השוק, מאחורי הדוכן",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/dmuyot-08/a5/p2": {
 "status": "ok",
@@ -128306,12 +128306,12 @@
 "by": "agent-vision"
 },
 "hq/dmuyot-10/a2/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל הצפוף על המדרון יש דמויות עם שיער ארוך שנראות כנשים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/dmuyot-10/a2/p2": {
 "status": "ok",
@@ -129295,12 +129295,12 @@
 "by": "agent-vision"
 },
 "hq/melachot-03/a2/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בציור שהילדים מחזיקים: דמויות עם שמלות ושיער ארוך (נשים/בנות)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachot-03/a2/p1": {
 "status": "ok",
@@ -129309,12 +129309,12 @@
 "by": "agent-vision"
 },
 "hq/melachot-03/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ברקע משמאל דמות עם כיסוי ראש ושמלה ארוכה (אישה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/melachot-03/a3/p0": {
 "status": "ok",
@@ -131113,12 +131113,12 @@
 "by": "agent-vision"
 },
 "og/s-01d6414ac6ebf7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל הגדול בחצר, בצד ימין ליד הבמה, יש דמות לא ברורה שאולי אישה או ילדה גדולה - לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-02451354c83529": {
 "status": "ok",
@@ -131191,12 +131191,12 @@
 "by": "agent-vision"
 },
 "og/s-068d49fd9aa1e1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד שמאל של התמונה יש דמות עם שמלה ארוכה וכיסוי ראש לבן שנראית כמו אישה - לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-06bbbb20d0b3db": {
 "status": "ok",
@@ -132089,12 +132089,12 @@
 "by": "agent-vision"
 },
 "og/s-453b2c819a1217": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל יש כמה דמויות בשמלות ארוכות עם כיסוי ראש שנראות כנשים (בעיקר בצד שמאל) – לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-458e4dee570a87": {
 "status": "bad",
@@ -134283,12 +134283,12 @@
 "by": "agent-vision"
 },
 "og/s-eafc82b3a1ee8a": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות בדרך הזית: השמאלית עם שיער ארוך ושמלה ארוכה, אולי נערה גדולה - לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-eb9df491a8724a": {
 "status": "bad",
@@ -134379,12 +134379,12 @@
 "by": "agent-vision"
 },
 "og/s-f2f9c18ad23765": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בחצר ליד הבאר יש דמויות קטנות ברקע, אחת מהן נראית כאישה בשמלה ארוכה - לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "og/s-f37ab9a594f4ec": {
 "status": "ok",
@@ -134977,20 +134977,20 @@
 "by": "agent-vision"
 },
 "kolcards/2027": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "תלמידה עם שיער ארוך יושבת בשולחן באמצע הכיתה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "kolcards/2028": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "תלמידות עם צמות ושיער ארוך בשולחן השמאלי",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "kolcards/2029": {
 "status": "ok",
@@ -136846,12 +136846,12 @@
 "by": "agent-vision"
 },
 "kolcards/340": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בשמלה לבנה ברקע מתחת לחופה (נראית כלה) – לא מתייגים",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "kolcards/3402": {
 "status": "ok",
@@ -141703,12 +141703,12 @@
 "by": "agent-vision"
 },
 "kolcards/xd5354889a8c3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "שתי דמויות לבנות עם כיסוי לבן בספסלים השמאליים, לא ברור אם גברים או נשים; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "kolcards/xd5716bf2181d": {
 "status": "ok",
@@ -141879,12 +141879,12 @@
 "by": "agent-vision"
 },
 "kolcards/xde8ab8b924cb": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות רחוקות מתחת לחופה על הגבעה, לא ברור אם יש בהן נשים; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "kolcards/xde9903cb56bb": {
 "status": "ok",
@@ -148455,12 +148455,12 @@
 "by": "agent-vision"
 },
 "hq/purimor-10/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בלבן בראש המעגל נראית כילדה עם שיער ארוך או צמה, לא בטוח (בדקתי בעין, לא ברור)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/purimor-10/a3/p0": {
 "status": "ok",
@@ -148591,12 +148591,12 @@
 "by": "agent-vision"
 },
 "hq/purimor-01/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות סביב השולחן החגיגי בחוץ, אחת בחולצה טורקיז עם שיער ארוך נראית כאישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/purimor-01/b2": {
 "status": "ok",
@@ -148655,12 +148655,12 @@
 "by": "agent-vision"
 },
 "hq/purimor-02/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ציורים קטנים על הקיר למעלה ולמטה, עם דמויות שלא ברורות בהם (יתכן נשים), לא בטוח",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/purimor-02/b4": {
 "status": "ok",
@@ -149096,12 +149096,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-01/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדוק: דמות בגלימה ארוכה עם כד ליד העגלה בצד ימין, לא ברור אם זה גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-01/a1/p2": {
 "status": "ok",
@@ -149122,12 +149122,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-01/a2/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "לבדוק: דמות בצבע סגול בשמלה ארוכה בצד ימין בין הילדים, לא ברור אם זה גבר או אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-01/a3/p0": {
 "status": "ok",
@@ -150390,12 +150390,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-07/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה שמול האוהל ברקע, מימין למרכז, יש דמות עם כיסוי ראש ורוד ומעיל ארוך שנראית כאישה. לבדוק ידנית בתמונה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-07/a1/p1": {
 "status": "ok",
@@ -150646,28 +150646,28 @@
 "by": "agent-vision"
 },
 "hq/shemots-08/a3/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שברקע, משמאל, נראית אולי אישה עם כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-08/a3/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שברקע, משמאל ובצד ימין, נראית אולי אישה עם כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-08/a3/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שברקע, משמאל, נראית אולי אישה עם כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-08/a4/p0": {
 "status": "ok",
@@ -150756,12 +150756,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-08/a8/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה ההולכת ברקע (בצד ימין, מאחורי הזקן) נראית אולי אישה בגלימה ארוכה עם כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-08/a9/p0": {
 "status": "ok",
@@ -151012,36 +151012,36 @@
 "by": "agent-vision"
 },
 "hq/shemots-09/a11/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "במשפחות הקטנות שברקע (תמונות האביב והקיץ) נראות אולי נשים עם שמלה או כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-09/a12/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שמאחורי משה (משמאל, ליד הקצה) נראית אולי אישה עם כיסוי ראש – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-09/a12/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שמאחורי משה (משמאל) נראית אולי אישה עם כיסוי ראש, ומשמאל למטה נראה ילד – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-09/a12/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל שמאחורי משה (משמאל ולמטה) נראית אולי אישה – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-10/a1/p0": {
 "status": "ok",
@@ -151050,12 +151050,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-10/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקהל הגדול שמאחורי משה נראות אולי נשים עם כיסוי ראש או שמלות ארוכות – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-10/a1/p2": {
 "status": "ok",
@@ -151130,12 +151130,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-10/a5/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בקבוצה שחוזרת עם סלים, בצד שמאל, נראית אולי אישה עם כיסוי ראש ליד הילד – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-10/a6/p0": {
 "status": "ok",
@@ -151412,12 +151412,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-11/a9/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בצד ימין למטה עם כיסוי ראש לבן ארוך, נראית כאישה (לבדוק)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-11/a9/p1": {
 "status": "ok",
@@ -151688,12 +151688,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-04/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות ברקע משמאל עם כיסוי ראש לבן, לא ברור אם גברים או נשים (לבדוק)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-04/b4": {
 "status": "ok",
@@ -151816,12 +151816,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-06/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ספק: דמות עם כיסוי ראש ובגד ארוך בהיר בתוך הקהל במרכז התמונה, נראית כאישה גדולה. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-06/b5": {
 "status": "ok",
@@ -151916,12 +151916,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-08/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ספק: דמות בצד שמאל עם כיסוי ראש חום ובגד ארוך, טוחנת זיתים במכתש אבן, נראית כאישה. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-08/b2": {
 "status": "ok",
@@ -152038,12 +152038,12 @@
 "by": "agent-vision"
 },
 "hq/shemots-10/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ספק: בצד ימין ליד האוהל דמות עם כיסוי ראש לבן ובגד ירוק ארוך, נראית כאישה גדולה. לבדוק ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shemots-10/b4": {
 "status": "ok",
@@ -154486,12 +154486,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel2-27/a4/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות קטנה בחלוק חום וכחול ארוך הולכת בדרך מימין, לא ברור אם נער או נערה; לבדוק בעין",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel2-27/a4/p2": {
 "status": "ok",
@@ -155018,12 +155018,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel2-21/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בצד ימין דמות בכחול עם כיסוי לבן על הראש ליד ילד, לא ברור אם גבר או אישה (לבדיקה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel2-23/b1": {
 "status": "ok",
@@ -155058,12 +155058,12 @@
 "by": "agent-vision"
 },
 "hq/shmuel2-23/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתוך הציורים הקטנים יש דמויות רבות; יש לבדוק אם יש בהן נשים (דמויות בגלימה ארוכה עם כיסוי ראש, לבדיקה)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shmuel2-23/b7": {
 "status": "ok",
@@ -157138,12 +157138,12 @@
 "by": "agent-vision"
 },
 "hq/shvat-10/b1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות השמאלית מול השולחן נראית כילדה עם שיער כהה וארוך וחולצה לבנה, בלי כיפה נראית – לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/shvat-10/b2": {
 "status": "ok",
@@ -157188,12 +157188,12 @@
 "by": "agent-vision"
 },
 "hq/sukkotor-01/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות בצד שמאל למטה, בגלימה ירוקה עם סל ובלי כיפה – נראית כאישה או ילדה גדולה, לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/sukkotor-01/a1/p2": {
 "status": "ok",
@@ -157492,12 +157492,12 @@
 "by": "agent-vision"
 },
 "hq/sukkotor-02/a9/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "ציורי ילדים תלויים על קיר הסוכה, ובהם דמויות קטנות שלא ברור אם הן נשים – לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/sukkotor-02/a9/p1": {
 "status": "ok",
@@ -157592,12 +157592,12 @@
 "by": "agent-vision"
 },
 "hq/sukkotor-03/a5/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "משמאל, ליד הסחורה והסלים: דמות קטנה בחולצה כחולה, לא ברור אם ילד קטן או נערה – לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/sukkotor-03/a5/p2": {
 "status": "ok",
@@ -159088,12 +159088,12 @@
 "by": "agent-vision"
 },
 "hq/sukkotor-06/b5": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתמונה התלויה על הקיר הימני (צד ימין, למטה) נראית דמות עם שיער ארוך שקוראת בספר, כנראה אישה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/sukkotor-06/b6": {
 "status": "ok",
@@ -160090,12 +160090,12 @@
 "by": "agent-vision"
 },
 "hq/tefillin-05/a8/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות במרכז הקבוצה (השנייה מימין, שיער חום כהה ארוך עד הכתפיים, מפה פתוח בשירה), נראית כילדה (ייתכן מעל גיל 9, לבדוק ידנית)",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/tefillin-05/a8/p2": {
 "status": "ok",
@@ -162396,12 +162396,12 @@
 "by": "agent-vision"
 },
 "hq/teshuva-06/a9/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בבועת המחשבה מעל הילד במיטה, ליד השולחן, יש דמות קטנה בבגד ורוד/אדום שנראית כאישה – לבדוק ולהחליט",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/teshuva-06/a9/p1": {
 "status": "ok",
@@ -164424,12 +164424,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-05/a1/p2": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "על הנייר שעל הקיר שהצייר מצייר עליו יש דמות אדם קטנה בצבעים אדומים וכתומים; מין הדמות לא ברור, לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-05/a2/p0": {
 "status": "ok",
@@ -164854,12 +164854,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-07/a1/p1": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בשמאל, בקדמת הקהל, דמות עם כיסוי ראש וגלימה כחולה ארוכה – נראית כדמות נשית; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-07/a1/p2": {
 "status": "ok",
@@ -165072,12 +165072,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-08/a1/p0": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "במרכז שמאל, ליד ספר התורה – דמות עטופה בטלית לבנה וגלימה כהה ארוכה, לא ברור אם גבר; לבדיקה ידנית",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-08/a1/p1": {
 "status": "bad",
@@ -165798,12 +165798,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-02/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות יושבת בפינה הימנית התחתונה, בגלימה חומה עם כיסוי ראש, נראית כדמות נשית מבוגרת. לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-02/b4": {
 "status": "ok",
@@ -165818,12 +165818,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-02/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ליד השולחן בצד ימין, עם כיסוי ראש לבן ובגד בהיר, לא ברור אם גבר או נשית. לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-02/b7": {
 "status": "ok",
@@ -165888,12 +165888,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-03/b7": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "הדמות היושבת משמאל על המיטה, עם כיסוי ראש לבן ובגד בהיר, לא ברור אם גבר או נשית. לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-03/b8": {
 "status": "ok",
@@ -165926,20 +165926,20 @@
 "by": "agent-vision"
 },
 "hq/vayikras-04/b3": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמויות קטנות ליד המדורה ובין האוהלים, בצד ימין התחתון, לא ברור אם יש ביניהן דמות נשית. לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-04/b4": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "בתמונות הקטנות על המדף בצד שמאל יש פנים של אנשים, לא ברור מי מופיע בהן. לבדוק",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-04/b5": {
 "status": "ok",
@@ -166044,12 +166044,12 @@
 "by": "agent-vision"
 },
 "hq/vayikras-06/b6": {
-"status": "bad",
+"status": "ok",
 "flags": [
 "women"
 ],
-"note": "דמות ברקע בקצה ימין, בגלימה ארוכה וכיסוי ראש – נראית כאישה, לבדיקה",
-"by": "agent-vision"
+"note": "יש נשים – הוחזר בהחלטת המשתמש 7.12",
+"by": "user"
 },
 "hq/vayikras-06/b7": {
 "status": "ok",
