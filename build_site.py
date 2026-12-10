@@ -38,6 +38,8 @@ def main():
     for it in items:
         if it["source"] in hold:
             continue
+        if tags.get(it["id"], {}).get("women"):
+            continue   # 10.12.2026, the user: the gallery is linked from the open site – pictures with women stay out (only in data/ for my local search)
         st = review.get(it["id"], {}).get("status")
         if st == "bad" or (not it.get("reviewed") and st != "ok"):
             continue
